@@ -890,6 +890,220 @@ theorem art59_two_or_more :
 theorem art59_assign :
     art59.has 1755 (law!"assign each function of the Commission specified in this Article to one or the other").fold = true := by decide
 
+/-- Article 82: 670 folded characters. -/
+def art82 : Text := law!"thedelimitationbytheindependentelectoralandboundariescommissionofelectoralunitsforelectionofmembersofthenationalassemblyandcountyassemblies(b)thenominationofcandidates(c)thecontinuousregistrationofcitizensasvoters(d)theconductofelectionsandreferendaandtheregulationandefficientsupervisionofelectionsandreferendaincludingthenominationofcandidatesforelectionsand(e)theprogressiveregistrationofcitizensresidingoutsidekenyaandtheprogressiverealisationoftheirrighttovote(2)legislationrequiredbyclause(1)(d)shallensurethatvotingateveryelectionis(a)simple(b)transparentand(c)takesintoaccountthespecialneedsof(i)personswithdisabilitiesand(ii)otherpersonsorgroupswithspecialneeds"
+
+theorem art82_delimitation :
+    art82.has 3 (law!"delimitation by the Independent Electoral and Boundaries Commission of electoral units").fold = true := by decide
+theorem art82_registration :
+    art82.has 170 (law!"the continuous registration of citizens as voters").fold = true := by decide
+theorem art82_outside_kenya :
+    art82.has 363 (law!"the progressive registration of citizens residing outside Kenya").fold = true := by decide
+theorem art82_special_needs :
+    art82.has 568 (law!"takes into account the special needs of").fold = true := by decide
+
+/-- Article 84: 139 folded characters. -/
+def art84 : Text := law!"ineveryelectionallcandidatesandallpoliticalpartiesshallcomplywiththecodeofconductprescribedbytheindependentelectoralandboundariescommission"
+
+theorem art84_comply :
+    art84.has 15 (law!"all candidates and all political parties shall comply with the code of conduct").fold = true := by decide
+theorem art84_code :
+    art84.has 65 (law!"the code of conduct prescribed by the Independent Electoral and Boundaries Commission").fold = true := by decide
+
+/-- Article 86: 508 folded characters. -/
+def art86 : Text := law!"ateveryelectiontheindependentelectoralandboundariescommissionshallensurethat(a)whatevervotingmethodisusedthesystemissimpleaccurateverifiablesecureaccountableandtransparent(b)thevotescastarecountedtabulatedandtheresultsannouncedpromptlybythepresidingofficerateachpollingstation(c)theresultsfromthepollingstationsareopenlyandaccuratelycollatedandpromptlyannouncedbythereturningofficerand(d)appropriatestructuresandmechanismstoeliminateelectoralmalpracticeareputinplaceincludingthesafekeepingofelectionmaterials"
+
+theorem art86_simple :
+    art86.has 105 (law!"the system is simple, accurate, verifiable, secure, accountable and transparent").fold = true := by decide
+theorem art86_counting :
+    art86.has 174 (law!"the votes cast are counted, tabulated and the results announced promptly").fold = true := by decide
+theorem art86_collation :
+    art86.has 279 (law!"the results from the polling stations are openly and accurately collated").fold = true := by decide
+theorem art86_malpractice :
+    art86.has 388 (law!"appropriate structures and mechanisms to eliminate electoral malpractice").fold = true := by decide
+
+/-- Article 90: 1038 folded characters. -/
+def art90 : Text := law!"electionsfortheseatsinparliamentprovidedforunderarticles97(1)(c)and98(1)(b)(c)and(d)andforthemembersofcountyassembliesunder177(1)(b)and(c)shallbeonthebasisofproportionalrepresentationbyuseofpartylists(2)theindependentelectoralandboundariescommissionshallberesponsiblefortheconductandsupervisionofelectionsforseatsprovidedforunderclause(1)andshallensurethat(a)eachpoliticalpartyparticipatinginageneralelectionnominatesandsubmitsalistofallthepersonswhowouldstandelectedifthepartyweretobeentitledtoalltheseatsprovidedforunderclause(1)withinthetimeprescribedbynationallegislation(b)exceptinthecaseoftheseatsprovidedforunderarticle98(1)(b)eachpartylistcomprisestheappropriatenumberofqualifiedcandidatesandalternatesbetweenmaleandfemalecandidatesinthepriorityinwhichtheyarelistedand(c)exceptinthecaseofcountyassemblyseatseachpartylistreflectstheregionalandethnicdiversityofthepeopleofkenya(3)theseatsreferredtoinclause(1)shallbeallocatedtopoliticalpartiesinproportiontothetotalnumberofseatswonbycandidatesofthepoliticalpartyatthegeneralelection"
+
+theorem art90_party_lists :
+    art90.has 157 (law!"proportional representation by use of party lists").fold = true := by decide
+theorem art90_nominations :
+    art90.has 408 (law!"nominates and submits a list of all the persons who would stand elected").fold = true := by decide
+theorem art90_alternates :
+    art90.has 700 (law!"alternates between male and female candidates").fold = true := by decide
+theorem art90_diversity :
+    art90.has 815 (law!"each party list reflects the regional and ethnic diversity of the people of Kenya").fold = true := by decide
+
+/-- Article 91: 1037 folded characters. -/
+def art91 : Text := law!"haveanationalcharacterasprescribedbyanactofparliament(b)haveademocraticallyelectedgoverningbody(c)promoteandupholdnationalunity(d)abidebythedemocraticprinciplesofgoodgovernancepromoteandpractisedemocracythroughregularfairandfreeelectionswithintheparty(e)respecttherightofallpersonstoparticipateinthepoliticalprocessincludingminoritiesandmarginalisedgroups(f)respectandpromotehumanrightsandfundamentalfreedomsandgenderequalityandequity(g)promotetheobjectsandprinciplesofthisconstitutionandtheruleoflawand(h)subscribetoandobservethecodeofconductforpoliticalparties(2)apoliticalpartyshallnot(a)befoundedonareligiouslinguisticracialethnicgenderorregionalbasisorseektoengageinadvocacyofhatredonanysuchbasis(b)engageinorencourageviolencebyorintimidationofitsmemberssupportersopponentsoranyotherperson(c)establishormaintainaparamilitaryforcemilitiaorsimilarorganisation(d)engageinbriberyorotherformsofcorruptionor(e)exceptasisprovidedunderthischapterorbyanactofparliamentacceptorusepublicresourcestopromoteitsinterestsoritscandidatesinelections"
+
+theorem art91_national_character :
+    art91.has 0 (law!"have a national character as prescribed by an Act of Parliament").fold = true := by decide
+theorem art91_governing_body :
+    art91.has 56 (law!"have a democratically elected governing body").fold = true := by decide
+theorem art91_democracy :
+    art91.has 176 (law!"promote and practise democracy through regular, fair and free elections within the party").fold = true := by decide
+theorem art91_human_rights :
+    art91.has 358 (law!"respect and promote human rights and fundamental freedoms, and gender equality and equity").fold = true := by decide
+theorem art91_no_paramilitary :
+    art91.has 797 (law!"establish or maintain a paramilitary force, militia or similar organisation").fold = true := by decide
+theorem art91_no_bribery :
+    art91.has 865 (law!"engage in bribery or other forms of corruption").fold = true := by decide
+
+/-- Article 92: 594 folded characters. -/
+def art92 : Text := law!"reasonableandequitableallocationofairtimebystateownedandotherspecifiedcategoriesofbroadcastingmediatopoliticalpartieseithergenerallyorduringelectioncampaigns(b)theregulationoffreedomtobroadcastinordertoensurefairelectioncampaigning(c)theregulationofpoliticalparties(d)therolesandfunctionsofpoliticalparties(e)theregistrationandsupervisionofpoliticalparties(f)theestablishmentandmanagementofapoliticalpartiesfund(g)theaccountsandauditofpoliticalparties(h)restrictionsontheuseofpublicresourcestopromotetheinterestsofpoliticalpartiesand(i)anyothermattersnecessaryforthemanagementofpoliticalparties"
+
+theorem art92_airtime :
+    art92.has 0 (law!"reasonable and equitable allocation of airtime, by State- owned").fold = true := by decide
+theorem art92_broadcast :
+    art92.has 160 (law!"the regulation of freedom to broadcast in order to ensure fair election campaigning").fold = true := by decide
+theorem art92_fund :
+    art92.has 359 (law!"the establishment and management of a political parties fund").fold = true := by decide
+theorem art92_accounts :
+    art92.has 414 (law!"the accounts and audit of political parties").fold = true := by decide
+theorem art92_public_resources :
+    art92.has 454 (law!"restrictions on the use of public resources to promote the interests of political parties").fold = true := by decide
+
+/-- Article 93: 188 folded characters. -/
+def art93 : Text := law!"thereisestablishedaparliamentofkenyawhichshallconsistofthenationalassemblyandthesenate(2)thenationalassemblyandthesenateshallperformtheirrespectivefunctionsinaccordancewiththisconstitution"
+
+theorem art93_two_houses :
+    art93.has 36 (law!"which shall consist of the National Assembly and the Senate").fold = true := by decide
+theorem art93_functions :
+    art93.has 120 (law!"shall perform their respective functions in accordance with this Constitution").fold = true := by decide
+
+/-- Article 94: 935 folded characters. -/
+def art94 : Text := law!"thelegislativeauthorityoftherepublicisderivedfromthepeopleandatthenationallevelisvestedinandexercisedbyparliament(2)parliamentmanifeststhediversityofthenationrepresentsthewillofthepeopleandexercisestheirsovereignty(3)parliamentmayconsiderandpassamendmentstothisconstitutionandaltercountyboundariesasprovidedforinthisconstitution(4)parliamentshallprotectthisconstitutionandpromotethedemocraticgovernanceoftherepublic(5)nopersonorbodyotherthanparliamenthasthepowertomakeprovisionhavingtheforceoflawinkenyaexceptunderauthorityconferredbythisconstitutionorbylegislation(6)anactofparliamentorlegislationofacountythatconfersonanystateorganstateofficerorpersontheauthoritytomakeprovisionhavingtheforceoflawinkenyaascontemplatedinclause(5)shallexpresslyspecifythepurposeandobjectivesforwhichthatauthorityisconferredthelimitsoftheauthoritythenatureandscopeofthelawthatmaybemadeandtheprinciplesandstandardsapplicabletothelawmadeundertheauthority"
+
+theorem art94_derived :
+    art94.has 0 (law!"The legislative authority of the Republic is derived from the people").fold = true := by decide
+theorem art94_diversity :
+    art94.has 116 (law!"Parliament manifests the diversity of the nation, represents the will of the people").fold = true := by decide
+theorem art94_protect :
+    art94.has 331 (law!"Parliament shall protect this Constitution and promote the democratic governance").fold = true := by decide
+theorem art94_exclusive :
+    art94.has 418 (law!"No person or body, other than Parliament, has the power to make provision having the force of law").fold = true := by decide
+theorem art94_specification :
+    art94.has 731 (law!"shall expressly specify the purpose and objectives for which that authority is conferred, the limits of the authority").fold = true := by decide
+
+/-- Article 95: 776 folded characters. -/
+def art95 : Text := law!"thenationalassemblyrepresentsthepeopleoftheconstituenciesandspecialinterestsinthenationalassembly(2)thenationalassemblydeliberatesonandresolvesissuesofconcerntothepeople(3)thenationalassemblyenactslegislationinaccordancewithpart4ofthischapter(4)thenationalassembly(a)determinestheallocationofnationalrevenuebetweenthelevelsofgovernmentasprovidedinpart4ofchaptertwelve(b)appropriatesfundsforexpenditurebythenationalgovernmentandothernationalstateorgansand(c)exercisesoversightovernationalrevenueanditsexpenditure(5)thenationalassembly(a)reviewstheconductinofficeofthepresidentthedeputypresidentandotherstateofficersandinitiatestheprocessofremovingthemfromofficeand(b)exercisesoversightofstateorgans(6)thenationalassemblyapprovesdeclarationsofwarandextensionsofstatesofemergency"
+
+theorem art95_represents :
+    art95.has 19 (law!"represents the people of the constituencies and special interests").fold = true := by decide
+theorem art95_deliberates :
+    art95.has 119 (law!"deliberates on and resolves issues of concern to the people").fold = true := by decide
+theorem art95_allocates :
+    art95.has 267 (law!"determines the allocation of national revenue between the levels of government").fold = true := by decide
+theorem art95_appropriates :
+    art95.has 370 (law!"appropriates funds for expenditure by the national government").fold = true := by decide
+theorem art95_oversight :
+    art95.has 457 (law!"exercises oversight over national revenue and its expenditure").fold = true := by decide
+theorem art95_war :
+    art95.has 719 (law!"approves declarations of war and extensions of states of emergency").fold = true := by decide
+
+/-- Article 100: 169 folded characters. -/
+def art100 : Text := law!"parliamentshallenactlegislationtopromotetherepresentationinparliamentof(a)women(b)personswithdisabilities(c)youth(d)ethnicandotherminoritiesand(e)marginalisedcommunities"
+
+theorem art100_representation :
+    art100.has 0 (law!"Parliament shall enact legislation to promote the representation in Parliament").fold = true := by decide
+theorem art100_groups :
+    art100.has 74 (law!"women; (b) persons with disabilities; (c) youth; (d) ethnic and other minorities").fold = true := by decide
+
+/-- Article 104: 264 folded characters. -/
+def art104 : Text := law!"theelectorateunderarticles97and98havetherighttorecallthememberofparliamentrepresentingtheirconstituencybeforetheendofthetermoftherelevanthouseofparliament(2)parliamentshallenactlegislationtoprovideforthegroundsonwhichamembermayberecalledandtheproceduretobefollowed"
+
+theorem art104_recall :
+    art104.has 37 (law!"the right to recall the member of Parliament representing their constituency").fold = true := by decide
+theorem art104_legislation :
+    art104.has 200 (law!"the grounds on which a member may be recalled and the procedure to be followed").fold = true := by decide
+
+/-- Article 107: 316 folded characters. -/
+def art107 : Text := law!"atanysittingofahouseofparliament(a)thespeakerpresides(b)intheabsenceofthespeakerthedeputyspeakerpresidesand(c)intheabsenceofthespeakerandthedeputyspeakeranothermemberofthehouseelectedbythehousepresides(2)atajointsittingofthehousesofparliamentthespeakerofthenationalassemblyshallpresideassistedbythespeakerofthesenate"
+
+theorem art107_speaker :
+    art107.has 35 (law!"the Speaker presides").fold = true := by decide
+theorem art107_deputy :
+    art107.has 56 (law!"in the absence of the Speaker, the Deputy Speaker presides").fold = true := by decide
+theorem art107_other_member :
+    art107.has 153 (law!"another member of the House elected by the House presides").fold = true := by decide
+theorem art107_joint :
+    art107.has 242 (law!"the Speaker of the National Assembly shall preside, assisted by the Speaker of the Senate").fold = true := by decide
+
+/-- Article 117: 293 folded characters. -/
+def art117 : Text := law!"thereshallbefreedomofspeechanddebateinparliament(2)parliamentmayforthepurposeoftheorderlyandeffectivedischargeofthebusinessofparliamentprovideforthepowersprivilegesandimmunitiesofparliamentitscommitteestheleaderofthemajoritypartytheleaderoftheminoritypartythechairpersonsofcommitteesandmembers"
+
+theorem art117_freedom :
+    art117.has 0 (law!"There shall be freedom of speech and debate in Parliament").fold = true := by decide
+theorem art117_privileges :
+    art117.has 135 (law!"provide for the powers, privileges and immunities of Parliament").fold = true := by decide
+
+/-- Article 118: 367 folded characters. -/
+def art118 : Text := law!"conductitsbusinessinanopenmanneranditssittingsandthoseofitscommitteesshallbeopentothepublicand(b)facilitatepublicparticipationandinvolvementinthelegislativeandotherbusinessofparliamentanditscommittees(2)parliamentmaynotexcludethepublicoranymediafromanysittingunlessinexceptionalcircumstancestherelevantspeakerhasdeterminedthattherearejustifiablereasonsfortheexclusion"
+
+theorem art118_open :
+    art118.has 0 (law!"conduct its business in an open manner, and its sittings and those of its committees shall be open to the public").fold = true := by decide
+theorem art118_participation :
+    art118.has 97 (law!"facilitate public participation and involvement in the legislative and other business").fold = true := by decide
+theorem art118_exclusion :
+    art118.has 203 (law!"Parliament may not exclude the public, or any media, from any sitting").fold = true := by decide
+
+/-- Article 119: 191 folded characters. -/
+def art119 : Text := law!"everypersonhasarighttopetitionparliamenttoconsideranymatterwithinitsauthorityincludingtoenactamendorrepealanylegislation(2)parliamentshallmakeprovisionfortheprocedurefortheexerciseofthisright"
+
+theorem art119_petition :
+    art119.has 0 (law!"Every person has a right to petition Parliament to consider any matter within its authority").fold = true := by decide
+theorem art119_procedure :
+    art119.has 123 (law!"Parliament shall make provision for the procedure for the exercise of this right").fold = true := by decide
+
+/-- Article 120: 268 folded characters. -/
+def art120 : Text := law!"theofficiallanguagesofparliamentshallbekiswahilienglishandkenyansignlanguageandthebusinessofparliamentmaybeconductedinenglishkiswahiliandkenyansignlanguage(2)incaseofaconflictbetweendifferentlanguageversionsofanactofparliamenttheversionsignedbythepresidentshallprevail"
+
+theorem art120_languages :
+    art120.has 0 (law!"The official languages of Parliament shall be Kiswahili, English and Kenyan Sign language").fold = true := by decide
+theorem art120_conflict :
+    art120.has 158 (law!"In case of a conflict between different language versions of an Act of Parliament").fold = true := by decide
+theorem art120_president :
+    art120.has 226 (law!"the version signed by the President shall prevail").fold = true := by decide
+
+/-- Article 124: 765 folded characters. -/
+def art124 : Text := law!"eachhouseofparliamentmayestablishcommitteesandshallmakestandingordersfortheorderlyconductofitsproceedingsincludingtheproceedingsofitscommittees(2)parliamentmayestablishjointcommitteesconsistingofmembersofbothhousesandmayjointlyregulatetheprocedureofthosecommittees(3)theproceedingsofeitherhousearenotinvalidjustbecauseof(a)avacancyinitsmembershipor(b)thepresenceorparticipationofanypersonnotentitledtobepresentatortoparticipateintheproceedingsofthehouse(4)whenahouseofparliamentconsidersanyappointmentforwhichitsapprovalisrequiredunderthisconstitutionoranactofparliament(a)theappointmentshallbeconsideredbyacommitteeoftherelevanthouse(b)thecommitteesrecommendationshallbetabledinthehouseforapprovaland(c)theproceedingsofthecommitteeandthehouseshallbeopentothepublic"
+
+theorem art124_committees :
+    art124.has 0 (law!"Each House of Parliament may establish committees").fold = true := by decide
+theorem art124_joint :
+    art124.has 146 (law!"Parliament may establish joint committees consisting of members of both Houses").fold = true := by decide
+theorem art124_vacancy :
+    art124.has 323 (law!"a vacancy in its membership").fold = true := by decide
+theorem art124_approval :
+    art124.has 573 (law!"the appointment shall be considered by a committee of the relevant House").fold = true := by decide
+theorem art124_open :
+    art124.has 704 (law!"the proceedings of the committee and the House shall be open to the public").fold = true := by decide
+
+/-- Article 125: 403 folded characters. -/
+def art125 : Text := law!"eitherhouseofparliamentandanyofitscommitteeshaspowertosummonanypersontoappearbeforeitforthepurposeofgivingevidenceorprovidinginformation(2)forthepurposesofclause(1)ahouseofparliamentandanyofitscommitteeshasthesamepowersasthehighcourt(a)toenforcetheattendanceofwitnessesandexaminethemonoathaffirmationorotherwise(b)tocompeltheproductionofdocumentsand(c)toissueacommissionorrequesttoexaminewitnessesabroad"
+
+theorem art125_summon :
+    art125.has 44 (law!"has power to summon any person to appear before it for the purpose of giving evidence").fold = true := by decide
+theorem art125_same_powers :
+    art125.has 164 (law!"a House of Parliament and any of its committees has the same powers as the High Court").fold = true := by decide
+theorem art125_attendance :
+    art125.has 236 (law!"to enforce the attendance of witnesses and examine them on oath").fold = true := by decide
+theorem art125_documents :
+    art125.has 314 (law!"to compel the production of documents").fold = true := by decide
+theorem art125_abroad :
+    art125.has 354 (law!"issue a commission or request to examine witnesses abroad").fold = true := by decide
+
+/-- Article 128: 222 folded characters. -/
+def art128 : Text := law!"thereshallbeaclerkforeachhouseofparliamentappointedbytheparliamentaryservicecommissionwiththeapprovaloftherelevanthouse(2)theofficesoftheclerksandofficesofmembersofthestaffoftheclerksshallbeofficesintheparliamentaryservice"
+
+theorem art128_clerk :
+    art128.has 0 (law!"There shall be a Clerk for each House of Parliament").fold = true := by decide
+theorem art128_appointment :
+    art128.has 42 (law!"appointed by the Parliamentary Service Commission with the approval of the relevant House").fold = true := by decide
+theorem art128_service :
+    art128.has 183 (law!"shall be offices in the Parliamentary Service").fold = true := by decide
+
 /-- Article 62: 1606 folded characters. -/
 def art62 : Text := law!"landwhichattheeffectivedatewasunalienatedgovernmentlandasdefinedbyanactofparliamentinforceattheeffectivedate(b)landlawfullyheldusedoroccupiedbyanystateorganexceptanysuchlandthatisoccupiedbythestateorganaslesseeunderaprivatelease(c)landtransferredtothestatebywayofsalereversionorsurrender(d)landinrespectofwhichnoindividualorcommunityownershipcanbeestablishedbyanylegalprocess(e)landinrespectofwhichnoheircanbeidentifiedbyanylegalprocess(f)allmineralsandmineraloilsasdefinedbylaw(g)governmentforestsotherthanforeststowhicharticle63(2)(d)(i)appliesgovernmentgamereserveswatercatchmentareasnationalparksgovernmentanimalsanctuariesandspeciallyprotectedareas(h)allroadsandthoroughfaresprovidedforbyanactofparliament(i)allriverslakesandotherwaterbodiesasdefinedbyanactofparliament(j)theterritorialseatheexclusiveeconomiczoneandtheseabed(k)thecontinentalshelf(l)alllandbetweenthehighandlowwatermarks(m)anylandnotclassifiedasprivateorcommunitylandunderthisconstitutionand(n)anyotherlanddeclaredtobepubliclandbyanactofparliament(i)inforceattheeffectivedateor(ii)enactedaftertheeffectivedate(2)publiclandshallvestinandbeheldbyacountygovernmentintrustforthepeopleresidentinthecountyandshallbeadministeredontheirbehalfbythenationallandcommissionifitisclassifiedunder(a)clause(1)(a)(c)(d)or(e)and(b)clause(1)(b)otherthanlandheldusedoroccupiedbyanationalstateorgan(3)publiclandclassifiedunderclause(1)(f)to(m)shallvestinandbeheldbythenationalgovernmentintrustforthepeopleofkenyaandshallbeadministeredontheirbehalfbythenationallandcommission(4)publiclandshallnotbedisposedoforotherwiseusedexceptintermsofanactofparliament"
 

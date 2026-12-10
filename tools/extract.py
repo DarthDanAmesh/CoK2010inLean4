@@ -1219,6 +1219,345 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art82",
+        "label": "Article 82",
+        "start": "the delimitation by the Independent Electoral and Boundaries "
+                 "Commission",
+        "end": "other persons or groups with special needs.",
+        "quotes": [
+            ("delimitation",
+             "delimitation by the Independent Electoral and Boundaries "
+             "Commission of electoral units"),
+            ("registration",
+             "the continuous registration of citizens as voters"),
+            ("outside_kenya",
+             "the progressive registration of citizens residing outside Kenya"),
+            ("special_needs", "takes into account the special needs of"),
+        ],
+    },
+    {
+        "id": "art84",
+        "label": "Article 84",
+        "start": "In every election, all candidates and all political parties "
+                 "shall comply",
+        "end": "code of conduct prescribed by the Independent Electoral and "
+               "Boundaries Commission.",
+        "quotes": [
+            ("comply",
+             "all candidates and all political parties shall comply with the "
+             "code of conduct"),
+            ("code",
+             "the code of conduct prescribed by the Independent Electoral and "
+             "Boundaries Commission"),
+        ],
+    },
+    {
+        "id": "art86",
+        "label": "Article 86",
+        "start": "At every election, the Independent Electoral and Boundaries "
+                 "Commission shall ensure that",
+        "end": "including the safekeeping of election materials.",
+        "quotes": [
+            ("simple",
+             "the system is simple, accurate, verifiable, secure, accountable "
+             "and transparent"),
+            ("counting",
+             "the votes cast are counted, tabulated and the results announced "
+             "promptly"),
+            ("collation",
+             "the results from the polling stations are openly and accurately "
+             "collated"),
+            ("malpractice",
+             "appropriate structures and mechanisms to eliminate electoral "
+             "malpractice"),
+        ],
+    },
+    {
+        "id": "art90",
+        "label": "Article 90",
+        "start": "Elections for the seats in Parliament provided for under "
+                 "Articles 97",
+        "end": "won by candidates of the political party at the general "
+               "election.",
+        "quotes": [
+            ("party_lists",
+             "proportional representation by use of party lists"),
+            ("nominations",
+             "nominates and submits a list of all the persons who would stand "
+             "elected"),
+            ("alternates", "alternates between male and female candidates"),
+            ("diversity",
+             "each party list reflects the regional and ethnic diversity of "
+             "the people of Kenya"),
+        ],
+    },
+    {
+        "id": "art91",
+        "label": "Article 91",
+        "start": "have a national character as prescribed by an Act of Parliament",
+        "end": "accept or use public resources to promote its interests or its "
+               "candidates in elections.",
+        "quotes": [
+            ("national_character",
+             "have a national character as prescribed by an Act of Parliament"),
+            ("governing_body", "have a democratically elected governing body"),
+            ("democracy",
+             "promote and practise democracy through regular, fair and free "
+             "elections within the party"),
+            ("human_rights",
+             "respect and promote human rights and fundamental freedoms, and "
+             "gender equality and equity"),
+            ("no_paramilitary",
+             "establish or maintain a paramilitary force, militia or similar "
+             "organisation"),
+            ("no_bribery", "engage in bribery or other forms of corruption"),
+        ],
+    },
+    {
+        "id": "art92",
+        "label": "Article 92",
+        "start": "reasonable and equitable allocation of airtime",
+        "end": "any other matters necessary for the management of political "
+               "parties.",
+        "quotes": [
+            ("airtime",
+             "reasonable and equitable allocation of airtime, by State- owned"),
+            ("broadcast",
+             "the regulation of freedom to broadcast in order to ensure fair "
+             "election campaigning"),
+            ("fund",
+             "the establishment and management of a political parties fund"),
+            ("accounts", "the accounts and audit of political parties"),
+            ("public_resources",
+             "restrictions on the use of public resources to promote the "
+             "interests of political parties"),
+        ],
+    },
+    {
+        "id": "art93",
+        "label": "Article 93",
+        "start": "There is established a Parliament of Kenya",
+        "end": "shall perform their respective functions in accordance with "
+               "this Constitution.",
+        "quotes": [
+            ("two_houses",
+             "which shall consist of the National Assembly and the Senate"),
+            ("functions",
+             "shall perform their respective functions in accordance with this "
+             "Constitution"),
+        ],
+    },
+    {
+        "id": "art94",
+        "label": "Article 94",
+        "start": "The legislative authority of the Republic is derived from the "
+                 "people",
+        "end": "the principles and standards applicable to the law made under "
+               "the authority.",
+        "quotes": [
+            ("derived",
+             "The legislative authority of the Republic is derived from the "
+             "people"),
+            ("diversity",
+             "Parliament manifests the diversity of the nation, represents the "
+             "will of the people"),
+            ("protect",
+             "Parliament shall protect this Constitution and promote the "
+             "democratic governance"),
+            ("exclusive",
+             "No person or body, other than Parliament, has the power to make "
+             "provision having the force of law"),
+            ("specification",
+             "shall expressly specify the purpose and objectives for which that "
+             "authority is conferred, the limits of the authority"),
+        ],
+    },
+    {
+        "id": "art95",
+        "label": "Article 95",
+        "start": "The National Assembly represents the people of the "
+                 "constituencies",
+        "end": "approves declarations of war and extensions of states of "
+               "emergency.",
+        "quotes": [
+            ("represents",
+             "represents the people of the constituencies and special interests"),
+            ("deliberates",
+             "deliberates on and resolves issues of concern to the people"),
+            ("allocates",
+             "determines the allocation of national revenue between the levels "
+             "of government"),
+            ("appropriates",
+             "appropriates funds for expenditure by the national government"),
+            ("oversight",
+             "exercises oversight over national revenue and its expenditure"),
+            ("war",
+             "approves declarations of war and extensions of states of "
+             "emergency"),
+        ],
+    },
+    {
+        "id": "art100",
+        "label": "Article 100",
+        "start": "Parliament shall enact legislation to promote the "
+                 "representation in Parliament",
+        "end": "marginalised communities.",
+        "quotes": [
+            ("representation",
+             "Parliament shall enact legislation to promote the representation "
+             "in Parliament"),
+            ("groups",
+             "women; (b) persons with disabilities; (c) youth; (d) ethnic and "
+             "other minorities"),
+        ],
+    },
+    {
+        "id": "art104",
+        "label": "Article 104",
+        "start": "The electorate under Articles 97 and 98 have the right to "
+                 "recall",
+        "end": "the grounds on which a member may be recalled and the procedure "
+               "to be followed.",
+        "quotes": [
+            ("recall",
+             "the right to recall the member of Parliament representing their "
+             "constituency"),
+            ("legislation",
+             "the grounds on which a member may be recalled and the procedure "
+             "to be followed"),
+        ],
+    },
+    {
+        "id": "art107",
+        "label": "Article 107",
+        "start": "At any sitting of a House of Parliament",
+        "end": "assisted by the Speaker of the Senate.",
+        "quotes": [
+            ("speaker", "the Speaker presides"),
+            ("deputy",
+             "in the absence of the Speaker, the Deputy Speaker presides"),
+            ("other_member",
+             "another member of the House elected by the House presides"),
+            ("joint",
+             "the Speaker of the National Assembly shall preside, assisted by "
+             "the Speaker of the Senate"),
+        ],
+    },
+    {
+        "id": "art117",
+        "label": "Article 117",
+        "start": "There shall be freedom of speech and debate in Parliament",
+        "end": "the chairpersons of committees and members.",
+        "quotes": [
+            ("freedom",
+             "There shall be freedom of speech and debate in Parliament"),
+            ("privileges",
+             "provide for the powers, privileges and immunities of Parliament"),
+        ],
+    },
+    {
+        "id": "art118",
+        "label": "Article 118",
+        "start": "conduct its business in an open manner, and its sittings",
+        "end": "there are justifiable reasons for the exclusion.",
+        "quotes": [
+            ("open",
+             "conduct its business in an open manner, and its sittings and "
+             "those of its committees shall be open to the public"),
+            ("participation",
+             "facilitate public participation and involvement in the "
+             "legislative and other business"),
+            ("exclusion",
+             "Parliament may not exclude the public, or any media, from any "
+             "sitting"),
+        ],
+    },
+    {
+        "id": "art119",
+        "label": "Article 119",
+        "start": "Every person has a right to petition Parliament",
+        "end": "Parliament shall make provision for the procedure for the "
+               "exercise of this right.",
+        "quotes": [
+            ("petition",
+             "Every person has a right to petition Parliament to consider any "
+             "matter within its authority"),
+            ("procedure",
+             "Parliament shall make provision for the procedure for the "
+             "exercise of this right"),
+        ],
+    },
+    {
+        "id": "art120",
+        "label": "Article 120",
+        "start": "The official languages of Parliament shall be Kiswahili",
+        "end": "the version signed by the President shall prevail.",
+        "quotes": [
+            ("languages",
+             "The official languages of Parliament shall be Kiswahili, English "
+             "and Kenyan Sign language"),
+            ("conflict",
+             "In case of a conflict between different language versions of an "
+             "Act of Parliament"),
+            ("president", "the version signed by the President shall prevail"),
+        ],
+    },
+    {
+        "id": "art124",
+        "label": "Article 124",
+        "start": "Each House of Parliament may establish committees",
+        "end": "the proceedings of the committee and the House shall be open to "
+               "the public.",
+        "quotes": [
+            ("committees",
+             "Each House of Parliament may establish committees"),
+            ("joint",
+             "Parliament may establish joint committees consisting of members "
+             "of both Houses"),
+            ("vacancy", "a vacancy in its membership"),
+            ("approval",
+             "the appointment shall be considered by a committee of the "
+             "relevant House"),
+            ("open",
+             "the proceedings of the committee and the House shall be open to "
+             "the public"),
+        ],
+    },
+    {
+        "id": "art125",
+        "label": "Article 125",
+        "start": "Either House of Parliament, and any of its committees, has "
+                 "power to summon",
+        "end": "issue a commission or request to examine witnesses abroad.",
+        "quotes": [
+            ("summon",
+             "has power to summon any person to appear before it for the "
+             "purpose of giving evidence"),
+            ("same_powers",
+             "a House of Parliament and any of its committees has the same "
+             "powers as the High Court"),
+            ("attendance",
+             "to enforce the attendance of witnesses and examine them on oath"),
+            ("documents", "to compel the production of documents"),
+            ("abroad",
+             "issue a commission or request to examine witnesses abroad"),
+        ],
+    },
+    {
+        "id": "art128",
+        "label": "Article 128",
+        "start": "There shall be a Clerk for each House of Parliament",
+        "end": "offices of members of the staff of the Clerks shall be offices "
+               "in the Parliamentary Service.",
+        "quotes": [
+            ("clerk", "There shall be a Clerk for each House of Parliament"),
+            ("appointment",
+             "appointed by the Parliamentary Service Commission with the "
+             "approval of the relevant House"),
+            ("service", "shall be offices in the Parliamentary Service"),
+        ],
+    },
+    {
         "id": "art62",
         "label": "Article 62",
         "start": "land which at the effective date was unalienated government land",

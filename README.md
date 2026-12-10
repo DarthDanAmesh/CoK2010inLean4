@@ -9,7 +9,7 @@ The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
 text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
 The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
 it is not used here. `tools/articles.py` lists all 264 articles and marks the
-176 the model covers and the 88 it does not; it fails unless the table of
+195 the model covers and the 69 it does not; it fails unless the table of
 contents and the body headers both yield Articles 1 to 264. `tools/citemap.py`
 prints the reference edges among the unmodelled articles, any cycles, and a
 write order that puts dependencies first.
@@ -52,6 +52,7 @@ write order that puts dependencies first.
 | 38, 46, 47 | three political-choice rights, two election objects, three adult-citizen rights; four consumer rights; two requirements for the fair-administrative-action legislation | `politicalChoiceRights` = 3, `electionObjects` = 2, `adultPoliticalRights` = 3, `consumerRights` = 4, `administrativeLegislationItems` = 2 |
 | 50, 51, 53 | seventeen fair-trial guarantees, two record entitlements and two retrial grounds; two legislative items for detained persons; six child rights and two conditions on a child's detention | `fairTrialGuarantees` = 17, `trialRecordEntitlements` = 2, `retrialGrounds` = 2, `detainedPersonLegislationItems` = 2, `childRights` = 6, `childDetentionConditions` = 2 |
 | 19, 20, 34–36, 40, 41, 44, 45, 55–57, 59 | three properties of Bill of Rights rights; two application duties, two interpretation objects, three resource principles; two State media prohibitions, two licensing conditions, three State-media duties, three media-body duties; two objects of access to information; two registration safeguards; two dimensions of the property right, two bases of deprivation, two compensation requirements, and no protection for unlawful acquisitions; four worker, two employer and three union rights; two community cultural rights; two marriage-recognition items; four youth measures, five minority measures, four older-person rights; eleven Commission functions, at least two successor commissions, three restructuring rules | `billOfRightsProperties` = 3, `applicationDuties` = 2, `interpretationObjects` = 2, `resourcePrinciples` = 3, `mediaStateProhibitions` = 2, `licensingConditions` = 2, `stateMediaDuties` = 3, `mediaBodyDuties` = 3, `informationAccessObjects` = 2, `registrationSafeguards` = 2, `propertyRightDimensions` = 2, `deprivationBases` = 2, `compensationRequirements` = 2, `unlawfulAcquisitionsProtected` = false, `workerRights` = 4, `employerRights` = 2, `unionRights` = 3, `communityCulturalRights` = 2, `marriageRecognitionItems` = 2, `youthMeasures` = 4, `minorityMeasures` = 5, `olderPersonRights` = 4, `equalityCommissionFunctions` = 11, `successorCommissionMinimum` = 2, `restructuringRules` = 3 |
+| 82, 84, 86, 90–95, 100, 104, 107, 117–120, 124, 125, 128 | five election-law subjects, three voting qualities and two special-needs groups; four Commission duties at every election; three party-list rules; eight party requirements and five prohibitions; nine subjects for the party legislation; two Houses; four specifications for delegated law-making; three Assembly revenue powers and two oversight functions; five groups whose representation legislation must promote; three ways to preside; two duties of openness; three official languages; two grounds on which proceedings stay valid and three steps to approve an appointment; three summons powers | `electionLegislationSubjects` = 5, `votingQualities` = 3, `specialNeedsGroups` = 2, `commissionElectionDuties` = 4, `proportionalListRules` = 3, `partyRequirements` = 8, `partyProhibitions` = 5, `partyLegislationSubjects` = 9, `housesOfParliament` = 2, `delegationSpecifications` = 4, `assemblyRevenuePowers` = 3, `assemblyOversightFunctions` = 2, `representationPromotionGroups` = 5, `sittingPresiders` = 3, `parliamentOpennessDuties` = 2, `parliamentLanguages` = 3, `proceedingsValidityExclusions` = 2, `appointmentApprovalSteps` = 3, `summonsCourtPowers` = 3 |
 | 174, 181, 185, 186, 189–191, 195, 196 | nine objects of devolution; four removal grounds; two plan objects; four allocation rules; three duties between governments; two intervention grounds and four requirements; two prevalence routes and three conditions; three summons powers; two participation duties | `devolutionObjects` = 9, `governorRemovalGrounds` = 4, `countyPlanObjects` = 2, `functionAllocationRules` = 4, `intergovernmentalDuties` = 3, `interventionGrounds` = 2, `interventionRequirements` = 4, `prevalenceRoutes` = 2, `prevalenceConditions` = 3, `summonsPowers` = 3, `participationDuties` = 2 |
 | 176, 178, 183, 187 | two parts of a county government; two presiding options; four executive-committee functions; two transfer conditions and two arrangements | `countyGovernmentComponents` = 2, `presidingOptions` = 2, `executiveCommitteeFunctions` = 4, `transferConditions` = 2, `transferArrangements` = 2 |
 | 62, 63 | fourteen public-land categories, split five county, eight national and one Act-declared; four community-land categories, three kinds under (2)(d) | `publicLandCategories` = 14, `the_public_land_split`, `communityLandCategories` = 4, `communityLandHeldKinds` = 3 |
@@ -161,6 +162,13 @@ Article 41: 4 worker rights, 2 employer rights, 3 union rights
 Article 44: 2 community cultural rights; Article 45: 2 marriage recognition items
 Article 55: 4 youth measures; Article 56: 5 minority measures; Article 57: 4 older-person rights
 Article 59: 11 Commission functions, at least 2 successor commissions, 3 restructuring rules
+Article 82: 5 election-law subjects, 3 voting qualities, 2 special-needs groups
+Article 86: 4 Commission duties at every election; Article 90: 3 party-list rules
+Article 91: 8 party requirements, 5 prohibitions; Article 92: 9 legislation subjects
+Article 93: 2 Houses; Article 94: 4 specifications for delegated law-making
+Article 95: 3 revenue powers, 2 oversight functions; Article 100: 5 groups
+Article 107: 3 presiding options; Article 118: 2 openness duties; Article 120: 3 languages
+Article 124: 2 validity exclusions, 3 approval steps; Article 125: 3 summons powers
 Article 137: 2000 voters in each of 24 counties
 Article 141: sworn in on the first Tuesday after day 14, or the day after a 7-day wait
 Article 152: 14-22 Secretaries; mover 88, committee at 117, dismissal at 175
@@ -205,7 +213,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-689 such theorems for the articles and 49 for the Fifth Schedule's rows: 738 in
+758 such theorems for the articles and 49 for the Fifth Schedule's rows: 807 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -363,15 +371,15 @@ verbatim.
 - The word-list audits are curated lists, not proofs: they can miss a figure
   phrased in words not listed, and they read body slices rather than the
   extractor's anchors. A supplemental vocabulary (quorum, limit, minimum and
-  maximum, quota, ratio, proportion, generations) produced three hits in three
-  of the 88 unmodelled articles: 90's "in proportion", 201's "generations", and
-  120's "Quorum", which is the swallowed heading of modelled 121. The one
-  threshold the wider pass found, 68(2)'s delegated acreages, is now modelled.
-  The tightened numeral-and-period scan returns 26 hits in 23 of the 88, and
+  maximum, quota, ratio, proportion, generations) produced one hit in one of
+  the 69 unmodelled articles: 201's "generations". The one threshold the wider
+  pass found, 68(2)'s delegated acreages, is now modelled; 90's "in
+  proportion" and 120's "Quorum" heading became modelled with their articles.
+  The tightened numeral-and-period scan returns 22 hits in 19 of the 69, and
   none is a cardinal figure: they are chapter and Schedule headings caught at
-  slice ends (3, 6, 11, 18, 72, 74, 79, 92, 95, 128, 173, 231, 237, 247, 254,
-  262, 264), "any one or more" (234, 258), a bare "majority party" (117), and
-  annual recurrences (132's once-a-year address, 220 and 224's budgets).
+  slice ends (3, 6, 11, 18, 72, 74, 79, 173, 231, 237, 247, 254, 262, 264),
+  "any one or more" (234, 258), and annual recurrences (132's once-a-year
+  address, 220 and 224's budgets).
 - Articles 10, 24, 43 and 68 are modelled for their enumerations, not their
   content. 10 counts three binding occasions and four value clusters; 43 counts
   six economic and social rights; 24 counts five limitation factors, three
@@ -447,6 +455,16 @@ verbatim.
   four acts and 39's three numbered rights, which are prose rather than a
   lettered list; 26(4)'s abortion grounds end in "or if permitted by any other
   written law" and are not a closed list either.
+- Chapters Seven and Eight are counted the same way. 82(1)(a)-(e), 82(2)(a)-(c),
+  82(2)(c)(i)-(ii), 86(a)-(d), 90(2)(a)-(c), 91(1)(a)-(h), 91(2)(a)-(e),
+  92(a)-(i), 95(4)(a)-(c), 95(5)(a)-(b), 100(a)-(e), 107(1)(a)-(c),
+  118(1)(a)-(b), 124(3)(a)-(b), 124(4)(a)-(c) and 125(2)(a)-(c) are closed
+  lettered lists. 92(i) and 125(2)'s powers are counted at the level the clause
+  enumerates, not inside their examples, and 91(1)(e)'s "including" sits inside
+  an item already counted. Three counts are prose lists of named things, taken
+  like 108(1)'s two leaders: 93(1)'s two Houses, 94(6)'s four specifications and
+  120(1)'s three languages. Articles 84, 104, 117, 119 and 128 state duties or
+  procedures with no list and are quotation coverage only.
 - A figure the Constitution hands to legislation is a `Figure`, not a `Nat`
   (`Kenya/Structure.lean`): 68(2)(c)(i)'s acreages are `delegated`, and the
   theorem `the_acreages_are_delegated` says the value is `none`. A duty with no
@@ -479,7 +497,7 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             738 quotation theorems
+                             807 quotation theorems
   Kenya/Structure.lean       stated versus delegated figures; a delegated
                              figure carries no value, 2 theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
@@ -520,8 +538,9 @@ constitution/
                              the delegated acreages and tree cover, 11 theorems
   Kenya/Removal.lean         Articles 144-145: thresholds, tribunal, clocks,
                              25 theorems
-  Kenya/Parliament.lean      Chapter Seven remainder: a skeleton with the
-                             chapter map, no theorems yet
+  Kenya/Parliament.lean      Articles 82-128: elections law, political
+                             parties, the two Houses, committees and officers,
+                             19 theorems
   Kenya/PublicService.lean   Chapter Thirteen remainder: a skeleton with the
                              chapter map, no theorems yet
   Kenya/Representation.lean  Articles 83-127: candidacy, majorities, the Senate,
@@ -545,41 +564,39 @@ constitution/
   tools/citemap.py           the reference edges, cycles and a write order
 ```
 
-## Where the remaining 88 live
+## Where the remaining 69 live
 
 The layout is thematic, not one file per chapter. A chapter is split only where
 its articles already belong to different themes (Chapter 4's rights sit in
 `Rights.lean`, Chapter 5's land articles in `Land.lean`). New files exist only
-for clusters with no home: `Parliament.lean` (Chapter Seven) and
+for clusters with no home: `Parliament.lean` (Chapters Seven and Eight) and
 `PublicService.lean` (Chapter Thirteen). Each file's docstring names the
-articles it will take.
+articles it takes.
 
 | Chapter | Remaining articles | Home | Working kind |
 |---|---|---|---|
 | 1-3 | 1-8, 11-13, 16, 18 | `Constitution.lean` | Q |
 | 5 | 60, 61, 64, 66, 67, 71, 72 | `Land.lean` | E: 60, 61, 64, 67; Q: 66, 71, 72 |
 | 6 | 73, 74, 79 | `Ethics.lean` | Q |
-| 7 | 82, 84, 86, 90-95, 100, 104, 107, 117-120, 124, 125, 128 | `Parliament.lean` | mixed; read before counting |
-| 8 | 129-132, 135, 143, 150, 151, 153 | `Executive.lean` | Q |
+| 9 | 129-132, 135, 143, 150, 151, 153 | `Executive.lean` | Q |
 | 10 | 159, 160, 172, 173 | `Judiciary.lean` | Q |
-| 12 | 201, 202, 205-210, 212, 214, 216, 219, 220, 224, 226, 227 | `Finance.lean` | Q |
-| 13 | 231, 234-237 | `PublicService.lean` | Q |
-| 14 | 242-244, 247, 248 | `Security.lean` | Q |
-| 15 | 249, 252-254 | `Commissions.lean` | Q |
-| 16 | 258 | `Amendment.lean` | Q |
+| 12 | 201, 202, 205-210, 212, 214, 216, 219, 220, 224, 226, 227, 231 | `Finance.lean` | Q |
+| 13 | 234-237 | `PublicService.lean` | Q |
+| 14 | 242-244, 247 | `Security.lean` | Q |
+| 15 | 248, 249, 252-254 | `Commissions.lean` | Q |
+| 17 | 258 | `Amendment.lean` | Q |
 | 18 | 262, 264 | `Transition.lean` | Q |
 
 `E` means a closed list whose count is defensible; `Q` means quotation coverage
 only. `D` — a figure handed to an Act — does not occur in the remainder: every
 remaining "Parliament shall enact legislation" clause is a duty with no number,
 so `Figure.delegated` would misrepresent it. The kinds are a working
-classification from reading the clauses, not a substitute for the reading still
-to be done in Chapter 7. Chapter Eleven is fully covered: the reading found
-three lists introduced by "in particular" (184(1), 190(4), 200(2)) and one
-introduced by "including" (189(4)), all quoted but left uncounted. Chapter Four
-is fully covered too: 23(3), 32(2) and 21(3) are "including" lists and 26(4)
-ends in "any other written law", so they are quoted without a count, as are
-21(1)'s five verbs, 37's four acts and 39's three numbered rights.
+classification from reading the clauses. Chapters Four, Seven, Eight and Eleven
+are now fully covered: the readings found three "in particular" lists (184(1),
+190(4), 200(2)) and one "including" list (189(4)) in Chapter Eleven, and
+"including" lists in 23(3), 32(2) and 21(3) of Chapter Four, all quoted without
+a count. Chapter Seven's 82-92 and Chapter Eight's 93-128 are counted where the
+clause enumerates and quoted elsewhere.
 
 ## Design note
 
