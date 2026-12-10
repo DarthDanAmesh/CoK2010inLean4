@@ -9,7 +9,7 @@ The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
 text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
 The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
 it is not used here. `tools/articles.py` lists all 264 articles and marks the
-120 the model covers and the 144 it does not; it fails unless the table of
+127 the model covers and the 137 it does not; it fails unless the table of
 contents and the body headers both yield Articles 1 to 264. `tools/citemap.py`
 prints the reference edges among the unmodelled articles, any cycles, and a
 write order that puts dependencies first.
@@ -50,9 +50,9 @@ write order that puts dependencies first.
 | 42, 70 | two limbs of the environmental right; three remedies, with no proof of loss | `environmentRightLimbs` = 2, `environmentalRemedies` = 3, `lossNeedNotBeShown` = false |
 | 62, 63 | fourteen public-land categories, split five county, eight national and one Act-declared; four community-land categories, three kinds under (2)(d) | `publicLandCategories` = 14, `the_public_land_split`, `communityLandCategories` = 4, `communityLandHeldKinds` = 3 |
 | 75, 80 | three conflicts of interest; four matters for the leadership legislation | `conflictDuties` = 3, `leadershipLegislationItems` = 4 |
-| 96, 109 | four Senate functions; four routing rules for Bills | `senateFunctions` = 4, `billRoutingRules` = 4 |
+| 96, 108, 109 | four Senate functions; two party leaders ranked after the Speaker; four routing rules for Bills | `senateFunctions` = 4, `partyLeaders` = 2, `precedenceRanks` = 3, `billRoutingRules` = 4 |
 | 154–156, 161 | four Secretary-to-the-Cabinet functions, one Principal Secretary per department, three Attorney-General functions, three named judicial offices | `secretaryToCabinetFunctions` = 4, `principalSecretariesPerDepartment` = 1, `attorneyGeneralFunctions` = 3, `judiciaryOffices` = 3 |
-| 232, 238 | nine public-service values in two spheres, three equal-opportunity groups; four principles of national security | `publicServiceValues` = 9, `publicServiceSpheres` = 2, `equalOpportunityGroups` = 3, `securityPrinciples` = 4 |
+| 232, 238–240 | nine public-service values in two spheres, three equal-opportunity groups; four principles of national security; three security organs and three partisan prohibitions; nine Council members and two deployment approvals | `publicServiceValues` = 9, `publicServiceSpheres` = 2, `equalOpportunityGroups` = 3, `securityPrinciples` = 4, `securityOrgans` = 3, `partisanProhibitions` = 3, `securityCouncilMembers` = 9, `deploymentApprovals` = 2 |
 | 77(3) | at most two concurrent remunerative positions | `concurrentPositions` = 2 |
 | 83, 85, 88 | voter bars, independent candidates, Commission cooling | `voterBarYears`, `independentQuietMonths`, `commissionCoolingYears` |
 | 99, 102, 103, 105 | candidate bars, 6-month wartime extensions, absence, 6-month petition | `wartimeLimitMonths` = 12, `absenceSittings` = 8, `petitionMonths` = 6 |
@@ -61,7 +61,8 @@ write order that puts dependencies first.
 | 122, 126 | majority of members present; first sitting within 30 days | `majorityThreshold`, `firstSittingDays` = 30 |
 | 133, 142, 148, 157, 158 | mercy committee of seven; two presidential terms; one eight-year DPP term, a seven-member removal tribunal | `mercyCommitteeMin` = 7, `presidentialTermLimit`, `dppTermYears` = 8, `dppTribunalSize` = 7 |
 | 137, 139–141, 146, 149, 152, 158 | nomination and succession, petitions, Cabinet, DPP | `nominatingVoters` = 2000, `hearingDays` = 14, `dismissalVotes` = 175 |
-| 163, 164, 165, 166, 167, 170, 171 | the courts, their panels and the eleven-seat Judicial Service Commission | `supremeCourtSize` = 7, `highCourtPanelFloor` = 3, `jscMembers` = 11 |
+| 134, 147 | six powers withheld across two temporary periods; three Deputy President functions and no other office | `withheldPowers` = 6, `temporaryIncumbencyPeriods` = 2, `deputyFunctions` = 3, `deputyOtherOffices` = 0 |
+| 162–167, 169–171 | four superior courts, two with High Court status; four subordinate courts, three named; the courts, their panels and the eleven-seat Judicial Service Commission | `superiorCourtTypes` = 4, `highCourtStatusCourts` = 2, `subordinateCourtTypes` = 4, `supremeCourtSize` = 7, `highCourtPanelFloor` = 3, `jscMembers` = 11 |
 | 175, 179, 180, 182, 188, 192, 193, 194 | gender rule in counties, committee size, terms, suspension | `executiveCeiling`, `governorTermLimit`, `countyAbsenceSittings` = 8 |
 | 211, 213, 215, 217, 218, 221–223, 225, 228, 229, 230, 233 | allocation resolution, revenue bills, stopped transfers, finance officers | `resolutionAmendmentVotes` = 233, `craMembers` = 9, `srcMembers` = 14 |
 | 241, 245, 246, 250, 251 | the Defence Council, the Inspector-General, the police commission | `defenceCommanders` = 3, `igTermYears` = 4, `npscMembers` = 9 |
@@ -129,6 +130,13 @@ Article 156: 3 statutory functions for the Attorney-General
 Article 161: 3 named offices, plus any registrar the Commission establishes
 Article 232: 9 values, 2 spheres, 3 groups to be given equal opportunity
 Article 238: national security is pursued under 4 principles
+Article 239: 3 organs, 3 partisan prohibitions, subordinate to civilian authority
+Article 240: National Security Council of 9, 2 deployment approvals
+Article 108: 2 party leaders, ranked after the Speaker in 3 places
+Article 134: 6 powers withheld across 2 temporary periods
+Article 147: 3 Deputy President functions, 0 other offices
+Article 162: 4 superior court kinds, 2 with High Court status
+Article 169: 3 named subordinate courts and 1 by Act, 4 in all
 Article 137: 2000 voters in each of 24 counties
 Article 141: sworn in on the first Tuesday after day 14, or the day after a 7-day wait
 Article 152: 14-22 Secretaries; mover 88, committee at 117, dismissal at 175
@@ -173,7 +181,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-448 such theorems for the articles and 49 for the Fifth Schedule's rows: 497 in
+486 such theorems for the articles and 49 for the Fifth Schedule's rows: 535 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -332,11 +340,11 @@ verbatim.
   phrased in words not listed, and they read body slices rather than the
   extractor's anchors. A supplemental vocabulary (quorum, limit, minimum and
   maximum, quota, ratio, proportion, generations) produced four hits in four of
-  the 144 unmodelled articles: 40's "limit", 90's "in proportion", 201's
+  the 137 unmodelled articles: 40's "limit", 90's "in proportion", 201's
   "generations", and 120's "Quorum", which is the swallowed heading of modelled
   121. The one threshold the wider pass found, 68(2)'s delegated acreages, is
-  now modelled. The tightened numeral-and-period scan returns 46 hits in 33 of
-  the 144, and none is a cardinal figure: they are chapter and Schedule
+  now modelled. The tightened numeral-and-period scan returns 40 hits in 30 of
+  the 137, and none is a cardinal figure: they are chapter and Schedule
   headings caught at slice ends, "one level of government" (186, 187, 191, 200,
   234), and annual recurrences (132's address, 220 and 224's budgets, 240's
   report).
@@ -371,6 +379,17 @@ verbatim.
   96(1)-(4). 109's four rules are 109(2)-(5): the permission for any Bill to
   originate in the Assembly is narrowed by the three clauses after it, and the
   money-Bill rule defers to 114.
+- The newest enumerations follow the same rule. 108 counts 108(1)'s two leaders,
+  and 108(4) ranks three — Speaker, majority leader, minority leader. 134(1)
+  gives two temporary periods and 134(2)(a)-(f) six withheld powers. 147 counts
+  147(1)-(3) as three functions, and 147(4)'s ban on other office is recorded as
+  zero. 162(1) names three superior courts and treats clause (2)'s courts as a
+  fourth kind, two of them (labour, land); 169(1) names three subordinate courts
+  and counts an Act-established court or tribunal as the fourth. 239(1) names
+  three organs and 239(3) three prohibitions, while its civilian-supremacy
+  clause (5) states no figure. 240(2) seats nine office-holders and 240(8) gives
+  two deployment approvals. The text prints none of these numbers; they come
+  from the letters, so they are derived structure like the counts above.
 - A figure the Constitution hands to legislation is a `Figure`, not a `Nat`
   (`Kenya/Structure.lean`): 68(2)(c)(i)'s acreages are `delegated`, and the
   theorem `the_acreages_are_delegated` says the value is `none`. A duty with no
@@ -403,7 +422,7 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             497 quotation theorems
+                             535 quotation theorems
   Kenya/Structure.lean       stated versus delegated figures; a delegated
                              figure carries no value, 2 theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
@@ -427,29 +446,32 @@ constitution/
   Kenya/Ethics.lean          Articles 75-80: conflicts of interest, financial
                              probity, citizenship, concurrent positions and the
                              leadership legislation, 6 theorems
-  Kenya/Executive.lean       Articles 133-158: succession, Cabinet, secretaries,
-                             Attorney-General, mercy, DPP, 22 theorems
+  Kenya/Executive.lean       Articles 133-158: succession, temporary incumbency,
+                             Cabinet, the Deputy President, secretaries, the
+                             Attorney-General, mercy, DPP, 26 theorems
   Kenya/Finance.lean         Articles 211-233: allocations, revenue bills, stops,
                              finance officers, commissions, public-service
                              values, 27 theorems
   Kenya/Interpretation.lean  Articles 259 and 260: day counting, ages and the
                              financial year, 9 theorems
-  Kenya/Judiciary.lean       Articles 161-171: the courts, their offices, judge
-                             removal and the JSC, 33 theorems
+  Kenya/Judiciary.lean       Articles 161-171: the courts and their kinds, their
+                             offices, judge removal and the JSC, 37 theorems
   Kenya/Land.lean            Articles 62, 63, 65, 68 and 69: the public-land
                              classification, community land, the 99-year lease,
                              the delegated acreages and tree cover, 11 theorems
   Kenya/Removal.lean         Articles 144-145: thresholds, tribunal, clocks,
                              25 theorems
   Kenya/Representation.lean  Articles 83-127: candidacy, majorities, the Senate,
-                             money Bills, Bill routing, clocks, 22 theorems
+                             party leaders, money Bills, Bill routing, clocks,
+                             24 theorems
   Kenya/Rights.lean          Articles 22-70: standing, limitation, expression,
                              the environment, economic rights, appearance,
                              disability and emergency, 27 theorems
   Kenya/Schedule.lean        Fifth Schedule counts and the 261 clock,
                              21 theorems
-  Kenya/Security.lean        Article 238: national security and its four
-                             principles, 1 theorem
+  Kenya/Security.lean        Articles 238-240: national security, its four
+                             principles, the three organs and the nine-member
+                             Council, 5 theorems
   Kenya/Transition.lean      Sixth Schedule: the transitional clocks and the
                              converted lease, 13 theorems
   tools/extract.py           PDF -> Source.lean, with the SHA-256 pin

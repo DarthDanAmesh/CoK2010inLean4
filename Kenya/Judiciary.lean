@@ -6,15 +6,18 @@ import Kenya.Constitution
 Article 168: a fourteen-day suspension, a seven-member tribunal in either of its
 two shapes, an appeal lodged within ten days, and the President acting on the
 later of the appeal deadline and the end of any appeal actually taken.
-Article 163: a seven-judge Supreme Court with a five-judge quorum. Article 164: a
-Court of Appeal of at least twelve. Article 165: a substantial question of law
-goes to an odd panel of at least three. Article 166: fifteen years' experience for
-the Supreme Court, ten for the Court of Appeal and the High Court. Article 167:
-retirement at seventy, election at sixty-five, a ten-year Chief Justiceship.
-Article 170: three Kadhis besides the Chief Kadhi. Article 171: fifteen-year
-advocates and two five-year terms on the Commission. Article 161: three named
-offices, with further registrars at the Commission's discretion. `Kenya.Source`
-proves each figure stands in the text; this file checks the arithmetic.
+Article 162: four kinds of superior court, two of them with the status of the
+High Court. Article 163: a seven-judge Supreme Court with a five-judge quorum.
+Article 164: a Court of Appeal of at least twelve. Article 165: a substantial
+question of law goes to an odd panel of at least three. Article 166: fifteen
+years' experience for the Supreme Court, ten for the Court of Appeal and the
+High Court. Article 167: retirement at seventy, election at sixty-five, a
+ten-year Chief Justiceship. Article 169: four subordinate courts, three of them
+named. Article 170: three Kadhis besides the Chief Kadhi. Article 171:
+fifteen-year advocates and two five-year terms on the Commission. Article 161:
+three named offices, with further registrars at the Commission's discretion.
+`Kenya.Source` proves each figure stands in the text; this file checks the
+arithmetic.
 
 What is not modelled: the grounds in 168(1) and the petition route in
 168(2)-(4), and how the Supreme Court handles an appeal. The three-year
@@ -106,6 +109,20 @@ theorem a_quick_appeal_does_not_advance_the_day :
 theorem a_slow_appeal_moves_the_day :
     actDay 100 (some 130) = 130 := by decide
 
+/-! ## Article 162: the system of courts -/
+
+/-- 162(1)-(2): the three named superior courts, plus the courts given the
+status of the High Court for labour and for land. -/
+def superiorCourtTypes : Nat := 3 + 1
+
+/-- 162(2)(a)-(b): employment and labour relations; environment and land. -/
+def highCourtStatusCourts : Nat := 2
+
+theorem four_superior_court_types : superiorCourtTypes = 4 := by decide
+
+theorem two_courts_with_high_court_status : highCourtStatusCourts = 2 := by
+  decide
+
 /-! ## Article 163: the Supreme Court -/
 
 /-- 163(1)(c): besides the Chief Justice and the Deputy Chief Justice. -/
@@ -165,6 +182,23 @@ theorem chief_justice_term : chiefJusticeTermYears = 10 := by decide
 
 /-- The election window opens five years before compulsory retirement. -/
 theorem early_window : retirementAge - earlyRetirementAge = 5 := by decide
+
+/-! ## Article 169: the subordinate courts -/
+
+/-- 169(1)(a)-(c): the Magistrates courts, the Kadhis' courts, the Courts
+Martial. -/
+def namedSubordinateCourts : Nat := 3
+
+/-- 169(1)(d): any other court or local tribunal established by an Act. -/
+def actEstablishedSubordinateCourts : Nat := 1
+
+/-- The four kinds of subordinate court in 169(1). -/
+def subordinateCourtTypes : Nat :=
+  namedSubordinateCourts + actEstablishedSubordinateCourts
+
+theorem three_named_subordinate_courts : namedSubordinateCourts = 3 := by decide
+
+theorem subordinate_courts_are_four : subordinateCourtTypes = 4 := by decide
 
 /-! ## Article 170: the Kadhi's courts -/
 
@@ -249,5 +283,7 @@ theorem three_judiciary_offices : judiciaryOffices = 3 := by decide
 #eval s!"Article 163: Supreme Court {supremeCourtSize} judges, quorum {supremeQuorum}; Court of Appeal at least {appealJudgesFloor}"
 #eval s!"Article 167: retire at {retirementAge}, elect at {earlyRetirementAge}; Chief Justice at most {chiefJusticeTermYears} years"
 #eval s!"Article 165: a substantial question of law goes to {highCourtPanelFloor} or more judges, always an odd number"
+#eval s!"Article 162: {superiorCourtTypes} superior court kinds, {highCourtStatusCourts} with High Court status"
+#eval s!"Article 169: {namedSubordinateCourts} named subordinate courts and {actEstablishedSubordinateCourts} by Act, {subordinateCourtTypes} in all"
 
 end Kenya

@@ -660,6 +660,20 @@ def art126 : Text := law!"asittingofeitherhousemaybeheldatanyplacewithinkenyaand
 theorem art126_first_sitting :
     art126.has 225 (law!"not more than thirty days after the election").fold = true := by decide
 
+/-- Article 134: 865 folded characters. -/
+def art134 : Text := law!"apersonwhoholdstheofficeofpresidentorwhoisauthorisedintermsofthisconstitutiontoexercisethepowersofthepresident(a)duringtheperiodcommencingonthedateofthefirstvoteinapresidentialelectionandendingwhenthenewlyelectedpresidentassumesofficeor(b)whilethepresidentisabsentorincapacitatedoratothertimescontemplatedinarticle147(3)maynotexercisethepowersofthepresidentspecifiedinclause(2)(2)thepowersreferredtoinclause(1)are(a)thenominationorappointmentofthejudgesofthesuperiorcourts(b)thenominationorappointmentofanyotherpublicofficerwhomthisconstitutionorlegislationrequiresthepresidenttoappoint(c)thenominationorappointmentordismissalofcabinetsecretariesandotherstateorpublicofficers(d)thenominationorappointmentordismissalofahighcommissionerambassadorordiplomaticorconsularrepresentative(e)thepowerofmercyand(f)theauthoritytoconferhonoursinthenameofthepeopleandtherepublic"
+
+theorem art134_first_vote :
+    art134.has 113 (law!"during the period commencing on the date of the first vote in a presidential election").fold = true := by decide
+theorem art134_absent :
+    art134.has 239 (law!"while the President is absent or incapacitated").fold = true := by decide
+theorem art134_judges :
+    art134.has 416 (law!"the nomination or appointment of the judges of the superior courts").fold = true := by decide
+theorem art134_mercy :
+    art134.has 783 (law!"the power of mercy").fold = true := by decide
+theorem art134_honours :
+    art134.has 804 (law!"the authority to confer honours in the name of the people and the Republic").fold = true := by decide
+
 /-- Article 137(1): 528 folded characters. -/
 def art137 : Text := law!"apersonqualifiesfornominationasapresidentialcandidateiftheperson(a)isacitizenbybirth(b)isqualifiedtostandforelectionasamemberofparliament(c)isnominatedbyapoliticalpartyorisanindependentcandidateand(d)isnominatedbynotfewerthantwothousandvotersfromeachofamajorityofthecounties(2)apersonisnotqualifiedfornominationasapresidentialcandidateiftheperson(a)owesallegiancetoaforeignstateor(b)isapublicofficerorisactinginanystateorotherpublicoffice(3)clause(2)(b)shallnotapplyto(a)thepresident(b)thedeputypresidentor(c)amemberofparliament"
 
@@ -703,6 +717,18 @@ def art146 : Text := law!"theofficeofpresidentshallbecomevacantiftheholderoftheo
 
 theorem art146_vacancy_election :
     art146.has 501 (law!"an election to the office of President shall be held within sixty days").fold = true := by decide
+
+/-- Article 147: 478 folded characters. -/
+def art147 : Text := law!"thedeputypresidentshallbetheprincipalassistantofthepresidentandshalldeputiseforthepresidentintheexecutionofthepresidentsfunctions(2)thedeputypresidentshallperformthefunctionsconferredbythisconstitutionandanyotherfunctionsofthepresidentasthepresidentmayassign(3)subjecttoarticle134whenthepresidentisabsentoristemporarilyincapacitatedandduringanyotherperiodthatthepresidentdecidesthedeputypresidentshallactasthepresident(4)thedeputypresidentshallnotholdanyotherstateorpublicoffice"
+
+theorem art147_principal :
+    art147.has 25 (law!"the principal assistant of the President").fold = true := by decide
+theorem art147_assigned :
+    art147.has 155 (law!"perform the functions conferred by this Constitution and any other functions of the President as the President may assign").fold = true := by decide
+theorem art147_acting :
+    art147.has 378 (law!"the Deputy President shall act as the President").fold = true := by decide
+theorem art147_no_other :
+    art147.has 439 (law!"shall not hold any other State or public office").fold = true := by decide
 
 /-- Article 149: 545 folded characters. -/
 def art149 : Text := law!"withinfourteendaysafteravacancyintheofficeofdeputypresidentarisesthepresidentshallnominateapersontofillthevacancyandthenationalassemblyshallvoteonthenominationwithinsixtydaysafterreceivingit(2)ifapersonassumesofficeasdeputypresidentunderclause(1)thenforthepurposesofarticle148(8)thepersonshallbedeemed(a)tohaveservedafulltermasdeputypresidentifatthedateonwhichthepersonassumedofficemorethantwoandahalfyearsremainbeforethedateofthenextregularlyscheduledelectionunderarticle136(2)(a)or(b)nottohaveservedatermofofficeasdeputypresidentinanyothercase"
@@ -806,6 +832,18 @@ theorem art161_registrar :
 theorem art161_other_registrars :
     art161.has 356 (law!"may establish other offices of registrar as may be necessary").fold = true := by decide
 
+/-- Article 162: 471 folded characters. -/
+def art162 : Text := law!"thesuperiorcourtsarethesupremecourtthecourtofappealthehighcourtandthecourtsreferredtoinclause(2)(2)parliamentshallestablishcourtswiththestatusofthehighcourttohearanddeterminedisputesrelatingto(a)employmentandlabourrelationsand(b)theenvironmentandtheuseandoccupationofandtitletoland(3)parliamentshalldeterminethejurisdictionandfunctionsofthecourtscontemplatedinclause(2)(4)thesubordinatecourtsarethecourtsestablishedunderarticle169orbyparliamentinaccordancewiththatarticle"
+
+theorem art162_superior :
+    art162.has 0 (law!"The superior courts are the Supreme Court, the Court of Appeal, the High Court").fold = true := by decide
+theorem art162_labour :
+    art162.has 195 (law!"employment and labour relations").fold = true := by decide
+theorem art162_environment :
+    art162.has 229 (law!"the environment and the use and occupation of, and title to, land").fold = true := by decide
+theorem art162_subordinate :
+    art162.has 372 (law!"The subordinate courts are the courts established under Article 169").fold = true := by decide
+
 /-- Article 163(1)-(2): 1388 folded characters. -/
 def art163 : Text := law!"thereisestablishedthesupremecourtwhichshallconsistsof(a)thechiefjusticewhoshallbethepresidentofthecourt(b)thedeputychiefjusticewhoshall(i)deputiseforthechiefjusticeand(ii)bethevicepresidentofthecourtand(c)fiveotherjudges(2)thesupremecourtshallbeproperlyconstitutedforthepurposesofitsproceedingsifitiscomposedoffivejudges(3)thesupremecourtshallhave(a)exclusiveoriginaljurisdictiontohearanddeterminedisputesrelatingtotheelectionstotheofficeofpresidentarisingunderarticle140and(b)subjecttoclause(4)and(5)appellatejurisdictiontohearanddetermineappealsfrom(i)thecourtofappealand(ii)anyothercourtortribunalasprescribedbynationallegislation(4)appealsshallliefromthecourtofappealtothesupremecourt(a)asofrightinanycaseinvolvingtheinterpretationorapplicationofthisconstitutionand(b)inanyothercaseinwhichthesupremecourtorthecourtofappealcertifiesthatamatterofgeneralpublicimportanceisinvolvedsubjecttoclause(5)(5)acertificationbythecourtofappealunderclause(4)(b)maybereviewedbythesupremecourtandeitheraffirmedvariedoroverturned(6)thesupremecourtmaygiveanadvisoryopinionattherequestofthenationalgovernmentanystateorganoranycountygovernmentwithrespecttoanymatterconcerningcountygovernment(7)allcourtsotherthanthesupremecourtareboundbythedecisionsofthesupremecourt(8)thesupremecourtshallmakerulesfortheexerciseofitsjurisdiction(9)anactofparliamentmaymakefurtherprovisionfortheoperationofthesupremecourt"
 
@@ -837,6 +875,20 @@ theorem art167_early :
     art167.has 86 (law!"after attaining the age of sixty-five years").fold = true := by decide
 theorem art167_chief_justice :
     art167.has 158 (law!"a maximum of ten years").fold = true := by decide
+
+/-- Article 169: 292 folded characters. -/
+def art169 : Text := law!"themagistratescourts(b)thekadhiscourts(c)thecourtsmartialand(d)anyothercourtorlocaltribunalasmaybeestablishedbyanactofparliamentotherthanthecourtsestablishedasrequiredbyarticle162(2)(2)parliamentshallenactlegislationconferringjurisdictionfunctionsandpowersonthecourtsestablishedunderclause(1)"
+
+theorem art169_magistrates :
+    art169.has 0 (law!"the Magistrates courts").fold = true := by decide
+theorem art169_kadhis :
+    art169.has 23 (law!"the Kadhis").fold = true := by decide
+theorem art169_martial :
+    art169.has 41 (law!"the Courts Martial").fold = true := by decide
+theorem art169_other :
+    art169.has 63 (law!"any other court or local tribunal as may be established by an Act of Parliament").fold = true := by decide
+theorem art169_legislation :
+    art169.has 185 (law!"Parliament shall enact legislation conferring jurisdiction, functions and powers").fold = true := by decide
 
 /-- Article 170(1): 943 folded characters. -/
 def art170 : Text := law!"thereshallbeachiefkadhiandsuchnumberbeingnotfewerthanthreeofotherkadhisasmaybeprescribedunderanactofparliament(2)apersonshallnotbequalifiedtobeappointedtoholdoractintheofficeofkadhiunlesstheperson(a)professesthemuslimreligionand(b)possessessuchknowledgeofthemuslimlawapplicabletoanysectsofmuslimsasqualifiesthepersonintheopinionofthejudicialservicecommissiontoholdakadhiscourt(3)parliamentshallestablishkadhiscourtseachofwhichshallhavethejurisdictionandpowersconferredonitbylegislationsubjecttoclause(5)(4)thechiefkadhiandtheotherkadhisorthechiefkadhiandsuchoftheotherkadhis(notbeingfewerthanthreeinnumber)asmaybeprescribedunderanactofparliamentshalleachbeempoweredtoholdakadhiscourthavingjurisdictionwithinkenya(5)thejurisdictionofakadhiscourtshallbelimitedtothedeterminationofquestionsofmuslimlawrelatingtopersonalstatusmarriagedivorceorinheritanceinproceedingsinwhichallthepartiesprofessthemuslimreligionandsubmittothejurisdictionofthekadhi"
@@ -1190,6 +1242,18 @@ def art87 : Text := law!"parliamentshallenactlegislationtoestablishmechanismsfor
 theorem art87_petition_days :
     art87.has 162 (law!"within twenty-eight days after the declaration of the election results").fold = true := by decide
 
+/-- Article 108: 472 folded characters. -/
+def art108 : Text := law!"thereshallbealeaderofthemajoritypartyandaleaderoftheminorityparty(2)theleaderofthemajoritypartyshallbethepersonwhoistheleaderinthenationalassemblyofthelargestpartyorcoalitionofparties(3)theleaderoftheminoritypartyshallbethepersonwhoistheleaderinthenationalassemblyofthesecondlargestpartyorcoalitionofparties(4)thefollowingorderofprecedenceshallbeobservedinthenationalassembly(a)thespeakerofthenationalassembly(b)theleaderofthemajoritypartyand(c)theleaderoftheminorityparty"
+
+theorem art108_two_leaders :
+    art108.has 12 (law!"a leader of the majority party and a leader of the minority party").fold = true := by decide
+theorem art108_majority :
+    art108.has 102 (law!"the person who is the leader in the National Assembly of the largest party or coalition of parties").fold = true := by decide
+theorem art108_minority :
+    art108.has 220 (law!"the person who is the leader in the National Assembly of the second largest party or coalition of parties").fold = true := by decide
+theorem art108_precedence :
+    art108.has 378 (law!"the Speaker of the National Assembly; (b) the leader of the majority party; and (c) the leader of the minority party").fold = true := by decide
+
 /-- Article 109: 607 folded characters. -/
 def art109 : Text := law!"parliamentshallexerciseitslegislativepowerthroughbillspassedbyparliamentandassentedtobythepresident(2)anybillmayoriginateinthenationalassembly(3)abillnotconcerningcountygovernmentisconsideredonlyinthenationalassemblyandpassedinaccordancewitharticle122andthestandingordersoftheassembly(4)abillconcerningcountygovernmentmayoriginateinthenationalassemblyorthesenateandispassedinaccordancewitharticles110to113articles122and123andthestandingordersofthehouses(5)abillmaybeintroducedbyanymemberorcommitteeoftherelevanthouseofparliamentbutamoneybillmaybeintroducedonlyinthenationalassemblyinaccordancewitharticle114"
 
@@ -1323,6 +1387,46 @@ theorem art238_culture :
     art238.has 550 (law!"national security organs shall respect the diverse culture of the communities within Kenya").fold = true := by decide
 theorem art238_recruitment :
     art238.has 634 (law!"recruitment by the national security organs shall reflect the diversity of the Kenyan people in equitable proportions").fold = true := by decide
+
+/-- Article 239: 899 folded characters. -/
+def art239 : Text := law!"thenationalsecurityorgansare(a)thekenyadefenceforces(b)thenationalintelligenceserviceand(c)thenationalpoliceservice(2)theprimaryobjectofthenationalsecurityorgansandsecuritysystemistopromoteandguaranteenationalsecurityinaccordancewiththeprinciplesmentionedinarticle238(2)(3)inperformingtheirfunctionsandexercisingtheirpowersthenationalsecurityorgansandeverymemberofthenationalsecurityorgansshallnot(a)actinapartisanmanner(b)furtheranyinterestofapoliticalpartyorcauseor(c)prejudiceapoliticalinterestorpoliticalcausethatislegitimateunderthisconstitution(4)apersonshallnotestablishamilitaryparamilitaryorsimilarorganisationthatpurportstopromoteandguaranteenationalsecurityexceptasprovidedforbythisconstitutionoranactofparliament(5)thenationalsecurityorgansaresubordinatetocivilianauthority(6)parliamentshallenactlegislationtoprovideforthefunctionsorganisationandadministrationofthenationalsecurityorgans"
+
+theorem art239_defence :
+    art239.has 31 (law!"the Kenya Defence Forces").fold = true := by decide
+theorem art239_intelligence :
+    art239.has 55 (law!"the National Intelligence Service").fold = true := by decide
+theorem art239_police :
+    art239.has 91 (law!"the National Police Service").fold = true := by decide
+theorem art239_partisan :
+    art239.has 400 (law!"act in a partisan manner").fold = true := by decide
+theorem art239_party_interest :
+    art239.has 423 (law!"further any interest of a political party or cause").fold = true := by decide
+theorem art239_civilian :
+    art239.has 727 (law!"the national security organs are subordinate to civilian authority").fold = true := by decide
+theorem art239_legislation :
+    art239.has 788 (law!"Parliament shall enact legislation to provide for the functions, organisation and administration of the national security organs").fold = true := by decide
+
+/-- Article 240: 1186 folded characters. -/
+def art240 : Text := law!"thereisestablishedanationalsecuritycouncil(2)thecouncilconsistsof(a)thepresident(b)thedeputypresident(c)thecabinetsecretaryresponsiblefordefence(d)thecabinetsecretaryresponsibleforforeignaffairs(e)thecabinetsecretaryresponsibleforinternalsecurity(f)theattorneygeneral(g)thechiefofkenyadefenceforces(h)thedirectorgeneralofthenationalintelligenceserviceand(i)theinspectorgeneralofthenationalpoliceservice(3)thecouncilshallexercisesupervisorycontrolovernationalsecurityorgansandperformanyotherfunctionsprescribedbynationallegislation(4)thepresidentshallpresideatmeetingsofthecouncil(5)thecouncilshallappointitssecretary(6)thecouncilshall(a)integratethedomesticforeignandmilitarypoliciesrelatingtonationalsecurityinordertoenablethenationalsecurityorganstocooperateandfunctioneffectivelyand(b)assessandappraisetheobjectivescommitmentsandriskstotherepublicinrespectofactualandpotentialnationalsecuritycapabilities(7)thecouncilshallreportannuallytoparliamentonthestateofthesecurityofkenya(8)thecouncilmaywiththeapprovalofparliament(a)deploynationalforcesoutsidekenyafor(i)regionalorinternationalpeacesupportoperationsor(ii)othersupportoperationsand(b)approvethedeploymentofforeignforcesinkenya"
+
+theorem art240_president :
+    art240.has 45 (law!"the Council consists of (a) the President").fold = true := by decide
+theorem art240_deputy :
+    art240.has 83 (law!"the Deputy President").fold = true := by decide
+theorem art240_cabinet_defence :
+    art240.has 104 (law!"the Cabinet Secretary responsible for defence").fold = true := by decide
+theorem art240_chief :
+    art240.has 270 (law!"the Chief of Kenya Defence Forces").fold = true := by decide
+theorem art240_director :
+    art240.has 301 (law!"the Director-General of the National Intelligence Service").fold = true := by decide
+theorem art240_inspector :
+    art240.has 357 (law!"the Inspector-General of the National Police Service").fold = true := by decide
+theorem art240_report :
+    art240.has 925 (law!"report annually to Parliament on the state of the security of Kenya").fold = true := by decide
+theorem art240_deploy :
+    art240.has 1027 (law!"deploy national forces outside Kenya").fold = true := by decide
+theorem art240_foreign :
+    art240.has 1144 (law!"approve the deployment of foreign forces in Kenya").fold = true := by decide
 
 /-- Article 241: 948 folded characters. -/
 def art241 : Text := law!"thereareestablishedthekenyadefenceforces(2)thedefenceforcesconsistof(a)thekenyaarmy(b)thekenyaairforceand(c)thekenyanavy(3)thedefenceforces(a)areresponsibleforthedefenceandprotectionofthesovereigntyandterritorialintegrityoftherepublic(b)shallassistandcooperatewithotherauthoritiesinsituationsofemergencyordisasterandreporttothenationalassemblywheneverdeployedinsuchcircumstancesand(c)maybedeployedtorestorepeaceinanypartofkenyaaffectedbyunrestorinstabilityonlywiththeapprovalofthenationalassembly(4)thecompositionofthecommandofthedefenceforcesshallreflecttheregionalandethnicdiversityofthepeopleofkenya(5)thereisestablishedadefencecouncil(6)thecouncilconsistof(a)thecabinetsecretaryresponsiblefordefencewhoisthechairperson(b)thechiefofthekenyadefenceforces(c)thethreecommandersofthedefenceforcesand(d)theprincipalsecretaryintheministryresponsiblefordefence(7)thecouncil(a)isresponsiblefortheoverallpolicycontrolandsupervisionofthekenyadefenceforces"

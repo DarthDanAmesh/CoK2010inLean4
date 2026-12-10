@@ -4,9 +4,9 @@ import Kenya.Election
 # Chapters Seven and Eight, Part 2: the mechanics of representation
 
 Eligibility (83, 85, 99), election petitions (87, 105), the Senate's role (96),
-special county Bills (110-113), money Bills (114), the Senate's votes (123),
-voting (122), the first sitting (126), and the Parliamentary Service Commission
-(127).
+the party leaders (108), special county Bills (110-113), money Bills (114), the
+Senate's votes (123), voting (122), the first sitting (126), and the
+Parliamentary Service Commission (127).
 
 What is not modelled: registration itself, the code of conduct, the recall
 procedure in 104, and who counts as "present and voting" on a given day.
@@ -185,6 +185,18 @@ def billRoutingRules : Nat := 4
 
 theorem four_bill_routing_rules : billRoutingRules = 4 := by decide
 
+/-! ## Article 108: the party leaders -/
+
+/-- 108(1): one leader of the majority party and one of the minority. -/
+def partyLeaders : Nat := 2
+
+/-- 108(4)(a)-(c): the Speaker, then the majority leader, then the minority. -/
+def precedenceRanks : Nat := 1 + partyLeaders
+
+theorem two_party_leaders : partyLeaders = 2 := by decide
+
+theorem three_precedence_ranks : precedenceRanks = 3 := by decide
+
 #eval s!"Article 99: independents need {assemblyIndependentVoters} voters for the Assembly, {senateIndependentVoters} for the Senate"
 #eval s!"Article 122: 175 of 349 carries the Assembly, 34 of 67 the Senate"
 #eval s!"Articles 111/113: veto by {specialBillVetoVotes}, referral in {specialBillReferDays} days, mediation {mediationDays} days"
@@ -193,5 +205,6 @@ theorem four_bill_routing_rules : billRoutingRules = 4 := by decide
 #eval s!"Article 114: a money Bill covers {moneyBillMatters} matters; a county's own tax is not one"
 #eval s!"Article 96: {senateFunctions} Senate functions; Article 109: {billRoutingRules} routing rules for Bills"
 #eval s!"Article 127: Parliamentary Service Commission {parliamentaryCommissionMembers} members, {parliamentaryGovernment}+{parliamentaryOpposition} by Parliament"
+#eval s!"Article 108: {partyLeaders} party leaders, ranked after the Speaker in {precedenceRanks} places"
 
 end Kenya

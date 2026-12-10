@@ -5,9 +5,10 @@ import Kenya.Election
 
 Nominating a President (137), replacing one who dies (139) or resigns (146),
 challenging an election (140), the swearing-in (141), the term limit (142), the
-Deputy President (148, 149), the Cabinet and its dismissal (152), the Secretary
-to the Cabinet and the Principal Secretaries (154, 155), the Attorney-General
-(156), mercy (133), and the DPP's term, suspension and tribunal (157, 158).
+powers withheld during a temporary incumbency (134), the Deputy President
+(147-149), the Cabinet and its dismissal (152), the Secretary to the Cabinet and
+the Principal Secretaries (154, 155), the Attorney-General (156), mercy (133),
+and the DPP's term, suspension and tribunal (157, 158).
 
 What is not modelled: 141's "first Tuesday" rule, which is calendar
 arithmetic; who the "majority of the counties" are; and the grounds courts
@@ -66,6 +67,32 @@ theorem exactly_half_a_term_is_not_enough : ¬ DeemedFullTerm halfTermMonths := 
 
 theorem a_month_more_counts_as_full : DeemedFullTerm (halfTermMonths + 1) := by
   decide
+
+/-! ## Article 134: the powers withheld during a temporary incumbency -/
+
+/-- 134(1)(a)-(b): between the first vote and the swearing in, or while the
+President is absent or incapacitated. -/
+def temporaryIncumbencyPeriods : Nat := 2
+
+/-- 134(2)(a)-(f): judicial appointments, other public officers, Cabinet and
+State officers, diplomats, mercy, and honours. -/
+def withheldPowers : Nat := 6
+
+theorem two_temporary_periods : temporaryIncumbencyPeriods = 2 := by decide
+
+theorem six_withheld_powers : withheldPowers = 6 := by decide
+
+/-! ## Article 147: the Deputy President's functions -/
+
+/-- 147(1)-(3): deputise, perform the functions assigned, and act as President. -/
+def deputyFunctions : Nat := 3
+
+/-- 147(4): the Deputy President holds no other State or public office. -/
+def deputyOtherOffices : Nat := 0
+
+theorem three_deputy_functions : deputyFunctions = 3 := by decide
+
+theorem the_deputy_holds_no_other_office : deputyOtherOffices = 0 := by decide
 
 /-! ## Article 152: the Cabinet -/
 
@@ -196,5 +223,7 @@ theorem three_attorney_general_functions : attorneyGeneralFunctions = 3 := by
 #eval s!"Article 157: DPP one {dppTermYears}-year term, no re-appointment"
 #eval s!"Article 154: {secretaryToCabinetFunctions} functions for the Secretary to the Cabinet; 155: {principalSecretariesPerDepartment} Principal Secretary per department"
 #eval s!"Article 156: {attorneyGeneralFunctions} statutory functions for the Attorney-General"
+#eval s!"Article 134: {withheldPowers} powers withheld across {temporaryIncumbencyPeriods} temporary periods"
+#eval s!"Article 147: {deputyFunctions} Deputy President functions, {deputyOtherOffices} other offices"
 
 end Kenya

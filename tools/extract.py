@@ -920,6 +920,26 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art134",
+        "label": "Article 134",
+        "start": "A person who holds the office of President or who is authorised in "
+                 "terms of this Constitution to exercise the powers of the President",
+        "end": "the authority to confer honours in the name of the people and the "
+               "Republic.",
+        "quotes": [
+            ("first_vote",
+             "during the period commencing on the date of the first vote in a "
+             "presidential election"),
+            ("absent", "while the President is absent or incapacitated"),
+            ("judges",
+             "the nomination or appointment of the judges of the superior courts"),
+            ("mercy", "the power of mercy"),
+            ("honours",
+             "the authority to confer honours in the name of the people and the "
+             "Republic"),
+        ],
+    },
+    {
         "id": "art137",
         "label": "Article 137(1)",
         "start": "A person qualifies for nomination as a presidential candidate",
@@ -982,6 +1002,23 @@ ARTICLES = [
         "quotes": [
             ("vacancy_election",
              "an election to the office of President shall be held within sixty days"),
+        ],
+    },
+    {
+        "id": "art147",
+        "label": "Article 147",
+        "start": "The Deputy President shall be the principal assistant of the President",
+        "end": "The Deputy President shall not hold any other State or public office.",
+        "quotes": [
+            ("principal",
+             "the principal assistant of the President"),
+            ("assigned",
+             "perform the functions conferred by this Constitution and any other "
+             "functions of the President as the President may assign"),
+            ("acting",
+             "the Deputy President shall act as the President"),
+            ("no_other",
+             "shall not hold any other State or public office"),
         ],
     },
     {
@@ -1112,6 +1149,23 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art162",
+        "label": "Article 162",
+        "start": "The superior courts are the Supreme Court, the Court of Appeal, the High Court",
+        "end": "The subordinate courts are the courts established under Article 169, "
+               "or by Parliament in accordance with that Article.",
+        "quotes": [
+            ("superior",
+             "The superior courts are the Supreme Court, the Court of Appeal, the "
+             "High Court"),
+            ("labour", "employment and labour relations"),
+            ("environment",
+             "the environment and the use and occupation of, and title to, land"),
+            ("subordinate",
+             "The subordinate courts are the courts established under Article 169"),
+        ],
+    },
+    {
         "id": "art163",
         "label": "Article 163(1)-(2)",
         "start": "There is established the Supreme Court, which shall consists",
@@ -1149,6 +1203,24 @@ ARTICLES = [
             ("retirement", "the age of seventy years"),
             ("early", "after attaining the age of sixty-five years"),
             ("chief_justice", "a maximum of ten years"),
+        ],
+    },
+    {
+        "id": "art169",
+        "label": "Article 169",
+        "start": "the Magistrates courts",
+        "end": "Parliament shall enact legislation conferring jurisdiction, functions "
+               "and powers on the courts established under clause (1).",
+        "quotes": [
+            ("magistrates", "the Magistrates courts"),
+            ("kadhis", "the Kadhis"),
+            ("martial", "the Courts Martial"),
+            ("other",
+             "any other court or local tribunal as may be established by an Act of "
+             "Parliament"),
+            ("legislation",
+             "Parliament shall enact legislation conferring jurisdiction, functions "
+             "and powers"),
         ],
     },
     {
@@ -1592,6 +1664,26 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art108",
+        "label": "Article 108",
+        "start": "There shall be a leader of the majority party and a leader of the minority party",
+        "end": "the Speaker of the National Assembly; (b) the leader of the majority "
+               "party; and (c) the leader of the minority party.",
+        "quotes": [
+            ("two_leaders",
+             "a leader of the majority party and a leader of the minority party"),
+            ("majority",
+             "the person who is the leader in the National Assembly of the largest "
+             "party or coalition of parties"),
+            ("minority",
+             "the person who is the leader in the National Assembly of the second "
+             "largest party or coalition of parties"),
+            ("precedence",
+             "the Speaker of the National Assembly; (b) the leader of the majority "
+             "party; and (c) the leader of the minority party"),
+        ],
+    },
+    {
         "id": "art109",
         "label": "Article 109",
         "start": "Parliament shall exercise its legislative power through Bills "
@@ -1784,6 +1876,47 @@ ARTICLES = [
             ("recruitment",
              "recruitment by the national security organs shall reflect the "
              "diversity of the Kenyan people in equitable proportions"),
+        ],
+    },
+    {
+        "id": "art239",
+        "label": "Article 239",
+        "start": "The national security organs are",
+        "end": "Parliament shall enact legislation to provide for the functions, "
+               "organisation and administration of the national security organs.",
+        "quotes": [
+            ("defence", "the Kenya Defence Forces"),
+            ("intelligence", "the National Intelligence Service"),
+            ("police", "the National Police Service"),
+            ("partisan", "act in a partisan manner"),
+            ("party_interest",
+             "further any interest of a political party or cause"),
+            ("civilian",
+             "the national security organs are subordinate to civilian authority"),
+            ("legislation",
+             "Parliament shall enact legislation to provide for the functions, "
+             "organisation and administration of the national security organs"),
+        ],
+    },
+    {
+        "id": "art240",
+        "label": "Article 240",
+        "start": "There is established a National Security Council",
+        "end": "approve the deployment of foreign forces in Kenya.",
+        "quotes": [
+            ("president", "the Council consists of (a) the President"),
+            ("deputy", "the Deputy President"),
+            ("cabinet_defence",
+             "the Cabinet Secretary responsible for defence"),
+            ("chief", "the Chief of Kenya Defence Forces"),
+            ("director",
+             "the Director-General of the National Intelligence Service"),
+            ("inspector",
+             "the Inspector-General of the National Police Service"),
+            ("report",
+             "report annually to Parliament on the state of the security of Kenya"),
+            ("deploy", "deploy national forces outside Kenya"),
+            ("foreign", "approve the deployment of foreign forces in Kenya"),
         ],
     },
     {
