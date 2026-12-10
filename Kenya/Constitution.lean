@@ -7,6 +7,12 @@ The figures the Constitution states in words, as definitions whose arithmetic
 the kernel checks. Each number below is tied to a quotation that `Kenya.Source`
 proves stands in the article, letter for letter.
 
+The opening chapters are here as well: 1's three organs and two levels, 7's two
+language duties, 11's three cultural duties and two legislation items, 12's two
+entitlements, 13's two modes of acquisition, and 18's seven legislation
+subjects. Articles 2-6, 8 and 16 state rules without a list and are quoted
+only.
+
 What this file does not claim: that the English text has a single legal
 meaning. It formalises the arithmetic and the clocks the text states, not the
 doctrines courts read into them.
@@ -268,6 +274,52 @@ theorem three_binding_occasions : valueBindingOccasions = 3 := by decide
 
 theorem four_value_clusters : valueClusters = 4 := by decide
 
+/-! ## Chapters One to Three: sovereignty, the Republic and citizenship -/
+
+/-- 1(3)(a)-(c): Parliament, the executive and the judiciary. -/
+def stateOrgans : Nat := 3
+
+/-- 1(4)(a)-(b): power exercised at the national and the county level. -/
+def powerLevels : Nat := 2
+
+/-- 7(3)(a)-(b): language diversity and indigenous languages. -/
+def languageDuties : Nat := 2
+
+/-- 11(2)(a)-(c): cultural expression, science, intellectual property. -/
+def cultureDuties : Nat := 3
+
+/-- 11(3)(a)-(b): royalties, and indigenous seeds and varieties. -/
+def cultureLegislationItems : Nat := 2
+
+/-- 12(1)(a)-(b): the benefits of citizenship, and its documents. -/
+def citizenEntitlements : Nat := 2
+
+/-- 13(2): by birth or by registration. -/
+def acquisitionModes : Nat := 2
+
+/-- 18(a)-(g): the seven subjects of the citizenship legislation. -/
+def citizenshipLegislationItems : Nat := 7
+
+theorem three_state_organs : stateOrgans = 3 := by decide
+
+theorem two_power_levels : powerLevels = 2 := by decide
+
+theorem two_language_duties : languageDuties = 2 := by decide
+
+theorem three_culture_duties : cultureDuties = 3 := by decide
+
+theorem two_culture_legislation_items : cultureLegislationItems = 2 := by decide
+
+theorem two_citizen_entitlements : citizenEntitlements = 2 := by decide
+
+theorem two_acquisition_modes : acquisitionModes = 2 := by decide
+
+theorem seven_citizenship_legislation_items :
+    citizenshipLegislationItems = 7 := by decide
+
+/-- The organs are distributed one per branch named in clause (3). -/
+theorem one_organ_per_branch : stateOrgans = 1 + 1 + 1 := by decide
+
 /-! ## A report a person can read -/
 
 #eval s!"National Assembly: {na.members} members, one gender at most {cap na.members}, at least {na.members - cap na.members}"
@@ -276,5 +328,8 @@ theorem four_value_clusters : valueClusters = 4 := by decide
 #eval s!"Receipt to law: assent {daysToForce Route.assent} days, override {daysToForce Route.override} days"
 #eval s!"Two-thirds: {ceilTwoThirds na.members} in the Assembly, {ceilTwoThirds countyDelegations} Senate delegations"
 #eval s!"Counties at 1,000,000,000,000: {countyShareFloor 1000000000000}, Equalisation Fund: {equalisationFloor 1000000000000}"
+#eval s!"Article 1: {stateOrgans} State organs at {powerLevels} levels; 7: {languageDuties} language duties"
+#eval s!"Article 11: {cultureDuties} cultural duties, {cultureLegislationItems} legislation items; 12: {citizenEntitlements} entitlements"
+#eval s!"Article 13: {acquisitionModes} modes of acquisition; 18: {citizenshipLegislationItems} citizenship legislation subjects"
 
 end Kenya

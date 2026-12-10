@@ -28,6 +28,190 @@ HEADER = re.compile(r"Constitution\s+of\s+Kenya,\s*2010\s+\d+")
 
 ARTICLES = [
     {
+        "id": "art1",
+        "label": "Article 1",
+        "start": "All sovereign power belongs to the people of Kenya",
+        "end": "the county level.",
+        "quotes": [
+            ("sovereign", "All sovereign power belongs to the people of Kenya"),
+            ("direct",
+             "either directly or through their democratically elected representatives"),
+            ("legislature",
+             "Parliament and the legislative assemblies in the county governments"),
+            ("executive",
+             "the national executive and the executive structures in the county "
+             "governments"),
+            ("judiciary", "the Judiciary and independent tribunals"),
+            ("levels", "the national level"),
+            ("county_level", "the county level"),
+        ],
+    },
+    {
+        "id": "art2",
+        "label": "Article 2",
+        "start": "This Constitution is the supreme law of the Republic",
+        "end": "shall form part of the law of Kenya under this Constitution.",
+        "quotes": [
+            ("supreme", "the supreme law of the Republic"),
+            ("void", "is void to the extent of the inconsistency"),
+            ("customary",
+             "Any law, including customary law, that is inconsistent with this "
+             "Constitution"),
+            ("international",
+             "the general rules of international law shall form part of the law "
+             "of Kenya"),
+            ("treaty",
+             "Any treaty or convention ratified by Kenya shall form part of the "
+             "law of Kenya"),
+        ],
+    },
+    {
+        "id": "art3",
+        "label": "Article 3",
+        "start": "Every person has an obligation to respect, uphold and defend this Constitution",
+        "end": "is unlawful.",
+        "quotes": [
+            ("duty", "respect, uphold and defend this Constitution"),
+            ("unlawful",
+             "Any attempt to establish a government otherwise than in compliance "
+             "with this Constitution is unlawful"),
+        ],
+    },
+    {
+        "id": "art4",
+        "label": "Article 4",
+        "start": "Kenya is a sovereign Republic",
+        "end": "founded on the national values and principles of governance referred to in Article 10.",
+        "quotes": [
+            ("republic", "Kenya is a sovereign Republic"),
+            ("multiparty", "a multi-party democratic State"),
+        ],
+    },
+    {
+        "id": "art5",
+        "label": "Article 5",
+        "start": "Kenya consists of the territory and territorial waters comprising Kenya on the effective date",
+        "end": "as defined by an Act of Parliament.",
+        "quotes": [
+            ("territory",
+             "the territory and territorial waters comprising Kenya on the "
+             "effective date"),
+            ("additional",
+             "any additional territory and territorial waters as defined by an "
+             "Act of Parliament"),
+        ],
+    },
+    {
+        "id": "art6",
+        "label": "Article 6",
+        "start": "The territory of Kenya is divided into the counties specified in the First Schedule",
+        "end": "having regard to the nature of the service.",
+        "quotes": [
+            ("counties", "divided into the counties specified in the First Schedule"),
+            ("distinct", "distinct and inter-dependent"),
+            ("cooperation",
+             "shall conduct their mutual relations on the basis of consultation "
+             "and cooperation"),
+            ("access",
+             "shall ensure reasonable access to its services in all parts of the "
+             "Republic"),
+        ],
+    },
+    {
+        "id": "art7",
+        "label": "Article 7",
+        "start": "The national language of the Republic is Kiswahili",
+        "end": "technologies accessible to persons with disabilities.",
+        "quotes": [
+            ("national", "The national language of the Republic is Kiswahili"),
+            ("official",
+             "The official languages of the Republic are Kiswahili and English"),
+            ("diversity",
+             "promote and protect the diversity of language of the people of Kenya"),
+            ("indigenous",
+             "promote the development and use of indigenous languages"),
+        ],
+    },
+    {
+        "id": "art8",
+        "label": "Article 8",
+        "start": "There shall be no State religion",
+        "end": "There shall be no State religion.",
+        "quotes": [
+            ("none", "There shall be no State religion"),
+        ],
+    },
+    {
+        "id": "art11",
+        "label": "Article 11",
+        "start": "This Constitution recognises culture as the foundation of the nation",
+        "end": "their use by the communities of Kenya.",
+        "quotes": [
+            ("foundation", "culture as the foundation of the nation"),
+            ("expression", "promote all forms of national and cultural expression"),
+            ("science", "recognise the role of science and indigenous technologies"),
+            ("intellectual_property",
+             "promote the intellectual property rights of the people of Kenya"),
+            ("royalties",
+             "communities receive compensation or royalties for the use of their "
+             "cultures"),
+            ("seeds",
+             "recognise and protect the ownership of indigenous seeds and plant "
+             "varieties"),
+        ],
+    },
+    {
+        "id": "art12",
+        "label": "Article 12",
+        "start": "Every citizen is entitled to",
+        "end": "satisfies the criteria referred to in Article 24.",
+        "quotes": [
+            ("rights", "the rights, privileges and benefits of citizenship"),
+            ("passport",
+             "a Kenyan passport and any document of registration or identification"),
+            ("limits", "subject to the limits provided or permitted by this Constitution"),
+        ],
+    },
+    {
+        "id": "art13",
+        "label": "Article 13",
+        "start": "Every person who was a citizen immediately before the effective date retains",
+        "end": "is not lost through marriage or the dissolution of marriage.",
+        "quotes": [
+            ("retains", "retains the same citizenship status as of that date"),
+            ("acquisition", "Citizenship may be acquired by birth or registration"),
+            ("marriage",
+             "Citizenship is not lost through marriage or the dissolution of "
+             "marriage"),
+        ],
+    },
+    {
+        "id": "art16",
+        "label": "Article 16",
+        "start": "A citizen by birth does not lose citizenship by acquiring the citizenship of another country",
+        "end": "does not lose citizenship by acquiring the citizenship of another country.",
+        "quotes": [
+            ("dual",
+             "does not lose citizenship by acquiring the citizenship of another "
+             "country"),
+        ],
+    },
+    {
+        "id": "art18",
+        "label": "Article 18",
+        "start": "prescribing procedures by which a person may become a citizen",
+        "end": "generally giving effect to the provisions of this Chapter.",
+        "quotes": [
+            ("procedures", "prescribing procedures by which a person may become a citizen"),
+            ("entry", "governing entry into and residence in Kenya"),
+            ("permanent", "providing for the status of permanent residents"),
+            ("renunciation", "providing for voluntary renunciation of citizenship"),
+            ("revocation", "prescribing procedures for revocation of citizenship"),
+            ("duties", "prescribing the duties and rights of citizens"),
+            ("effect", "generally giving effect to the provisions of this Chapter"),
+        ],
+    },
+    {
         "id": "art25",
         "label": "Article 25",
         "start": "Despite any other provision in this Constitution, the following rights and fundamental freedoms shall not be limited",

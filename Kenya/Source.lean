@@ -16,6 +16,152 @@ namespace Kenya
 /-- SHA-256 of the PDF these passages were cut from. -/
 def sourceDigest : String := "b6ae15e0ee1f6f8b727df0aa28a4d128d2d305b5921bd6d9e42e07322c5c5c69"
 
+/-- Article 1: 596 folded characters. -/
+def art1 : Text := law!"allsovereignpowerbelongstothepeopleofkenyaandshallbeexercisedonlyinaccordancewiththisconstitution(2)thepeoplemayexercisetheirsovereignpowereitherdirectlyorthroughtheirdemocraticallyelectedrepresentatives(3)sovereignpowerunderthisconstitutionisdelegatedtothefollowingstateorganswhichshallperformtheirfunctionsinaccordancewiththisconstitution(a)parliamentandthelegislativeassembliesinthecountygovernments(b)thenationalexecutiveandtheexecutivestructuresinthecountygovernmentsand(c)thejudiciaryandindependenttribunals(4)thesovereignpowerofthepeopleisexercisedat(a)thenationalleveland(b)thecountylevel"
+
+theorem art1_sovereign :
+    art1.has 0 (law!"All sovereign power belongs to the people of Kenya").fold = true := by decide
+theorem art1_direct :
+    art1.has 139 (law!"either directly or through their democratically elected representatives").fold = true := by decide
+theorem art1_legislature :
+    art1.has 343 (law!"Parliament and the legislative assemblies in the county governments").fold = true := by decide
+theorem art1_executive :
+    art1.has 405 (law!"the national executive and the executive structures in the county governments").fold = true := by decide
+theorem art1_judiciary :
+    art1.has 478 (law!"the Judiciary and independent tribunals").fold = true := by decide
+theorem art1_levels :
+    art1.has 560 (law!"the national level").fold = true := by decide
+theorem art1_county_level :
+    art1.has 582 (law!"the county level").fold = true := by decide
+
+/-- Article 2: 601 folded characters. -/
+def art2 : Text := law!"thisconstitutionisthesupremelawoftherepublicandbindsallpersonsandallstateorgansatbothlevelsofgovernment(2)nopersonmayclaimorexercisestateauthorityexceptasauthorisedunderthisconstitution(3)thevalidityorlegalityofthisconstitutionisnotsubjecttochallengebyorbeforeanycourtorotherstateorgan(4)anylawincludingcustomarylawthatisinconsistentwiththisconstitutionisvoidtotheextentoftheinconsistencyandanyactoromissionincontraventionofthisconstitutionisinvalid(5)thegeneralrulesofinternationallawshallformpartofthelawofkenya(6)anytreatyorconventionratifiedbykenyashallformpartofthelawofkenyaunderthisconstitution"
+
+theorem art2_supreme :
+    art2.has 18 (law!"the supreme law of the Republic").fold = true := by decide
+theorem art2_void :
+    art2.has 353 (law!"is void to the extent of the inconsistency").fold = true := by decide
+theorem art2_customary :
+    art2.has 288 (law!"Any law, including customary law, that is inconsistent with this Constitution").fold = true := by decide
+theorem art2_international :
+    art2.has 452 (law!"the general rules of international law shall form part of the law of Kenya").fold = true := by decide
+theorem art2_treaty :
+    art2.has 516 (law!"Any treaty or convention ratified by Kenya shall form part of the law of Kenya").fold = true := by decide
+
+/-- Article 3: 156 folded characters. -/
+def art3 : Text := law!"everypersonhasanobligationtorespectupholdanddefendthisconstitution(2)anyattempttoestablishagovernmentotherwisethanincompliancewiththisconstitutionisunlawful"
+
+theorem art3_duty :
+    art3.has 28 (law!"respect, uphold and defend this Constitution").fold = true := by decide
+theorem art3_unlawful :
+    art3.has 69 (law!"Any attempt to establish a government otherwise than in compliance with this Constitution is unlawful").fold = true := by decide
+
+/-- Article 4: 151 folded characters. -/
+def art4 : Text := law!"kenyaisasovereignrepublic(2)therepublicofkenyashallbeamultipartydemocraticstatefoundedonthenationalvaluesandprinciplesofgovernancereferredtoinarticle10"
+
+theorem art4_republic :
+    art4.has 0 (law!"Kenya is a sovereign Republic").fold = true := by decide
+theorem art4_multiparty :
+    art4.has 53 (law!"a multi-party democratic State").fold = true := by decide
+
+/-- Article 5: 153 folded characters. -/
+def art5 : Text := law!"kenyaconsistsoftheterritoryandterritorialwaterscomprisingkenyaontheeffectivedateandanyadditionalterritoryandterritorialwatersasdefinedbyanactofparliament"
+
+theorem art5_territory :
+    art5.has 15 (law!"the territory and territorial waters comprising Kenya on the effective date").fold = true := by decide
+theorem art5_additional :
+    art5.has 83 (law!"any additional territory and territorial waters as defined by an Act of Parliament").fold = true := by decide
+
+/-- Article 6: 364 folded characters. -/
+def art6 : Text := law!"theterritoryofkenyaisdividedintothecountiesspecifiedinthefirstschedule(2)thegovernmentsatthenationalandcountylevelsaredistinctandinterdependentandshallconducttheirmutualrelationsonthebasisofconsultationandcooperation(3)anationalstateorganshallensurereasonableaccesstoitsservicesinallpartsoftherepublicsofarasitisappropriatetodosohavingregardtothenatureoftheservice"
+
+theorem art6_counties :
+    art6.has 21 (law!"divided into the counties specified in the First Schedule").fold = true := by decide
+theorem art6_distinct :
+    art6.has 118 (law!"distinct and inter-dependent").fold = true := by decide
+theorem art6_cooperation :
+    art6.has 146 (law!"shall conduct their mutual relations on the basis of consultation and cooperation").fold = true := by decide
+theorem art6_access :
+    art6.has 238 (law!"shall ensure reasonable access to its services in all parts of the Republic").fold = true := by decide
+
+/-- Article 7: 334 folded characters. -/
+def art7 : Text := law!"thenationallanguageoftherepubliciskiswahili(2)theofficiallanguagesoftherepublicarekiswahiliandenglish(3)thestateshall(a)promoteandprotectthediversityoflanguageofthepeopleofkenyaand(b)promotethedevelopmentanduseofindigenouslanguageskenyansignlanguagebrailleandothercommunicationformatsandtechnologiesaccessibletopersonswithdisabilities"
+
+theorem art7_national :
+    art7.has 0 (law!"The national language of the Republic is Kiswahili").fold = true := by decide
+theorem art7_official :
+    art7.has 46 (law!"The official languages of the Republic are Kiswahili and English").fold = true := by decide
+theorem art7_diversity :
+    art7.has 120 (law!"promote and protect the diversity of language of the people of Kenya").fold = true := by decide
+theorem art7_indigenous :
+    art7.has 183 (law!"promote the development and use of indigenous languages").fold = true := by decide
+
+/-- Article 8: 27 folded characters. -/
+def art8 : Text := law!"thereshallbenostatereligion"
+
+theorem art8_none :
+    art8.has 0 (law!"There shall be no State religion").fold = true := by decide
+
+/-- Article 11: 727 folded characters. -/
+def art11 : Text := law!"thisconstitutionrecognisescultureasthefoundationofthenationandasthecumulativecivilizationofthekenyanpeopleandnation(2)thestateshall(a)promoteallformsofnationalandculturalexpressionthroughliteraturetheartstraditionalcelebrationssciencecommunicationinformationmassmediapublicationslibrariesandotherculturalheritage(b)recognisetheroleofscienceandindigenoustechnologiesinthedevelopmentofthenationand(c)promotetheintellectualpropertyrightsofthepeopleofkenya(3)parliamentshallenactlegislationto(a)ensurethatcommunitiesreceivecompensationorroyaltiesfortheuseoftheirculturesandculturalheritageand(b)recogniseandprotecttheownershipofindigenousseedsandplantvarietiestheirgeneticanddiversecharacteristicsandtheirusebythecommunitiesofkenya"
+
+theorem art11_foundation :
+    art11.has 26 (law!"culture as the foundation of the nation").fold = true := by decide
+theorem art11_expression :
+    art11.has 134 (law!"promote all forms of national and cultural expression").fold = true := by decide
+theorem art11_science :
+    art11.has 315 (law!"recognise the role of science and indigenous technologies").fold = true := by decide
+theorem art11_intellectual_property :
+    art11.has 398 (law!"promote the intellectual property rights of the people of Kenya").fold = true := by decide
+theorem art11_royalties :
+    art11.has 501 (law!"communities receive compensation or royalties for the use of their cultures").fold = true := by decide
+theorem art11_seeds :
+    art11.has 591 (law!"recognise and protect the ownership of indigenous seeds and plant varieties").fold = true := by decide
+
+/-- Article 12: 382 folded characters. -/
+def art12 : Text := law!"everycitizenisentitledto(a)therightsprivilegesandbenefitsofcitizenshipsubjecttothelimitsprovidedorpermittedbythisconstitutionand(b)akenyanpassportandanydocumentofregistrationoridentificationissuedbythestatetocitizens(2)apassportorotherdocumentreferredtoinclause(1)(b)maybedeniedsuspendedorconfiscatedonlyinaccordancewithanactofparliamentthatsatisfiesthecriteriareferredtoinarticle24"
+
+theorem art12_rights :
+    art12.has 27 (law!"the rights, privileges and benefits of citizenship").fold = true := by decide
+theorem art12_passport :
+    art12.has 131 (law!"a Kenyan passport and any document of registration or identification").fold = true := by decide
+theorem art12_limits :
+    art12.has 70 (law!"subject to the limits provided or permitted by this Constitution").fold = true := by decide
+
+/-- Article 13: 213 folded characters. -/
+def art13 : Text := law!"everypersonwhowasacitizenimmediatelybeforetheeffectivedateretainsthesamecitizenshipstatusasofthatdate(2)citizenshipmaybeacquiredbybirthorregistration(3)citizenshipisnotlostthroughmarriageorthedissolutionofmarriage"
+
+theorem art13_retains :
+    art13.has 58 (law!"retains the same citizenship status as of that date").fold = true := by decide
+theorem art13_acquisition :
+    art13.has 104 (law!"Citizenship may be acquired by birth or registration").fold = true := by decide
+theorem art13_marriage :
+    art13.has 152 (law!"Citizenship is not lost through marriage or the dissolution of marriage").fold = true := by decide
+
+/-- Article 16: 78 folded characters. -/
+def art16 : Text := law!"acitizenbybirthdoesnotlosecitizenshipbyacquiringthecitizenshipofanothercountry"
+
+theorem art16_dual :
+    art16.has 15 (law!"does not lose citizenship by acquiring the citizenship of another country").fold = true := by decide
+
+/-- Article 18: 332 folded characters. -/
+def art18 : Text := law!"prescribingproceduresbywhichapersonmaybecomeacitizen(b)governingentryintoandresidenceinkenya(c)providingforthestatusofpermanentresidents(d)providingforvoluntaryrenunciationofcitizenship(e)prescribingproceduresforrevocationofcitizenship(f)prescribingthedutiesandrightsofcitizensand(g)generallygivingeffecttotheprovisionsofthischapter"
+
+theorem art18_procedures :
+    art18.has 0 (law!"prescribing procedures by which a person may become a citizen").fold = true := by decide
+theorem art18_entry :
+    art18.has 55 (law!"governing entry into and residence in Kenya").fold = true := by decide
+theorem art18_permanent :
+    art18.has 95 (law!"providing for the status of permanent residents").fold = true := by decide
+theorem art18_renunciation :
+    art18.has 139 (law!"providing for voluntary renunciation of citizenship").fold = true := by decide
+theorem art18_revocation :
+    art18.has 188 (law!"prescribing procedures for revocation of citizenship").fold = true := by decide
+theorem art18_duties :
+    art18.has 238 (law!"prescribing the duties and rights of citizens").fold = true := by decide
+theorem art18_effect :
+    art18.has 283 (law!"generally giving effect to the provisions of this Chapter").fold = true := by decide
+
 /-- Article 25: 259 folded characters. -/
 def art25 : Text := law!"despiteanyotherprovisioninthisconstitutionthefollowingrightsandfundamentalfreedomsshallnotbelimited(a)freedomfromtortureandcruelinhumanordegradingtreatmentorpunishment(b)freedomfromslaveryorservitude(c)therighttoafairtrialand(d)therighttoanorderofhabeascorpus"
 

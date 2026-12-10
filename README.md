@@ -9,15 +9,16 @@ The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
 text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
 The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
 it is not used here. `tools/articles.py` lists all 264 articles and marks the
-251 the model covers and the 13 it does not; it fails unless the table of
+264 the model covers and the 0 it does not; it fails unless the table of
 contents and the body headers both yield Articles 1 to 264. `tools/citemap.py`
-prints the reference edges among the unmodelled articles, any cycles, and a
-write order that puts dependencies first.
+maps each article's cross-references and reports any the model leaves
+unresolved; with every article modelled, it finds none.
 
 ## What is modelled
 
 | Article | Rule | Lean |
 |---|---|---|
+| 1, 7, 11–13, 18 | three State organs at two levels; two language duties; three cultural duties and two legislation items; two citizenship entitlements; two modes of acquisition; seven legislation subjects | `stateOrgans` = 3, `powerLevels` = 2, `languageDuties` = 2, `cultureDuties` = 3, `cultureLegislationItems` = 2, `citizenEntitlements` = 2, `acquisitionModes` = 2, `citizenshipLegislationItems` = 7 |
 | 89(1)-(12) | 290 constituencies, 8–12-year review, 12-month lead, 30/40% margins | `constituency_count`, `gap_in_months`, `WithinMargin` |
 | 97(1) | 290 constituency + 47 county women + 12 nominees | `NationalAssembly`, `na_members` = 349 |
 | 98(1) | 47 elected + 16 women + 2 youth + 2 disability | `Senate`, `senate_members` = 67 |
@@ -95,6 +96,9 @@ Quorum: 50 of 349 (14%), 15 of 67 (22%)
 Receipt to law: assent 35 days, override 49 days
 Two-thirds: 233 in the Assembly, 32 Senate delegations
 Counties at 1,000,000,000,000: 150000000000, Equalisation Fund: 5000000000
+Article 1: 3 State organs at 2 levels; 7: 2 language duties
+Article 11: 3 cultural duties, 2 legislation items; 12: 2 entitlements
+Article 13: 2 modes of acquisition; 18: 7 citizenship legislation subjects
 Article 138: a majority of 1000 votes is 501; a spread is 24 of 47 counties
 Windows: runoff 30 days, cancelled election 60 days, result declared 7 days
 Article 99: independents need 1000 voters for the Assembly, 2000 for the Senate
@@ -243,8 +247,8 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-1004 such theorems for the articles and 49 for the Fifth Schedule's rows: 1053 in
-all. The `Text` type stores the passage as one base-256 natural number, so the
+1051 such theorems for the articles and 49 for the Fifth Schedule's rows: 1100
+in all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
 
@@ -400,18 +404,17 @@ verbatim.
   that is why chapter names appear in the word scans.
 - The word-list audits are curated lists, not proofs: they can miss a figure
   phrased in words not listed, and they read body slices rather than the
-  extractor's anchors. Over the 13 unmodelled articles the threshold vocabulary
-  (per cent, half, quarter, two-thirds, majority) returns no hit at all. The
-  supplemental vocabulary (quorum, limit, minimum and maximum, quota, ratio,
-  proportion, generations) returns one, a cross-reference rather than a
-  figure: 12's "the limits provided or permitted by this Constitution". The
-  numeral-and-period scan returns 4 hits in 4 of the 13, and none is a
-  cardinal figure: chapter headings caught at slice ends (3, 11, 18) and a
-  Schedule reference (6's First). A digit-plus-unit scan of the same 13
-  returns nothing.
-  The one threshold the wider pass found, 68(2)'s delegated acreages, is now
-  modelled; 90's "in proportion" and 120's "Quorum" heading became modelled
-  with their articles, as did 220 and 224's annual budgets.
+  extractor's anchors. They were aimed at the articles still unmodelled; with
+  all 264 modelled that set is empty, so the threshold vocabulary (per cent,
+  half, quarter, two-thirds, majority), the supplemental vocabulary (quorum,
+  limit, minimum and maximum, quota, ratio, proportion, generations), the
+  numeral-and-period scan and a digit-plus-unit scan all now return nothing.
+  That is a consistency check, not a proof that no figure was missed. The
+  earlier passes found the two date clauses now pinned (9(3), 101(1) restated
+  by 136(2)(a)) and the one delegated threshold, 68(2)(c)(i)'s acreages,
+  modelled as a figure that carries no value; 90's "in proportion" and 120's
+  "Quorum" heading became modelled with their articles, as did 220 and 224's
+  annual budgets.
 - Articles 10, 24, 43 and 68 are modelled for their enumerations, not their
   content. 10 counts three binding occasions and four value clusters; 43 counts
   six economic and social rights; 24 counts five limitation factors, three
@@ -558,6 +561,14 @@ verbatim.
   258(1)'s litigant plus 258(2)(a)-(d), counted like Article 22's parallel
   provision. Chapter Eighteen's 262 and 264 state an effect on the effective
   date without a list or figure, so they are quotation coverage only.
+- Chapters One to Three are counted where their clauses enumerate: 1(3)(a)-(c)
+  three State organs, exercised at 1(4)(a)-(b)'s two levels; 7(3)(a)-(b) two
+  language duties; 11(2)(a)-(c) three cultural duties and 11(3)(a)-(b) two
+  legislation items; 12(1)(a)-(b) two citizenship entitlements; 13(2)'s two
+  modes of acquisition; and 18(a)-(g) seven legislation subjects. Articles 2-6,
+  8 and 16 state supremacy, defence, the Republic and its territory, the
+  devolution principles, the separation of State and religion, and the
+  single-nationality rule without a list, so they are quotation coverage only.
 - A figure the Constitution hands to legislation is a `Figure`, not a `Nat`
   (`Kenya/Structure.lean`): 68(2)(c)(i)'s acreages are `delegated`, and the
   theorem `the_acreages_are_delegated` says the value is `none`. A duty with no
@@ -590,11 +601,11 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             1053 quotation theorems
+                             1100 quotation theorems
   Kenya/Structure.lean       stated versus delegated figures; a delegated
                              figure carries no value, 2 theorems
-  Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
-                             35 theorems
+  Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors, and
+                             the opening chapters' enumerations, 44 theorems
   Kenya/Amendment.lean       Articles 255-258: referendum, parliamentary and
                              popular amendment, enforcement, 14 theorems
   Kenya/Boundaries.lean      Article 89: 290 seats, review gaps, margins, quota,
@@ -671,7 +682,7 @@ constitution/
   tools/citemap.py           the reference edges, cycles and a write order
 ```
 
-## Where the remaining 13 live
+## How the chapters map to files
 
 The layout is thematic, not one file per chapter. A chapter is split only where
 its articles already belong to different themes (Chapter 4's rights sit in
@@ -680,28 +691,12 @@ for clusters with no home: `Parliament.lean` (Chapters Seven and Eight) and
 `PublicService.lean` (Chapter Thirteen). Each file's docstring names the
 articles it takes.
 
-| Chapter | Remaining articles | Home | Working kind |
-|---|---|---|---|
-| 1-3 | 1-8, 11-13, 16, 18 | `Constitution.lean` | Q |
-
-`E` means a closed list whose count is defensible; `Q` means quotation coverage
-only. `D` — a figure handed to an Act — does not occur in the remainder: every
-remaining "Parliament shall enact legislation" clause is a duty with no number,
-so `Figure.delegated` would misrepresent it. The kinds are a working
-classification from reading the clauses. Chapters Four, Five, Six, Seven, Eight,
-Nine, Ten, Eleven, Twelve, Thirteen, Fourteen, Fifteen, Sixteen, Seventeen and
-Eighteen are now fully covered: the readings found three "in particular"
-lists (184(1), 190(4), 200(2)) and one "including" list (189(4)) in Chapter
-Eleven, and "including" lists in 23(3), 32(2) and 21(3) of Chapter Four, all
-quoted without a count. Chapter Seven's 82-92 and Chapter Eight's 93-128 are
-counted where the clause enumerates and quoted elsewhere. Chapter Nine's
-129-132, 143 and 150 are counted the same way, and 135 and 151 state duties
-with no list, so they are quotation coverage only. Chapter Ten's 159 and 172
-carry its only closed lists; 160 and 173 state independence, payment and fund
-rules without one. Chapter Twelve's closed lists are 201, 202, 206, 207, 209,
-210, 212, 216, 220, 226 and 227; 205, 208, 214, 219, 224 and 231 state
-consultation, fund, debt, transfer, budget and central-bank rules without one,
-and 231's three named functions trail "and performing other functions".
+All 264 articles are now modelled. Chapters One to Three close the corpus:
+`Constitution.lean` counts 1's three organs and two power levels, 7's two
+language duties, 11's three cultural duties and two legislation items, 12's two
+citizenship entitlements, 13's two modes of acquisition and 18's seven
+legislation subjects. Articles 2-6, 8 and 16 state rules without a list and are
+quoted only, as are the clauses elsewhere whose content enumerates nothing.
 
 ## Design note
 
