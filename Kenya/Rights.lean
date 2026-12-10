@@ -1,7 +1,7 @@
 import Kenya.Constitution
 
 /-!
-# Articles 22, 24, 25, 29, 31, 33, 38, 42, 43, 46, 47, 49, 54, 58 and 70: enforcement, limitation, the protected core, privacy, expression, political and consumer rights, the environment, economic rights, arrest, disability and emergency
+# Articles 22, 24, 25, 29, 31, 33, 38, 42, 43, 46, 47, 49, 50, 51, 53, 54, 58 and 70: enforcement, limitation, the protected core, privacy, expression, political and consumer rights, the environment, economic rights, arrest, trial and detention, children, disability and emergency
 
 22 gives five routes to standing and five criteria the Chief Justice's rules
 must meet, one of which is that commencing proceedings costs nothing. 25 lists
@@ -18,15 +18,20 @@ administrative action. 24 counts five
 limitation factors, three conditions a limiting provision must meet, and the
 six rights that may be limited for the Defence Forces and the police. 49(1)(f)
 brings an arrested person before a court within twenty-four hours, or the end
-of the next court day if the twenty-four hours run out of hours. 54(2) aims at
+of the next court day if the twenty-four hours run out of hours. 50(2)
+enumerates seventeen fair-trial guarantees, with two record entitlements and two
+retrial grounds. 51(3) hands two items to legislation for people detained, held
+in custody or imprisoned. 53(1) gives every child six rights, one of them with
+two conditions on detention. 54(2) aims at
 five per cent of elective and appointive bodies. 58 states the emergency clocks
 and the two votes that extend one.
 
-What is not modelled: what an "ordinary court day" is (49(1)(f)(ii)), the
-speedy-trial guarantees in 50, whether a limitation is reasonable, the content
-of the economic rights, and the rights that survive an emergency. Articles 25,
-29, 31, 38, 46 and 47 are counted for their enumerations only; their legal
-content is not interpreted.
+What is not modelled: what an "ordinary court day" is (49(1)(f)(ii)), whether a
+trial is fair or a limitation reasonable, whether evidence would render a trial
+unfair (50(4)), the meaning of a child's best interests (53(2)), the content of
+the economic rights, and the rights that survive an emergency. Articles 25, 29,
+31, 38, 46, 47, 50, 51 and 53 are counted for their enumerations only; their
+legal content is not interpreted.
 -/
 
 namespace Kenya
@@ -76,6 +81,44 @@ theorem a_six_month_offence_bars_remand : RemandBar 6 := by decide
 
 theorem a_seven_month_offence_allows_remand : ¬ RemandBar 7 := by decide
 
+/-! ## Article 50: the fair-trial guarantees -/
+
+/-- 50(2)(a)-(q): the seventeen components of a fair trial. -/
+def fairTrialGuarantees : Nat := 17
+
+/-- 50(5)(a)-(b): the record during the trial, and a copy afterwards. -/
+def trialRecordEntitlements : Nat := 2
+
+/-- 50(6)(a)-(b): the two grounds for petitioning for a new trial. -/
+def retrialGrounds : Nat := 2
+
+theorem seventeen_fair_trial_guarantees : fairTrialGuarantees = 17 := by decide
+
+theorem two_trial_record_entitlements : trialRecordEntitlements = 2 := by decide
+
+theorem two_retrial_grounds : retrialGrounds = 2 := by decide
+
+/-! ## Article 51: persons detained, held in custody or imprisoned -/
+
+/-- 51(3)(a)-(b): humane treatment, and regard for international instruments. -/
+def detainedPersonLegislationItems : Nat := 2
+
+theorem two_detained_person_legislation_items :
+    detainedPersonLegislationItems = 2 := by decide
+
+/-! ## Article 53: the rights of the child -/
+
+/-- 53(1)(a)-(f): six child rights. -/
+def childRights : Nat := 6
+
+/-- 53(1)(f)(i)-(ii): the shortest period, and separation from adults. -/
+def childDetentionConditions : Nat := 2
+
+theorem six_child_rights : childRights = 6 := by decide
+
+theorem two_child_detention_conditions : childDetentionConditions = 2 := by
+  decide
+
 /-! ## Article 54(2): the five per cent aim -/
 
 /-- 54(2): the share of elective and appointive bodies aimed at. -/
@@ -116,6 +159,8 @@ theorem three_quarters_of_349 :
   decide
 
 #eval s!"Article 49: appear within {appearanceHours} hours, or the end of the next court day"
+#eval s!"Article 50: {fairTrialGuarantees} fair-trial guarantees; {trialRecordEntitlements} record entitlements, {retrialGrounds} retrial grounds"
+#eval s!"Article 51: {detainedPersonLegislationItems} legislative items for detained persons; Article 53: {childRights} child rights, {childDetentionConditions} detention conditions"
 #eval s!"Article 54: {disabilitySharePercent} per cent aim; {disabilityFloor 100} of 100 members, {disabilityFloor 40} of 40"
 #eval s!"Article 58: {emergencyDays} days, extendable {extensionMonths} months at a time; first extension {ceilTwoThirds na.members} votes, later ones {laterExtensionVotes}"
 

@@ -566,6 +566,52 @@ theorem art49_next_court_day :
 theorem art49_remand :
     art49.has 933 (law!"imprisonment for not more than six months").fold = true := by decide
 
+/-- Article 50: 3013 folded characters. -/
+def art50 : Text := law!"everypersonhastherighttohaveanydisputethatcanberesolvedbytheapplicationoflawdecidedinafairandpublichearingbeforeacourtorifappropriateanotherindependentandimpartialtribunalorbody(2)everyaccusedpersonhastherighttoafairtrialwhichincludestheright(a)tobepresumedinnocentuntilthecontraryisproved(b)tobeinformedofthechargewithsufficientdetailtoanswerit(c)tohaveadequatetimeandfacilitiestoprepareadefence(d)toapublictrialbeforeacourtestablishedunderthisconstitution(e)tohavethetrialbeginandconcludewithoutunreasonabledelay(f)tobepresentwhenbeingtriedunlesstheconductoftheaccusedpersonmakesitimpossibleforthetrialtoproceed(g)tochooseandberepresentedbyanadvocateandtobeinformedofthisrightpromptly(h)tohaveanadvocateassignedtotheaccusedpersonbythestateandatstateexpenseifsubstantialinjusticewouldotherwiseresultandtobeinformedofthisrightpromptly(i)toremainsilentandnottotestifyduringtheproceedings(j)tobeinformedinadvanceoftheevidencetheprosecutionintendstorelyonandtohavereasonableaccesstothatevidence(k)toadduceandchallengeevidence(l)torefusetogiveselfincriminatingevidence(m)tohavetheassistanceofaninterpreterwithoutpaymentiftheaccusedpersoncannotunderstandthelanguageusedatthetrial(n)nottobeconvictedforanactoromissionthatatthetimeitwascommittedoromittedwasnot(i)anoffenceinkenyaor(ii)acrimeunderinternationallaw(o)nottobetriedforanoffenceinrespectofanactoromissionforwhichtheaccusedpersonhaspreviouslybeeneitheracquittedorconvicted(p)tothebenefitoftheleastsevereoftheprescribedpunishmentsforanoffenceiftheprescribedpunishmentfortheoffencehasbeenchangedbetweenthetimethattheoffencewascommittedandthetimeofsentencingand(q)ifconvictedtoappealtoorapplyforreviewbyahighercourtasprescribedbylaw(3)ifthisarticlerequiresinformationtobegiventoapersontheinformationshallbegiveninlanguagethatthepersonunderstands(4)evidenceobtainedinamannerthatviolatesanyrightorfundamentalfreedominthebillofrightsshallbeexcludediftheadmissionofthatevidencewouldrenderthetrialunfairorwouldotherwisebedetrimentaltotheadministrationofjustice(5)anaccusedperson(a)chargedwithanoffenceotherthananoffencethatthecourtmaytrybysummaryproceduresisentitledduringthetrialtoacopyoftherecordoftheproceedingsofthetrialonrequestand(b)hastherighttoacopyoftherecordoftheproceedingswithinareasonableperiodaftertheyareconcludedinreturnforareasonablefeeasprescribedbylaw(6)apersonwhoisconvictedofacriminaloffencemaypetitionthehighcourtforanewtrialif(a)thepersonsappealifanyhasbeendismissedbythehighestcourttowhichthepersonisentitledtoappealorthepersondidnotappealwithinthetimeallowedforappealand(b)newandcompellingevidencehasbecomeavailable(7)intheinterestofjusticeacourtmayallowanintermediarytoassistacomplainantoranaccusedpersontocommunicatewiththecourt(8)thisarticledoesnotpreventtheexclusionofthepressorothermembersofthepublicfromanyproceedingsiftheexclusionisnecessaryinafreeanddemocraticsocietytoprotectwitnessesorvulnerablepersonsmoralitypublicorderornationalsecurity(9)parliamentshallenactlegislationprovidingfortheprotectionrightsandwelfareofvictimsofoffences"
+
+theorem art50_public_hearing :
+    art50.has 76 (law!"decided in a fair and public hearing before a court").fold = true := by decide
+theorem art50_presumed_innocent :
+    art50.has 245 (law!"to be presumed innocent until the contrary is proved").fold = true := by decide
+theorem art50_self_incriminating :
+    art50.has 1025 (law!"to refuse to give self-incriminating evidence").fold = true := by decide
+theorem art50_exclusion :
+    art50.has 1798 (law!"Evidence obtained in a manner that violates any right or fundamental freedom in the Bill of Rights shall be excluded").fold = true := by decide
+theorem art50_new_trial :
+    art50.has 2357 (law!"may petition the High Court for a new trial").fold = true := by decide
+theorem art50_victims :
+    art50.has 2953 (law!"providing for the protection, rights and welfare of victims of offences").fold = true := by decide
+
+/-- Article 51: 516 folded characters. -/
+def art51 : Text := law!"apersonwhoisdetainedheldincustodyorimprisonedunderthelawretainsalltherightsandfundamentalfreedomsinthebillofrightsexcepttotheextentthatanyparticularrightorafundamentalfreedomisclearlyincompatiblewiththefactthatthepersonisdetainedheldincustodyorimprisoned(2)apersonwhoisdetainedorheldincustodyisentitledtopetitionforanorderofhabeascorpus(3)parliamentshallenactlegislationthat(a)providesforthehumanetreatmentofpersonsdetainedheldincustodyorimprisonedand(b)takesintoaccounttherelevantinternationalhumanrightsinstruments"
+
+theorem art51_retained :
+    art51.has 56 (law!"retains all the rights and fundamental freedoms in the Bill of Rights").fold = true := by decide
+theorem art51_habeas :
+    art51.has 304 (law!"petition for an order of habeas corpus").fold = true := by decide
+theorem art51_humane :
+    art51.has 377 (law!"provides for the humane treatment of persons detained, held in custody or imprisoned").fold = true := by decide
+theorem art51_instruments :
+    art51.has 454 (law!"takes into account the relevant international human rights instruments").fold = true := by decide
+
+/-- Article 53: 668 folded characters. -/
+def art53 : Text := law!"everychildhastheright(a)toanameandnationalityfrombirth(b)tofreeandcompulsorybasiceducation(c)tobasicnutritionshelterandhealthcare(d)tobeprotectedfromabuseneglectharmfulculturalpracticesallformsofviolenceinhumantreatmentandpunishmentandhazardousorexploitativelabour(e)toparentalcareandprotectionwhichincludesequalresponsibilityofthemotherandfathertoprovideforthechildwhethertheyaremarriedtoeachotherornotand(f)nottobedetainedexceptasameasureoflastresortandwhendetainedtobeheld(i)fortheshortestappropriateperiodoftimeand(ii)separatefromadultsandinconditionsthattakeaccountofthechildssexandage(2)achildsbestinterestsareofparamountimportanceineverymatterconcerningthechild"
+
+theorem art53_name :
+    art53.has 24 (law!"to a name and nationality from birth").fold = true := by decide
+theorem art53_education :
+    art53.has 57 (law!"to free and compulsory basic education").fold = true := by decide
+theorem art53_nutrition :
+    art53.has 93 (law!"to basic nutrition, shelter and health care").fold = true := by decide
+theorem art53_protection :
+    art53.has 136 (law!"protected from abuse, neglect, harmful cultural practices").fold = true := by decide
+theorem art53_parental :
+    art53.has 267 (law!"to parental care and protection").fold = true := by decide
+theorem art53_last_resort :
+    art53.has 424 (law!"except as a measure of last resort").fold = true := by decide
+theorem art53_separate :
+    art53.has 522 (law!"separate from adults and in conditions that take account").fold = true := by decide
+
 /-- Article 58: 1724 folded characters. -/
 def art58 : Text := law!"astateofemergencymaybedeclaredonlyunderarticle132(4)(d)andonlywhen(a)thestateisthreatenedbywarinvasiongeneralinsurrectiondisordernaturaldisasterorotherpublicemergencyand(b)thedeclarationisnecessarytomeetthecircumstancesforwhichtheemergencyisdeclared(2)adeclarationofastateofemergencyandanylegislationenactedorotheractiontakeninconsequenceofthedeclarationshallbeeffectiveonly(a)prospectivelyand(b)fornotlongerthanfourteendaysfromthedateofthedeclarationunlessthenationalassemblyresolvestoextendthedeclaration(3)thenationalassemblymayextendadeclarationofastateofemergency(a)byresolutionadopted(i)followingapublicdebateinthenationalassemblyand(ii)bythemajoritiesspecifiedinclause(4)and(b)fornotlongerthantwomonthsatatime(4)thefirstextensionofthedeclarationofastateofemergencyrequiresasupportingvoteofatleasttwothirdsofallthemembersofthenationalassemblyandanysubsequentextensionrequiresasupportingvoteofatleastthreequartersofallthemembersofthenationalassembly(5)thesupremecourtmaydecideonthevalidityof(a)adeclarationofastateofemergency(b)anyextensionofadeclarationofastateofemergencyand(c)anylegislationenactedorotheractiontakeninconsequenceofadeclarationofastateofemergency(6)anylegislationenactedinconsequenceofadeclarationofastateofemergency(a)maylimitarightorfundamentalfreedominthebillofrightsonlytotheextentthat(i)thelimitationisstrictlyrequiredbytheemergencyand(ii)thelegislationisconsistentwiththerepublicsobligationsunderinternationallawapplicabletoastateofemergencyand(b)shallnottakeeffectuntilitispublishedinthegazette(7)adeclarationofastateofemergencyorlegislationenactedorotheractiontakeninconsequenceofanydeclarationmaynotpermitorauthorisetheindemnificationofthestateorofanypersoninrespectofanyunlawfulactoromission"
 

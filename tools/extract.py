@@ -780,6 +780,61 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art50",
+        "label": "Article 50",
+        "start": "Every person has the right to have any dispute",
+        "end": "welfare of victims of offences.",
+        "quotes": [
+            ("public_hearing",
+             "decided in a fair and public hearing before a court"),
+            ("presumed_innocent",
+             "to be presumed innocent until the contrary is proved"),
+            ("self_incriminating", "to refuse to give self-incriminating evidence"),
+            ("exclusion",
+             "Evidence obtained in a manner that violates any right or fundamental "
+             "freedom in the Bill of Rights shall be excluded"),
+            ("new_trial", "may petition the High Court for a new trial"),
+            ("victims",
+             "providing for the protection, rights and welfare of victims of "
+             "offences"),
+        ],
+    },
+    {
+        "id": "art51",
+        "label": "Article 51",
+        "start": "A person who is detained, held in custody or imprisoned",
+        "end": "instruments.",
+        "quotes": [
+            ("retained",
+             "retains all the rights and fundamental freedoms in the Bill of "
+             "Rights"),
+            ("habeas", "petition for an order of habeas corpus"),
+            ("humane",
+             "provides for the humane treatment of persons detained, held in "
+             "custody or imprisoned"),
+            ("instruments",
+             "takes into account the relevant international human rights "
+             "instruments"),
+        ],
+    },
+    {
+        "id": "art53",
+        "label": "Article 53",
+        "start": "Every child has the right",
+        "end": "concerning the child.",
+        "quotes": [
+            ("name", "to a name and nationality from birth"),
+            ("education", "to free and compulsory basic education"),
+            ("nutrition", "to basic nutrition, shelter and health care"),
+            ("protection",
+             "protected from abuse, neglect, harmful cultural practices"),
+            ("parental", "to parental care and protection"),
+            ("last_resort", "except as a measure of last resort"),
+            ("separate",
+             "separate from adults and in conditions that take account"),
+        ],
+    },
+    {
         "id": "art58",
         "label": "Article 58",
         "start": "A state of emergency may be declared only under Article 132",
