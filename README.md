@@ -12,14 +12,14 @@ to a quotation that Lean proves stands in the enacted text. The design follows
 [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan) (India's Constitution
 in Lean, Apache-2.0).
 
-The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
-text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
-The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
-it is not used here. `tools/articles.py` lists all 264 articles and marks the
-264 the model covers and the 0 it does not; it fails unless the table of
-contents and the body headers both yield Articles 1 to 264. `tools/citemap.py`
-maps each article's cross-references and reports any the model leaves
-unresolved; with every article modelled, it finds none.
+The source is `kenya_english_constitution_of_2010.pdf` at the repository root,
+the Laws of Kenya text in force from 27 August 2010 (211 pages, 55,372 words),
+pinned by SHA-256. The Swahili PDF beside it is the 6 May 2010 draft for
+approval, so it is not used here. `tools/articles.py` lists all 264 articles
+and marks the 264 the model covers and the 0 it does not; it fails unless the
+table of contents and the body headers both yield Articles 1 to 264.
+`tools/citemap.py` maps each article's cross-references and reports any the
+model leaves unresolved; with every article modelled, it finds none.
 
 ## What is modelled
 
@@ -608,7 +608,6 @@ Requires [elan](https://leanprover.github.io/lean4/elan/) and Lean 4.36
 (`lean-toolchain` pins it).
 
 ```
-cd constitution
 lake build
 ```
 
@@ -635,7 +634,9 @@ python tools/citegraph.py
 ## Layout
 
 ```
-constitution/
+CoK2010inLean4/
+  kenya_english_constitution_of_2010.pdf  the source, pinned by SHA-256
+  kenya_swahili_constitution_of_2010.pdf  the 6 May 2010 draft, unused here
   lean-toolchain             Lean 4.36
   lakefile.toml              library `Kenya`
   Kenya.lean                 root import

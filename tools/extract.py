@@ -17,7 +17,7 @@ from pathlib import Path
 
 import fitz
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 PDF = ROOT / "kenya_english_constitution_of_2010.pdf"
 OUT = Path(__file__).resolve().parents[1] / "Kenya" / "Source.lean"
 
