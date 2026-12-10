@@ -3,7 +3,8 @@
 ![The 264 articles as a citation graph: 130 references between them, coloured by chapter](viz/citation-graph.png)
 
 <sub>Each dot is an article, clockwise from 1; each thread is a citation,
-coloured by the citing chapter. [Open the interactive version](index.html)
+coloured by the citing chapter.
+[Open the interactive version](https://darthdanamesh.github.io/CoK2010inLean4/)
 to trace an article's references, pin it, filter by chapter, or jump to an
 article by number.</sub>
 
