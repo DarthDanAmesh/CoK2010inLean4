@@ -3168,6 +3168,96 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art234",
+        "label": "Article 234",
+        "start": "The functions and powers of the Commission are as set out in this Article",
+        "end": "or to any officer, body or authority in the public service.",
+        "quotes": [
+            ("offices", "establish and abolish offices in the public service"),
+            ("appoint", "appoint persons to hold or act in those offices"),
+            ("confirm", "to confirm appointments"),
+            ("discipline",
+             "exercise disciplinary control over and remove persons holding or "
+             "acting in those offices"),
+            ("values",
+             "promote the values and principles referred to in Articles 10 and 232"),
+            ("investigate",
+             "investigate, monitor and evaluate the organisation, administration "
+             "and personnel practices of the public service"),
+            ("efficient", "ensure that the public service is efficient and effective"),
+            ("human_resources", "develop human resources in the public service"),
+            ("conditions",
+             "review and make recommendations to the national government in "
+             "respect of conditions of service, code of conduct and qualifications"),
+            ("appeals",
+             "hear and determine appeals in respect of county governments"),
+            ("residual",
+             "perform any other functions and exercise any other powers conferred "
+             "by national legislation"),
+            ("exempt",
+             "Clauses (1) and (2) shall not apply to any of the following offices"),
+            ("parliamentary", "the Parliamentary Service Commission"),
+            ("judicial", "the Judicial Service Commission"),
+            ("teachers", "the Teachers Service Commission"),
+            ("police", "the National Police Service Commission"),
+            ("misprint",
+             "or (b) an office in the service of a county government, except as "
+             "contemplated in clause (2) (i)"),
+        ],
+    },
+    {
+        "id": "art235",
+        "label": "Article 235",
+        "start": "A county government is responsible, within a framework of uniform norms and standards",
+        "end": "Clause (1) shall not apply to any office or position subject to the Teachers Service Commission.",
+        "quotes": [
+            ("establish", "establishing and abolishing offices in its public service"),
+            ("appoint",
+             "appointing persons to hold or act in those offices, and confirming "
+             "appointments"),
+            ("discipline",
+             "exercising disciplinary control over and removing persons"),
+            ("teachers",
+             "Clause (1) shall not apply to any office or position subject to the "
+             "Teachers Service Commission"),
+        ],
+    },
+    {
+        "id": "art236",
+        "label": "Article 236",
+        "start": "A public officer shall not be",
+        "end": "without due process of law.",
+        "quotes": [
+            ("victimised",
+             "victimised or discriminated against for having performed the "
+             "functions of office"),
+            ("due_process", "without due process of law"),
+        ],
+    },
+    {
+        "id": "art237",
+        "label": "Article 237",
+        "start": "There is established the Teachers Service Commission",
+        "end": "advise the national government on matters relating to the teaching profession.",
+        "quotes": [
+            ("register", "to register trained teachers"),
+            ("recruit", "to recruit and employ registered teachers"),
+            ("assign",
+             "to assign teachers employed by the Commission for service in any "
+             "public school or institution"),
+            ("promote", "to promote and transfer teachers"),
+            ("discipline", "to exercise disciplinary control over teachers"),
+            ("terminate", "to terminate the employment of teachers"),
+            ("standards",
+             "review the standards of education and training of persons entering "
+             "the teaching service"),
+            ("demand", "review the demand for and the supply of teachers"),
+            ("advise",
+             "advise the national government on matters relating to the teaching "
+             "profession"),
+        ],
+    },
+    {
         "id": "art245",
         "label": "Article 245(6)",
         "start": "There is established the office of the Inspector-General",

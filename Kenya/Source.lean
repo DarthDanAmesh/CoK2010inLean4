@@ -2284,6 +2284,86 @@ theorem art233_cooling :
 theorem art233_elections :
     art233.has 796 (law!"after two general elections for Parliament have been held").fold = true := by decide
 
+/-- Article 234: 1823 folded characters. -/
+def art234 : Text := law!"thefunctionsandpowersofthecommissionareassetoutinthisarticle(2)thecommissionshall(a)subjecttothisconstitutionandlegislation(i)establishandabolishofficesinthepublicserviceand(ii)appointpersonstoholdoractinthoseofficesandtoconfirmappointments(b)exercisedisciplinarycontroloverandremovepersonsholdingoractinginthoseoffices(c)promotethevaluesandprinciplesreferredtoinarticles10and232throughoutthepublicservice(d)investigatemonitorandevaluatetheorganisationadministrationandpersonnelpracticesofthepublicservice(e)ensurethatthepublicserviceisefficientandeffective(f)develophumanresourcesinthepublicservice(g)reviewandmakerecommendationstothenationalgovernmentinrespectofconditionsofservicecodeofconductandqualificationsofofficersinthepublicservice(h)evaluateandreporttothepresidentandparliamentontheextenttowhichthevaluesandprinciplesreferredtoinarticles10and232arecompliedwithinthepublicservice(i)hearanddetermineappealsinrespectofcountygovernmentspublicserviceand(j)performanyotherfunctionsandexerciseanyotherpowersconferredbynationallegislation(3)clauses(1)and(2)shallnotapplytoanyofthefollowingofficesinthepublicservice(a)stateoffices(b)anofficeofhighcommissionerambassadororotherdiplomaticorconsularrepresentativeoftherepublic(c)anofficeorpositionsubjectto(i)theparliamentaryservicecommission(ii)thejudicialservicecommission(iii)theteachersservicecommission(iv)thenationalpoliceservicecommissionor(b)anofficeintheserviceofacountygovernmentexceptascontemplatedinclause(2)(i)(4)thecommissionshallnotappointapersonunderclause(2)toholdoractinanyofficeonthepersonalstaffofthepresidentoraretiredpresidentexceptwiththeconsentofthepresidentorretiredpresident(5)thecommissionmaydelegateinwritingwithorwithoutconditionsanyofitsfunctionsandpowersunderthisarticletoanyoneormoreofitsmembersortoanyofficerbodyorauthorityinthepublicservice"
+
+theorem art234_offices :
+    art234.has 126 (law!"establish and abolish offices in the public service").fold = true := by decide
+theorem art234_appoint :
+    art234.has 177 (law!"appoint persons to hold or act in those offices").fold = true := by decide
+theorem art234_confirm :
+    art234.has 219 (law!"to confirm appointments").fold = true := by decide
+theorem art234_discipline :
+    art234.has 243 (law!"exercise disciplinary control over and remove persons holding or acting in those offices").fold = true := by decide
+theorem art234_values :
+    art234.has 322 (law!"promote the values and principles referred to in Articles 10 and 232").fold = true := by decide
+theorem art234_investigate :
+    art234.has 408 (law!"investigate, monitor and evaluate the organisation, administration and personnel practices of the public service").fold = true := by decide
+theorem art234_efficient :
+    art234.has 508 (law!"ensure that the public service is efficient and effective").fold = true := by decide
+theorem art234_human_resources :
+    art234.has 560 (law!"develop human resources in the public service").fold = true := by decide
+theorem art234_conditions :
+    art234.has 602 (law!"review and make recommendations to the national government in respect of conditions of service, code of conduct and qualifications").fold = true := by decide
+theorem art234_appeals :
+    art234.has 892 (law!"hear and determine appeals in respect of county governments").fold = true := by decide
+theorem art234_residual :
+    art234.has 962 (law!"perform any other functions and exercise any other powers conferred by national legislation").fold = true := by decide
+theorem art234_exempt :
+    art234.has 1044 (law!"Clauses (1) and (2) shall not apply to any of the following offices").fold = true := by decide
+theorem art234_parliamentary :
+    art234.has 1258 (law!"the Parliamentary Service Commission").fold = true := by decide
+theorem art234_judicial :
+    art234.has 1295 (law!"the Judicial Service Commission").fold = true := by decide
+theorem art234_teachers :
+    art234.has 1328 (law!"the Teachers Service Commission").fold = true := by decide
+theorem art234_police :
+    art234.has 1360 (law!"the National Police Service Commission").fold = true := by decide
+theorem art234_misprint :
+    art234.has 1394 (law!"or (b) an office in the service of a county government, except as contemplated in clause (2) (i)").fold = true := by decide
+
+/-- Article 235: 396 folded characters. -/
+def art235 : Text := law!"acountygovernmentisresponsiblewithinaframeworkofuniformnormsandstandardsprescribedbyanactofparliamentfor(a)establishingandabolishingofficesinitspublicservice(b)appointingpersonstoholdoractinthoseofficesandconfirmingappointmentsand(c)exercisingdisciplinarycontroloverandremovingpersonsholdingoractinginthoseoffices(2)clause(1)shallnotapplytoanyofficeorpositionsubjecttotheteachersservicecommission"
+
+theorem art235_establish :
+    art235.has 107 (law!"establishing and abolishing offices in its public service").fold = true := by decide
+theorem art235_appoint :
+    art235.has 160 (law!"appointing persons to hold or act in those offices, and confirming appointments").fold = true := by decide
+theorem art235_discipline :
+    art235.has 233 (law!"exercising disciplinary control over and removing persons").fold = true := by decide
+theorem art235_teachers :
+    art235.has 316 (law!"Clause (1) shall not apply to any office or position subject to the Teachers Service Commission").fold = true := by decide
+
+/-- Article 236: 248 folded characters. -/
+def art236 : Text := law!"apublicofficershallnotbe(a)victimisedordiscriminatedagainstforhavingperformedthefunctionsofofficeinaccordancewiththisconstitutionoranyotherlawor(b)dismissedremovedfromofficedemotedinrankorotherwisesubjectedtodisciplinaryactionwithoutdueprocessoflaw"
+
+theorem art236_victimised :
+    art236.has 27 (law!"victimised or discriminated against for having performed the functions of office").fold = true := by decide
+theorem art236_due_process :
+    art236.has 226 (law!"without due process of law").fold = true := by decide
+
+/-- Article 237: 558 folded characters. -/
+def art237 : Text := law!"thereisestablishedtheteachersservicecommission(2)thefunctionsofthecommissionare(a)toregistertrainedteachers(b)torecruitandemployregisteredteachers(c)toassignteachersemployedbythecommissionforserviceinanypublicschoolorinstitution(d)topromoteandtransferteachers(e)toexercisedisciplinarycontroloverteachersand(f)toterminatetheemploymentofteachers(3)thecommissionshall(a)reviewthestandardsofeducationandtrainingofpersonsenteringtheteachingservice(b)reviewthedemandforandthesupplyofteachersand(c)advisethenationalgovernmentonmattersrelatingtotheteachingprofession"
+
+theorem art237_register :
+    art237.has 82 (law!"to register trained teachers").fold = true := by decide
+theorem art237_recruit :
+    art237.has 110 (law!"to recruit and employ registered teachers").fold = true := by decide
+theorem art237_assign :
+    art237.has 149 (law!"to assign teachers employed by the Commission for service in any public school or institution").fold = true := by decide
+theorem art237_promote :
+    art237.has 231 (law!"to promote and transfer teachers").fold = true := by decide
+theorem art237_discipline :
+    art237.has 262 (law!"to exercise disciplinary control over teachers").fold = true := by decide
+theorem art237_terminate :
+    art237.has 309 (law!"to terminate the employment of teachers").fold = true := by decide
+theorem art237_standards :
+    art237.has 367 (law!"review the standards of education and training of persons entering the teaching service").fold = true := by decide
+theorem art237_demand :
+    art237.has 445 (law!"review the demand for and the supply of teachers").fold = true := by decide
+theorem art237_advise :
+    art237.has 491 (law!"advise the national government on matters relating to the teaching profession").fold = true := by decide
+
 /-- Article 245(6): 1537 folded characters. -/
 def art245 : Text := law!"thereisestablishedtheofficeoftheinspectorgeneralofthenationalpoliceservice(2)theinspectorgeneral(a)isappointedbythepresidentwiththeapprovalofparliamentand(b)shallexerciseindependentcommandoverthenationalpoliceserviceandperformanyotherfunctionsprescribedbynationallegislation(3)thekenyapoliceserviceandtheadministrationpoliceserviceshalleachbeheadedbyadeputyinspectorgeneralappointedbythepresidentinaccordancewiththerecommendationofthenationalpoliceservicecommission(4)thecabinetsecretaryresponsibleforpoliceservicesmaylawfullygiveadirectiontotheinspectorgeneralwithrespecttoanymatterofpolicyforthenationalpoliceservicebutnopersonmaygiveadirectiontotheinspectorgeneralwithrespectto(a)theinvestigationofanyparticularoffenceoroffences(b)theenforcementofthelawagainstanyparticularpersonorpersonsor(c)theemploymentassignmentpromotionsuspensionordismissalofanymemberofthenationalpoliceservice(5)anydirectiongiventotheinspectorgeneralbythecabinetsecretaryresponsibleforpoliceservicesunderclause(4)oranydirectiongiventotheinspectorgeneralbythedirectorofpublicprosecutionsunderarticle157(4)shallbeinwriting(6)theinspectorgeneralshallbeappointedforasinglefouryeartermandisnoteligibleforreappointment(7)theinspectorgeneralmayberemovedfromofficebythepresidentonlyonthegroundsof(a)seriousviolationofthisconstitutionoranyotherlawincludingacontraventionofchaptersix(b)grossmisconductwhetherintheperformanceoftheofficeholdersfunctionsorotherwise(c)physicalormentalincapacitytoperformthefunctionsofoffice(d)incompetence(e)bankruptcyor(f)anyotherjustcause"
 
