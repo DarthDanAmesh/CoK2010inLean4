@@ -1062,6 +1062,20 @@ theorem art171_public :
 theorem art171_term :
     art171.has 900 (law!"a term of five years and shall be eligible to be nominated for one further term of five years").fold = true := by decide
 
+/-- Article 174: 767 folded characters. -/
+def art174 : Text := law!"theobjectsofthedevolutionofgovernmentare(a)topromotedemocraticandaccountableexerciseofpower(b)tofosternationalunitybyrecognisingdiversity(c)togivepowersofselfgovernancetothepeopleandenhancetheparticipationofthepeopleintheexerciseofthepowersofthestateandinmakingdecisionsaffectingthem(d)torecognisetherightofcommunitiestomanagetheirownaffairsandtofurthertheirdevelopment(e)toprotectandpromotetheinterestsandrightsofminoritiesandmarginalisedcommunities(f)topromotesocialandeconomicdevelopmentandtheprovisionofproximateeasilyaccessibleservicesthroughoutkenya(g)toensureequitablesharingofnationalandlocalresourcesthroughoutkenya(h)tofacilitatethedecentralisationofstateorganstheirfunctionsandservicesfromthecapitalofkenyaand(i)toenhancechecksandbalancesandtheseparationof"
+
+theorem art174_democratic :
+    art174.has 43 (law!"to promote democratic and accountable exercise of power").fold = true := by decide
+theorem art174_unity :
+    art174.has 94 (law!"to foster national unity by recognising diversity").fold = true := by decide
+theorem art174_self_governance :
+    art174.has 140 (law!"to give powers of self-governance to the people").fold = true := by decide
+theorem art174_minorities :
+    art174.has 374 (law!"protect and promote the interests and rights of minorities and marginalised communities").fold = true := by decide
+theorem art174_equitable :
+    art174.has 560 (law!"ensure equitable sharing of national and local resources throughout Kenya").fold = true := by decide
+
 /-- Article 175(c): 366 folded characters. -/
 def art175 : Text := law!"countygovernmentsestablishedunderthisconstitutionshallreflectthefollowingprinciples(a)countygovernmentsshallbebasedondemocraticprinciplesandtheseparationofpowers(b)countygovernmentsshallhavereliablesourcesofrevenuetoenablethemtogovernanddeliverserviceseffectivelyand(c)nomorethantwothirdsofthemembersofrepresentativebodiesineachcountygovernmentshallbeofthesamegender"
 
@@ -1137,6 +1151,154 @@ theorem art193_citizenship_years :
     art193.has 674 (law!"the ten years immediately preceding").fold = true := by decide
 theorem art193_sentence :
     art193.has 804 (law!"at least six months").fold = true := by decide
+
+/-- Article 181: 316 folded characters. -/
+def art181 : Text := law!"acountygovernormayberemovedfromofficeonanyofthefollowinggrounds(a)grossviolationofthisconstitutionoranyotherlaw(b)wherethereareseriousreasonsforbelievingthatthecountygovernorhascommittedacrimeundernationalorinternationallaw(c)abuseofofficeorgrossmisconductor(d)physicalormentalincapacitytoperformthefunctionsofoffice"
+
+theorem art181_violation :
+    art181.has 66 (law!"gross violation of this Constitution or any other law").fold = true := by decide
+theorem art181_crime :
+    art181.has 177 (law!"committed a crime under national or international law").fold = true := by decide
+theorem art181_abuse :
+    art181.has 226 (law!"abuse of office or gross misconduct").fold = true := by decide
+theorem art181_incapacity :
+    art181.has 261 (law!"physical or mental incapacity to perform the functions of office").fold = true := by decide
+
+/-- Article 184: 448 folded characters. -/
+def art184 : Text := law!"nationallegislationshallprovideforthegovernanceandmanagementofurbanareasandcitiesandshallinparticular(a)establishcriteriaforclassifyingareasasurbanareasandcities(b)establishtheprinciplesofgovernanceandmanagementofurbanareasandcitiesand(c)provideforparticipationbyresidentsinthegovernanceofurbanareasandcities(2)nationallegislationcontemplatedinclause(1)mayincludemechanismsforidentifyingdifferentcategoriesofurbanareasandcitiesandfortheirgovernance"
+
+theorem art184_classification :
+    art184.has 104 (law!"establish criteria for classifying areas as urban areas and cities").fold = true := by decide
+theorem art184_principles :
+    art184.has 164 (law!"establish the principles of governance and management of urban areas and cities").fold = true := by decide
+theorem art184_participation :
+    art184.has 238 (law!"provide for participation by residents in the governance of urban areas and cities").fold = true := by decide
+theorem art184_categories :
+    art184.has 363 (law!"mechanisms for identifying different categories of urban areas and cities").fold = true := by decide
+
+/-- Article 185: 552 folded characters. -/
+def art185 : Text := law!"thelegislativeauthorityofacountyisvestedinandexercisedbyitscountyassembly(2)acountyassemblymaymakeanylawsthatarenecessaryfororincidentaltotheeffectiveperformanceofthefunctionsandexerciseofthepowersofthecountygovernmentunderthefourthschedule(3)acountyassemblywhilerespectingtheprincipleoftheseparationofpowersmayexerciseoversightoverthecountyexecutivecommitteeandanyothercountyexecutiveorgans(4)acountyassemblymayreceiveandapproveplansandpoliciesfor(a)themanagementandexploitationofthecountysresourcesand(b)thedevelopmentandmanagementofitsinfrastructure"
+
+theorem art185_vested :
+    art185.has 0 (law!"the legislative authority of a county is vested in, and exercised by, its county assembly").fold = true := by decide
+theorem art185_laws :
+    art185.has 94 (law!"make any laws that are necessary for, or incidental to, the effective performance").fold = true := by decide
+theorem art185_oversight :
+    art185.has 311 (law!"exercise oversight over the county executive committee").fold = true := by decide
+theorem art185_plans :
+    art185.has 412 (law!"receive and approve plans and policies for").fold = true := by decide
+
+/-- Article 186: 484 folded characters. -/
+def art186 : Text := law!"exceptasotherwiseprovidedbythisconstitutionthefunctionsandpowersofthenationalgovernmentandthecountygovernmentsrespectivelyareassetoutinthefourthschedule(2)afunctionorpowerthatisconferredonmorethanonelevelofgovernmentisafunctionorpowerwithintheconcurrentjurisdictionofeachofthoselevelsofgovernment(3)afunctionorpowernotassignedbythisconstitutionornationallegislationtoacountyisafunctionorpowerofthenationalgovernment(4)forgreatercertaintyparliamentmaylegislatefortherepubliconanymatter"
+
+theorem art186_fourth_schedule :
+    art186.has 43 (law!"the functions and powers of the national government and the county governments, respectively, are as set out in the Fourth Schedule").fold = true := by decide
+theorem art186_concurrent :
+    art186.has 234 (law!"within the concurrent jurisdiction of each of those levels of government").fold = true := by decide
+theorem art186_residual :
+    art186.has 315 (law!"not assigned by this Constitution or national legislation to a county is a function or power of the national government").fold = true := by decide
+theorem art186_parliament :
+    art186.has 437 (law!"Parliament may legislate for the Republic on any matter").fold = true := by decide
+
+/-- Article 189: 1008 folded characters. -/
+def art189 : Text := law!"governmentateitherlevelshall(a)performitsfunctionsandexerciseitspowersinamannerthatrespectsthefunctionalandinstitutionalintegrityofgovernmentattheotherlevelandrespectstheconstitutionalstatusandinstitutionsofgovernmentattheotherlevelandinthecaseofcountygovernmentwithinthecountylevel(b)assistsupportandconsultandasappropriateimplementthelegislationoftheotherlevelofgovernmentand(c)liaisewithgovernmentattheotherlevelforthepurposeofexchanginginformationcoordinatingpoliciesandadministrationandenhancingcapacity(2)governmentateachlevelanddifferentgovernmentsatthecountylevelshallcooperateintheperformanceoffunctionsandexerciseofpowersandforthatpurposemaysetupjointcommitteesandjointauthorities(3)inanydisputebetweengovernmentsthegovernmentsshallmakeeveryreasonableefforttosettlethedisputeincludingbymeansofproceduresprovidedundernationallegislation(4)nationallegislationshallprovideproceduresforsettlingintergovernmentaldisputesbyalternativedisputeresolutionmechanismsincludingnegotiationmediationandarbitration"
+
+theorem art189_integrity :
+    art189.has 83 (law!"respects the functional and institutional integrity of government at the other level").fold = true := by decide
+theorem art189_assist :
+    art189.has 285 (law!"assist, support and consult and, as appropriate, implement the legislation of the other level").fold = true := by decide
+theorem art189_liaise :
+    art189.has 380 (law!"liaise with government at the other level for the purpose of").fold = true := by decide
+theorem art189_joint :
+    art189.has 648 (law!"may set up joint committees and joint authorities").fold = true := by decide
+theorem art189_dispute :
+    art189.has 742 (law!"make every reasonable effort to settle the dispute").fold = true := by decide
+
+/-- Article 190: 1139 folded characters. -/
+def art190 : Text := law!"parliamentshallbylegislationensurethatcountygovernmentshaveadequatesupporttoenablethemtoperformtheirfunctions(2)countygovernmentsshalloperatefinancialmanagementsystemsthatcomplywithanyrequirementsprescribedbynationallegislation(3)parliamentshallbylegislationprovideforinterventionbythenationalgovernmentifacountygovernment(a)isunabletoperformitsfunctionsor(b)doesnotoperateafinancialmanagementsystemthatcomplieswiththerequirementsprescribedbynationallegislation(4)legislationunderclause(3)mayinparticularauthorisethenationalgovernment(a)totakeappropriatestepstoensurethatthecountygovernmentsfunctionsareperformedandthatitoperatesafinancialmanagementsystemthatcomplieswiththeprescribedrequirementsand(b)ifnecessarytoassumeresponsibilityfortherelevantfunctions(5)thelegislationunderclause(3)shall(a)requirenoticetobegiventoacountygovernmentofanymeasuresthatthenationalgovernmentintendstotake(b)permitthenationalgovernmenttotakeonlymeasuresthatarenecessary(c)requirethenationalgovernmentwhenitintervenestotakemeasuresthatwillassistthecountygovernmenttoresumefullresponsibilityforitsfunctionsand(d)provideforaprocessbywhichthesenatemaybringthe"
+
+theorem art190_support :
+    art190.has 28 (law!"ensure that county governments have adequate support to enable them to perform their functions").fold = true := by decide
+theorem art190_financial_systems :
+    art190.has 134 (law!"operate financial management systems that comply with any requirements prescribed by national legislation").fold = true := by decide
+theorem art190_intervention :
+    art190.has 258 (law!"provide for intervention by the national government if a county government").fold = true := by decide
+theorem art190_notice :
+    art190.has 797 (law!"require notice to be given to a county government of any measures that the national government intends to take").fold = true := by decide
+theorem art190_resume :
+    art190.has 1022 (law!"assist the county government to resume full responsibility for its functions").fold = true := by decide
+
+/-- Article 191: 1788 folded characters. -/
+def art191 : Text := law!"thisarticleappliestoconflictsbetweennationalandcountylegislationinrespectofmattersfallingwithintheconcurrentjurisdictionofbothlevelsofgovernment(2)nationallegislationprevailsovercountylegislationif(a)thenationallegislationappliesuniformlythroughoutkenyaandanyoftheconditionsspecifiedinclause(3)issatisfiedor(b)thenationallegislationisaimedatpreventingunreasonableactionbyacountythat(i)isprejudicialtotheeconomichealthorsecurityinterestsofkenyaoranothercountyor(ii)impedestheimplementationofnationaleconomicpolicy(3)thefollowingaretheconditionsreferredtoinclause(2)(a)(a)thenationallegislationprovidesforamatterthatcannotberegulatedeffectivelybylegislationenactedbytheindividualcounties(b)thenationallegislationprovidesforamatterthattobedealtwitheffectivelyrequiresuniformityacrossthenationandthenationallegislationprovidesthatuniformitybyestablishing(i)normsandstandardsor(ii)nationalpoliciesor(c)thenationallegislationisnecessaryfor(i)themaintenanceofnationalsecurity(ii)themaintenanceofeconomicunity(iii)theprotectionofthecommonmarketinrespectofthemobilityofgoodsservicescapitalandlabour(iv)thepromotionofeconomicactivitiesacrosscountyboundaries(v)thepromotionofequalopportunityorequalaccesstogovernmentservicesor(vi)theprotectionoftheenvironment(4)countylegislationprevailsovernationallegislationifneitherofthecircumstancescontemplatedinclause(2)apply(5)inconsideringanapparentconflictbetweenlegislationofdifferentlevelsofgovernmentacourtshallpreferareasonableinterpretationofthelegislationthatavoidsaconflicttoanalternativeinterpretationthatresultsinconflict(6)adecisionbyacourtthataprovisionoflegislationofonelevelofgovernmentprevailsoveraprovisionoflegislationofanotherlevelofgovernmentdoesnotinvalidatetheotherprovisionbuttheotherprovisionisinoperativetotheextentoftheinconsistency"
+
+theorem art191_uniform :
+    art191.has 222 (law!"applies uniformly throughout Kenya").fold = true := by decide
+theorem art191_unreasonable :
+    art191.has 334 (law!"aimed at preventing unreasonable action by a county").fold = true := by decide
+theorem art191_conditions :
+    art191.has 603 (law!"a matter that cannot be regulated effectively by legislation enacted by the individual counties").fold = true := by decide
+theorem art191_national_security :
+    art191.has 936 (law!"the maintenance of national security").fold = true := by decide
+theorem art191_reasonable_interpretation :
+    art191.has 1446 (law!"prefer a reasonable interpretation of the legislation that avoids a conflict").fold = true := by decide
+theorem art191_inoperative :
+    art191.has 1729 (law!"the other provision is inoperative to the extent of the inconsistency").fold = true := by decide
+
+/-- Article 195: 363 folded characters. -/
+def art195 : Text := law!"acountyassemblyoranyofitscommitteeshaspowertosummonanypersontoappearbeforeitforthepurposeofgivingevidenceorprovidinginformation(2)forthepurposesofclause(1)anassemblyhasthesamepowersasthehighcourtto(a)enforcetheattendanceofwitnessesandexaminingthemonoathaffirmationorotherwise(b)compeltheproductionofdocumentsand(c)issueacommissionorrequesttoexaminewitnessesabroad"
+
+theorem art195_summon :
+    art195.has 45 (law!"summon any person to appear before it for the purpose of giving evidence or providing information").fold = true := by decide
+theorem art195_attendance :
+    art195.has 200 (law!"enforce the attendance of witnesses and examining them on oath, affirmation or otherwise").fold = true := by decide
+theorem art195_documents :
+    art195.has 278 (law!"compel the production of documents").fold = true := by decide
+theorem art195_abroad :
+    art195.has 314 (law!"issue a commission or request to examine witnesses abroad").fold = true := by decide
+
+/-- Article 196: 471 folded characters. -/
+def art196 : Text := law!"conductitsbusinessinanopenmannerandholditssittingsandthoseofitscommitteesinpublicand(b)facilitatepublicparticipationandinvolvementinthelegislativeandotherbusinessoftheassemblyanditscommittees(2)acountyassemblymaynotexcludethepublicoranymediafromanysittingunlessinexceptionalcircumstancesthespeakerhasdeterminedthattherearejustifiablereasonsfordoingso(3)parliamentshallenactlegislationprovidingforthepowersprivilegesandimmunitiesofcountyassembliestheircommitteesandmembers"
+
+theorem art196_open :
+    art196.has 0 (law!"conduct its business in an open manner, and hold its sittings and those of its committees, in public").fold = true := by decide
+theorem art196_participation :
+    art196.has 87 (law!"facilitate public participation and involvement in the legislative and other business of the assembly").fold = true := by decide
+theorem art196_exclude :
+    art196.has 209 (law!"may not exclude the public, or any media, from any sitting").fold = true := by decide
+theorem art196_privileges :
+    art196.has 399 (law!"powers, privileges and immunities of county assemblies, their committees and members").fold = true := by decide
+
+/-- Article 198: 214 folded characters. -/
+def art198 : Text := law!"whileanelectionisbeingheldtoconstituteacountyassemblyunderthischaptertheexecutivecommitteeofthecountyaslastconstitutedremainscompetenttoperformadministrativefunctionsuntilanewexecutivecommitteeisconstitutedafterthe"
+
+theorem art198_remains :
+    art198.has 69 (law!"the executive committee of the county, as last constituted, remains competent").fold = true := by decide
+theorem art198_administrative :
+    art198.has 118 (law!"remains competent to perform administrative functions").fold = true := by decide
+theorem art198_constituted :
+    art198.has 166 (law!"until a new executive committee is constituted after").fold = true := by decide
+
+/-- Article 199: 170 folded characters. -/
+def art199 : Text := law!"countylegislationdoesnottakeeffectunlesspublishedinthegazette(2)nationalandcountylegislationmayprescribeadditionalrequirementsinrespectofthepublicationofcountylegislation"
+
+theorem art199_gazette :
+    art199.has 0 (law!"county legislation does not take effect unless published in the Gazette").fold = true := by decide
+theorem art199_additional :
+    art199.has 92 (law!"may prescribe additional requirements in respect of the publication of county legislation").fold = true := by decide
+
+/-- Article 200: 647 folded characters. -/
+def art200 : Text := law!"parliamentshallenactlegislationprovidingforallmattersnecessaryorconvenienttogiveeffecttothischapter(2)inparticularprovisionmaybemadewithrespectto(a)thegovernanceofthecapitalcityothercitiesandurbanareas(b)thetransferoffunctionsandpowersbyonelevelofgovernmenttoanotherincludingthetransferoflegislativepowersfromthenationalgovernmenttocountygovernments(c)themannerofelectionorappointmentofpersonstoandtheirremovalfromofficesincountygovernmentsincludingthequalificationsofvotersandcandidates(d)theprocedureofassembliesandexecutivecommitteesincludingthechairingandfrequencyofmeetingsquorumsandvotingand(e)thesuspensionofassembliesandexecutivecommittees"
+
+theorem art200_necessary :
+    art200.has 43 (law!"all matters necessary or convenient to give effect to this Chapter").fold = true := by decide
+theorem art200_capital :
+    art200.has 148 (law!"the governance of the capital city, other cities and urban areas").fold = true := by decide
+theorem art200_transfer :
+    art200.has 204 (law!"the transfer of functions and powers by one level of government to another").fold = true := by decide
+theorem art200_offices :
+    art200.has 352 (law!"the manner of election or appointment of persons to, and their removal from, offices in county governments").fold = true := by decide
+theorem art200_quorum :
+    art200.has 490 (law!"the procedure of assemblies and executive committees, including the chairing and frequency of meetings, quorums and voting").fold = true := by decide
 
 /-- Article 217: 1954 folded characters. -/
 def art217 : Text := law!"onceeveryfiveyearsthesenateshallbyresolutiondeterminethebasisforallocatingamongthecountiestheshareofnationalrevenuethatisannuallyallocatedtothecountylevelofgovernment(2)indeterminingthebasisofrevenuesharingunderclause(1)thesenateshall(a)takethecriteriainarticle203(1)intoaccount(b)requestandconsiderrecommendationsfromthecommissiononrevenueallocation(c)consultthecountygovernorsthecabinetsecretaryresponsibleforfinanceandanyorganisationofcountygovernmentsand(d)invitethepublicincludingprofessionalbodiestomakesubmissionstoitonthematter(3)withintendaysafterthesenateadoptsaresolutionunderclause(1)thespeakerofthesenateshallrefertheresolutiontothespeakerofthenationalassembly(4)withinsixtydaysafterthesenatesresolutionisreferredunderclause(3)thenationalassemblymayconsidertheresolutionandvotetoapproveitwithorwithoutamendmentsortorejectit(5)ifthenationalassembly(a)doesnotvoteontheresolutionwithinsixtydaystheresolutionshallberegardedashavingbeenapprovedbythenationalassemblywithoutamendmentor(b)votesontheresolutiontheresolutionshallhavebeen(i)amendedonlyifatleasttwothirdsofthemembersoftheassemblyvoteinsupportofanamendment(ii)rejectedonlyifatleasttwothirdsofthemembersoftheassemblyvoteagainstitirrespectivewhetherithasfirstbeenamendedbytheassemblyor(iii)approvedinanyothercase(6)ifthenationalassemblyapprovesanamendedversionoftheresolutionorrejectstheresolutionthesenateatitsoptionmayeither(a)adoptanewresolutionunderclause(1)inwhichcasetheprovisionsofthisclauseandclause(4)and(5)applyafreshor(b)requestthatthematterbereferredtoajointcommitteeofthetwohousesofparliamentformediationunderarticle113appliedwiththenecessarymodifications(7)aresolutionunderthisarticlethatisapprovedunderclause(5)shallbebindinguntilasubsequentresolutionhasbeenapproved(8)despiteclause(1)thesenatemaybyresolutionsupportedbyatleasttwothirdsofitsmembersamendaresolutionatanytimeafterithasbeenapproved(9)clauses(2)to(8)withthenecessarymodificationsapplytoaresolutionunderclause(8)"

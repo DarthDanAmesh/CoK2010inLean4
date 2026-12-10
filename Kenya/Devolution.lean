@@ -3,13 +3,19 @@ import Kenya.Constitution
 /-!
 # Chapter Eleven: devolved government
 
-Article 175(c): representative bodies keep either gender at or below two-thirds.
-Article 176(1): a county government is an assembly and an executive. Article
-178(2): the assembly is presided over by the speaker, or another member in the
-speaker's absence. Article 179(3): a county executive committee is capped at a
-third of a small assembly or ten members of a large one. Article 183(1): four
-functions of the county executive committee. Article 187: two conditions for
-transferring a function and two arrangements once it moves. Article 182: a
+Article 174: nine objects of devolution. Article 175(c): representative bodies
+keep either gender at or below two-thirds. Article 176(1): a county government
+is an assembly and an executive. Article 178(2): the assembly is presided over
+by the speaker, or another member in the speaker's absence. Article 179(3): a
+county executive committee is capped at a third of a small assembly or ten
+members of a large one. Article 181: four grounds for removing a county
+governor. Article 183(1): four functions of the county executive committee.
+Article 185(4): two kinds of plans the assembly approves. Article 186: four
+rules for allocating functions between the levels. Article 187: two conditions
+for transferring a function and two arrangements once it moves. Article 189(1):
+three duties between governments. Article 190: two intervention grounds and
+four requirements on the intervening legislation. Article 191: two routes to
+national prevalence and three conditions for the first. Article 182: a
 twelve-month sentence
 vacates the governor's office, a half-term vacancy is not filled, and a
 succession election follows within sixty days. Article 188: boundary changes need
@@ -17,14 +23,17 @@ two-thirds of the Assembly and two-thirds of the Senate's county delegations.
 Article 192(5): a suspended county government returns to the ballot after ninety
 days. Article 193(1): a county assembly candidate needs five hundred ward
 signatures, five clean years from the Commission, ten years of citizenship and
-no six-month sentence. `Kenya.Source` proves each figure stands in the text;
-this file checks the arithmetic.
+no six-month sentence. Article 195(2): three powers borrowed from the High
+Court. Article 196(1): two duties of openness. `Kenya.Source` proves each
+figure stands in the text; this file checks the arithmetic.
 
 What is not modelled: the grounds and procedure for suspending a county
 government (192(1)-(4)), the criteria for altering boundaries (188(2)), the
 disqualifications in 193(2), how a county decentralises under 176(2), the
 election and removal legislation in 178(3), 183(2)-(3), and which level the
-Fourth Schedule assigns a function to under 187(2)(b).
+Fourth Schedule assigns a function to under 187(2)(b). Lists introduced by "in
+particular" are quoted without a count — 184(1)'s three items, 190(4)'s two and
+200(2)'s five — and so are 191's nested conditions and 198's transition rule.
 -/
 
 namespace Kenya
@@ -200,6 +209,89 @@ theorem two_transfer_conditions : transferConditions = 2 := by decide
 
 theorem two_transfer_arrangements : transferArrangements = 2 := by decide
 
+/-! ## Article 174: the objects of devolution -/
+
+/-- 174(a)-(i): nine objects. -/
+def devolutionObjects : Nat := 9
+
+theorem nine_devolution_objects : devolutionObjects = 9 := by decide
+
+/-! ## Article 181: removing a county governor -/
+
+/-- 181(1)(a)-(d): the four grounds. -/
+def governorRemovalGrounds : Nat := 4
+
+theorem four_governor_removal_grounds : governorRemovalGrounds = 4 := by decide
+
+/-! ## Article 185: what a county assembly may approve -/
+
+/-- 185(4)(a)-(b): plans for resources, and for infrastructure. -/
+def countyPlanObjects : Nat := 2
+
+theorem two_county_plan_objects : countyPlanObjects = 2 := by decide
+
+/-! ## Article 186: allocating functions between the levels -/
+
+/-- 186(1)-(4): the Fourth Schedule, concurrency, the national residual, and
+Parliament's competence on any matter. -/
+def functionAllocationRules : Nat := 4
+
+theorem four_function_allocation_rules : functionAllocationRules = 4 := by
+  decide
+
+/-! ## Article 189: duties between governments -/
+
+/-- 189(1)(a)-(c): respect the other level, assist it, liaise with it.
+189(4)'s dispute mechanisms are introduced by "including", so they are not
+counted. -/
+def intergovernmentalDuties : Nat := 3
+
+theorem three_intergovernmental_duties : intergovernmentalDuties = 3 := by
+  decide
+
+/-! ## Article 190: intervention in a county -/
+
+/-- 190(3)(a)-(b): a county cannot perform its functions, or runs no compliant
+financial system. -/
+def interventionGrounds : Nat := 2
+
+/-- 190(5)(a)-(d): notice, necessity, assistance to resume, and the Senate's
+route to end the intervention. 190(4) is introduced by "in particular". -/
+def interventionRequirements : Nat := 4
+
+theorem two_intervention_grounds : interventionGrounds = 2 := by decide
+
+theorem four_intervention_requirements : interventionRequirements = 4 := by
+  decide
+
+/-! ## Article 191: conflict between national and county law -/
+
+/-- 191(2)(a)-(b): uniform national law, or law against unreasonable county
+action. -/
+def prevalenceRoutes : Nat := 2
+
+/-- 191(3)(a)-(c): the three conditions behind the first route. Its nested
+lists — 191(3)(b)(i)-(ii) and 191(3)(c)(i)-(vi) — are not counted separately. -/
+def prevalenceConditions : Nat := 3
+
+theorem two_prevalence_routes : prevalenceRoutes = 2 := by decide
+
+theorem three_prevalence_conditions : prevalenceConditions = 3 := by decide
+
+/-! ## Article 195: the county assembly's power to summon -/
+
+/-- 195(2)(a)-(c): attendance, documents, and witnesses abroad. -/
+def summonsPowers : Nat := 3
+
+theorem three_summons_powers : summonsPowers = 3 := by decide
+
+/-! ## Article 196: openness and participation -/
+
+/-- 196(1)(a)-(b): sit in public, and facilitate participation. -/
+def participationDuties : Nat := 2
+
+theorem two_participation_duties : participationDuties = 2 := by decide
+
 #eval s!"Article 175: a representative body keeps either gender at or below two-thirds"
 #eval s!"Article 179: executive committee capped at {executiveCeiling 29} of 29, {executiveCeiling 47} of 47"
 #eval s!"Article 188: boundaries need {boundaryAssemblyVotes} in the Assembly, {boundarySenateDelegations} delegations in the Senate"
@@ -207,5 +299,8 @@ theorem two_transfer_arrangements : transferArrangements = 2 := by decide
 #eval s!"Article 194: {countyAbsenceSittings} unexplained sittings vacate a county seat"
 #eval s!"Article 176: {countyGovernmentComponents} parts of a county government; Article 178: {presidingOptions} presiding options"
 #eval s!"Article 183: {executiveCommitteeFunctions} executive-committee functions; Article 187: {transferConditions} transfer conditions, {transferArrangements} arrangements"
+#eval s!"Article 174: {devolutionObjects} objects; Article 181: {governorRemovalGrounds} removal grounds; Article 185: {countyPlanObjects} plan objects"
+#eval s!"Article 186: {functionAllocationRules} allocation rules; Article 189: {intergovernmentalDuties} duties; Article 190: {interventionGrounds} grounds, {interventionRequirements} requirements"
+#eval s!"Article 191: {prevalenceRoutes} routes, {prevalenceConditions} conditions; Article 195: {summonsPowers} summons powers; Article 196: {participationDuties} duties"
 
 end Kenya

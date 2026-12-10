@@ -1436,6 +1436,24 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art174",
+        "label": "Article 174",
+        "start": "The objects of the devolution of government are",
+        "end": "and the separation of",
+        "quotes": [
+            ("democratic", "to promote democratic and accountable exercise of power"),
+            ("unity", "to foster national unity by recognising diversity"),
+            ("self_governance",
+             "to give powers of self-governance to the people"),
+            ("minorities",
+             "protect and promote the interests and rights of minorities and "
+             "marginalised communities"),
+            ("equitable",
+             "ensure equitable sharing of national and local resources throughout "
+             "Kenya"),
+        ],
+    },
+    {
         "id": "art175",
         "label": "Article 175(c)",
         "start": "County governments established under this Constitution shall reflect the following principles",
@@ -1540,6 +1558,222 @@ ARTICLES = [
             ("cooling_years", "within the five years immediately before"),
             ("citizenship_years", "the ten years immediately preceding"),
             ("sentence", "at least six months"),
+        ],
+    },
+    {
+        "id": "art181",
+        "label": "Article 181",
+        "start": "A county governor may be removed from office on any of",
+        "end": "functions of office",
+        "quotes": [
+            ("violation", "gross violation of this Constitution or any other law"),
+            ("crime", "committed a crime under national or international law"),
+            ("abuse", "abuse of office or gross misconduct"),
+            ("incapacity",
+             "physical or mental incapacity to perform the functions of office"),
+        ],
+    },
+    {
+        "id": "art184",
+        "label": "Article 184",
+        "start": "National legislation shall provide for the governance",
+        "end": "and for their governance.",
+        "quotes": [
+            ("classification",
+             "establish criteria for classifying areas as urban areas and cities"),
+            ("principles",
+             "establish the principles of governance and management of urban areas "
+             "and cities"),
+            ("participation",
+             "provide for participation by residents in the governance of urban "
+             "areas and cities"),
+            ("categories",
+             "mechanisms for identifying different categories of urban areas and "
+             "cities"),
+        ],
+    },
+    {
+        "id": "art185",
+        "label": "Article 185",
+        "start": "The legislative authority of a county is vested in",
+        "end": "development and management of its infrastructure",
+        "quotes": [
+            ("vested",
+             "the legislative authority of a county is vested in, and exercised "
+             "by, its county assembly"),
+            ("laws",
+             "make any laws that are necessary for, or incidental to, the "
+             "effective performance"),
+            ("oversight",
+             "exercise oversight over the county executive committee"),
+            ("plans", "receive and approve plans and policies for"),
+        ],
+    },
+    {
+        "id": "art186",
+        "label": "Article 186",
+        "start": "Except as otherwise provided by this Constitution",
+        "end": "on any matter.",
+        "quotes": [
+            ("fourth_schedule",
+             "the functions and powers of the national government and the county "
+             "governments, respectively, are as set out in the Fourth Schedule"),
+            ("concurrent",
+             "within the concurrent jurisdiction of each of those levels of "
+             "government"),
+            ("residual",
+             "not assigned by this Constitution or national legislation to a "
+             "county is a function or power of the national government"),
+            ("parliament",
+             "Parliament may legislate for the Republic on any matter"),
+        ],
+    },
+    {
+        "id": "art189",
+        "label": "Article 189",
+        "start": "Government at either level shall",
+        "end": "including negotiation, mediation and arbitration.",
+        "quotes": [
+            ("integrity",
+             "respects the functional and institutional integrity of government "
+             "at the other level"),
+            ("assist",
+             "assist, support and consult and, as appropriate, implement the "
+             "legislation of the other level"),
+            ("liaise",
+             "liaise with government at the other level for the purpose of"),
+            ("joint", "may set up joint committees and joint authorities"),
+            ("dispute", "make every reasonable effort to settle the dispute"),
+        ],
+    },
+    {
+        "id": "art190",
+        "label": "Article 190",
+        "start": "Parliament shall by legislation ensure that county",
+        "end": "by which the Senate may bring the",
+        "quotes": [
+            ("support",
+             "ensure that county governments have adequate support to enable them "
+             "to perform their functions"),
+            ("financial_systems",
+             "operate financial management systems that comply with any "
+             "requirements prescribed by national legislation"),
+            ("intervention",
+             "provide for intervention by the national government if a county "
+             "government"),
+            ("notice",
+             "require notice to be given to a county government of any measures "
+             "that the national government intends to take"),
+            ("resume",
+             "assist the county government to resume full responsibility for its "
+             "functions"),
+        ],
+    },
+    {
+        "id": "art191",
+        "label": "Article 191",
+        "start": "This Article applies to conflicts between national and county legislation",
+        "end": "to the extent of the inconsistency.",
+        "quotes": [
+            ("uniform", "applies uniformly throughout Kenya"),
+            ("unreasonable",
+             "aimed at preventing unreasonable action by a county"),
+            ("conditions",
+             "a matter that cannot be regulated effectively by legislation "
+             "enacted by the individual counties"),
+            ("national_security", "the maintenance of national security"),
+            ("reasonable_interpretation",
+             "prefer a reasonable interpretation of the legislation that avoids a "
+             "conflict"),
+            ("inoperative",
+             "the other provision is inoperative to the extent of the "
+             "inconsistency"),
+        ],
+    },
+    {
+        "id": "art195",
+        "label": "Article 195",
+        "start": "A county assembly or any of its committees has power to",
+        "end": "examine witnesses abroad.",
+        "quotes": [
+            ("summon",
+             "summon any person to appear before it for the purpose of giving "
+             "evidence or providing information"),
+            ("attendance",
+             "enforce the attendance of witnesses and examining them on oath, "
+             "affirmation or otherwise"),
+            ("documents", "compel the production of documents"),
+            ("abroad",
+             "issue a commission or request to examine witnesses abroad"),
+        ],
+    },
+    {
+        "id": "art196",
+        "label": "Article 196",
+        "start": "conduct its business in an open manner, and hold its sittings",
+        "end": "their committees and members.",
+        "quotes": [
+            ("open",
+             "conduct its business in an open manner, and hold its sittings and "
+             "those of its committees, in public"),
+            ("participation",
+             "facilitate public participation and involvement in the legislative "
+             "and other business of the assembly"),
+            ("exclude",
+             "may not exclude the public, or any media, from any sitting"),
+            ("privileges",
+             "powers, privileges and immunities of county assemblies, their "
+             "committees and members"),
+        ],
+    },
+    {
+        "id": "art198",
+        "label": "Article 198",
+        "start": "While an election is being held to constitute a county",
+        "end": "is constituted after the",
+        "quotes": [
+            ("remains",
+             "the executive committee of the county, as last constituted, remains "
+             "competent"),
+            ("administrative",
+             "remains competent to perform administrative functions"),
+            ("constituted",
+             "until a new executive committee is constituted after"),
+        ],
+    },
+    {
+        "id": "art199",
+        "label": "Article 199",
+        "start": "County legislation does not take effect unless published",
+        "end": "publication of county legislation.",
+        "quotes": [
+            ("gazette",
+             "county legislation does not take effect unless published in the "
+             "Gazette"),
+            ("additional",
+             "may prescribe additional requirements in respect of the publication "
+             "of county legislation"),
+        ],
+    },
+    {
+        "id": "art200",
+        "label": "Article 200",
+        "start": "Parliament shall enact legislation providing for all matters necessary",
+        "end": "the suspension of assemblies and executive committees.",
+        "quotes": [
+            ("necessary",
+             "all matters necessary or convenient to give effect to this Chapter"),
+            ("capital",
+             "the governance of the capital city, other cities and urban areas"),
+            ("transfer",
+             "the transfer of functions and powers by one level of government to "
+             "another"),
+            ("offices",
+             "the manner of election or appointment of persons to, and their "
+             "removal from, offices in county governments"),
+            ("quorum",
+             "the procedure of assemblies and executive committees, including the "
+             "chairing and frequency of meetings, quorums and voting"),
         ],
     },
     {
