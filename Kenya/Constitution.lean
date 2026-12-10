@@ -240,6 +240,20 @@ theorem the_equalisation_fund_lapses_after_twenty_years :
 theorem the_lapse_is_four_five_year_periods :
     equalisationLapseYears = 4 * 5 := by decide
 
+/-! ## Articles 9(3) and 101(1): national days and the five-year cycle -/
+
+/-- 9(3): the three national days, as day and month numbers. -/
+def nationalDays : List (Nat × Nat) := [(1, 6), (20, 10), (12, 12)]
+
+theorem three_national_days : nationalDays.length = 3 := by decide
+
+/-- 101(1), repeated by 136(2)(a): a general election every fifth year. The
+weekday rule is pinned in `Kenya.Source`, not computed. -/
+def nationalElectionCycleYears : Nat := 5
+
+theorem the_general_election_is_five_yearly :
+    nationalElectionCycleYears = 5 := by decide
+
 /-! ## A report a person can read -/
 
 #eval s!"National Assembly: {na.members} members, one gender at most {cap na.members}, at least {na.members - cap na.members}"

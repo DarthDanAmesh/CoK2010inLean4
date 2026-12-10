@@ -146,6 +146,9 @@ theorem governor_and_deputy_share_the_limit :
 
 theorem the_cycle_is_five_years : countyElectionCycleYears = 5 := by decide
 
+theorem the_county_cycle_is_the_national_one :
+    countyElectionCycleYears = nationalElectionCycleYears := by decide
+
 /-! ## Article 194(1)(b): absence from the county assembly -/
 
 /-- 194(1)(b): eight unexplained sittings vacate the seat, as in 103(1)(b). -/

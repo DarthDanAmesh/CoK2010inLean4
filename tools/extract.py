@@ -156,12 +156,24 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art9",
+        "label": "Article 9(3)",
+        "start": "The national days are",
+        "end": "A national day shall be a public holiday.",
+        "quotes": [
+            ("madaraka", "Madaraka Day, to be observed on 1st June"),
+            ("mashujaa", "Mashujaa Day, to be observed on 20th October"),
+            ("jamhuri", "Jamhuri Day, to be observed on 12th December"),
+        ],
+    },
+    {
         "id": "art101",
-        "label": "Article 101(4)-(5)",
-        "start": "Whenever a vacancy occurs in the office of a member of the National "
-                 "Assembly elected under Article 97",
+        "label": "Article 101(1)-(5)",
+        "start": "A general election of members of Parliament shall be held",
         "end": "immediately before a general election.",
         "quotes": [
+            ("general_election",
+             "on the second Tuesday in August in every fifth year"),
             ("notice",
              "within twenty-one days after the occurrence of the vacancy, give "
              "notice in writing"),
@@ -612,6 +624,17 @@ ARTICLES = [
         "quotes": [
             ("nominating_voters",
              "not fewer than two thousand voters from each of a majority of the counties"),
+        ],
+    },
+    {
+        "id": "art136",
+        "label": "Article 136(2)",
+        "start": "The President shall be elected by registered voters in a national election",
+        "end": "in the circumstances contemplated in Article 146.",
+        "quotes": [
+            ("same_day",
+             "on the same day as a general election of Members of Parliament, being "
+             "the second Tuesday in August, in every fifth year"),
         ],
     },
     {

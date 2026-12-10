@@ -102,15 +102,27 @@ theorem art204_half_per_cent :
 theorem art204_lapse :
     art204.has 1080 (law!"lapses twenty years after the effective date").fold = true := by decide
 
-/-- Article 101(4)-(5): 481 folded characters. -/
-def art101 : Text := law!"wheneveravacancyoccursintheofficeofamemberofthenationalassemblyelectedunderarticle97(1)(a)or(b)orofthesenateelectedunderarticle98(1)(a)(a)therespectivespeakershallwithintwentyonedaysaftertheoccurrenceofthevacancygivenoticeinwritingofthevacancytotheindependentelectoralandboundariescommissionand(b)abyelectionshallbeheldwithinninetydaysoftheoccurrenceofthevacancysubjecttoclause(5)(5)avacancyreferredtoinclause(4)shallnotbefilledwithinthethreemonthsimmediatelybeforeageneralelection"
+/-- Article 9(3): 170 folded characters. -/
+def art9 : Text := law!"thenationaldaysare(a)madarakadaytobeobservedon1stjune(b)mashujaadaytobeobservedon20thoctoberand(c)jamhuridaytobeobservedon12thdecember(4)anationaldayshallbeapublicholiday"
 
+theorem art9_madaraka :
+    art9.has 21 (law!"Madaraka Day, to be observed on 1st June").fold = true := by decide
+theorem art9_mashujaa :
+    art9.has 56 (law!"Mashujaa Day, to be observed on 20th October").fold = true := by decide
+theorem art9_jamhuri :
+    art9.has 98 (law!"Jamhuri Day, to be observed on 12th December").fold = true := by decide
+
+/-- Article 101(1)-(5): 1084 folded characters. -/
+def art101 : Text := law!"ageneralelectionofmembersofparliamentshallbeheldonthesecondtuesdayinaugustineveryfifthyear(2)wheneveravacancyoccursintheofficeofamemberofthenationalassemblyunderarticle97(1)(c)orofthesenateunderarticle98(1)(b)(c)or(d)therespectivespeakershallwithintwentyonedaysoftheoccurrenceofthevacancygivenoticeinwritingofthevacancyto(a)theindependentelectoralandboundariescommissionand(b)thepoliticalpartyonwhosepartylistthememberwaselectedornominated(3)avacancyreferredtoinclause(2)shallsubjecttoclause(5)befilledinthemannerprescribedbyanactofparliamentwithintwentyonedaysofthenotificationbytherespectivespeaker(4)wheneveravacancyoccursintheofficeofamemberofthenationalassemblyelectedunderarticle97(1)(a)or(b)orofthesenateelectedunderarticle98(1)(a)(a)therespectivespeakershallwithintwentyonedaysaftertheoccurrenceofthevacancygivenoticeinwritingofthevacancytotheindependentelectoralandboundariescommissionand(b)abyelectionshallbeheldwithinninetydaysoftheoccurrenceofthevacancysubjecttoclause(5)(5)avacancyreferredtoinclause(4)shallnotbefilledwithinthethreemonthsimmediatelybeforeageneralelection"
+
+theorem art101_general_election :
+    art101.has 48 (law!"on the second Tuesday in August in every fifth year").fold = true := by decide
 theorem art101_notice :
-    art101.has 163 (law!"within twenty-one days after the occurrence of the vacancy, give notice in writing").fold = true := by decide
+    art101.has 766 (law!"within twenty-one days after the occurrence of the vacancy, give notice in writing").fold = true := by decide
 theorem art101_by_election :
-    art101.has 297 (law!"a by-election shall be held within ninety days of the occurrence of the vacancy").fold = true := by decide
+    art101.has 900 (law!"a by-election shall be held within ninety days of the occurrence of the vacancy").fold = true := by decide
 theorem art101_blackout :
-    art101.has 412 (law!"shall not be filled within the three months immediately before a general election").fold = true := by decide
+    art101.has 1015 (law!"shall not be filled within the three months immediately before a general election").fold = true := by decide
 
 /-- Article 138(1)-(10): 1963 folded characters. -/
 def art138 : Text := law!"ifonlyonecandidateforpresidentisnominatedthatcandidateshallbedeclaredelected(2)iftwoormorecandidatesforpresidentarenominatedanelectionshallbeheldineachconstituency(3)inapresidentialelection(a)allpersonsregisteredasvotersforthepurposesofparliamentaryelectionsareentitledtovote(b)thepollshallbetakenbysecretballotonthedayspecifiedinarticle101(1)atthetimeintheplacesandinthemannerprescribedunderanactofparliamentand(c)aftercountingthevotesinthepollingstationstheindependentelectoralandboundariescommissionshalltallyandverifythecountanddeclaretheresult(4)acandidateshallbedeclaredelectedaspresidentifthecandidatereceives(a)morethanhalfofallthevotescastintheelectionand(b)atleasttwentyfivepercentofthevotescastineachofmorethanhalfofthecounties(5)ifnocandidateiselectedafreshelectionshallbeheldwithinthirtydaysafterthepreviouselectionandinthatfreshelectiontheonlycandidatesshallbe(a)thecandidateorthecandidateswhoreceivedthegreatestnumberofvotesand(b)thecandidateorthecandidateswhoreceivedthesecondgreatestnumberofvotes(6)ifmorethanonecandidatereceivesthegreatestnumberofvotesclause(5)(b)shallnotapplyandtheonlycandidatesinthefreshelectionshallbethosecontemplatedinclause(5)(a)(7)thecandidatewhoreceivesthemostvotesinthefreshelectionshallbedeclaredelectedaspresident(8)apresidentialelectionshallbecancelledandanewelectionheldif(a)nopersonhasbeennominatedasacandidatebeforetheexpiryoftheperiodsetforthedeliveryofnominations(b)acandidateforelectionaspresidentordeputypresidentdiesonorbeforethescheduledelectiondateor(c)acandidatewhowouldhavebeenentitledtobedeclaredelectedaspresidentdiesbeforebeingdeclaredelectedaspresident(9)anewpresidentialelectionunderclause(8)shallbeheldwithinsixtydaysafterthedatesetforthepreviouspresidentialelection(10)withinsevendaysafterthepresidentialelectionthechairpersonoftheindependentelectoralandboundariescommissionshall(a)declaretheresultoftheelectionand(b)deliverawrittennotificationoftheresulttothechiefjusticeandtheincumbentpresident"
@@ -419,6 +431,12 @@ def art137 : Text := law!"apersonqualifiesfornominationasapresidentialcandidatei
 
 theorem art137_nominating_voters :
     art137.has 213 (law!"not fewer than two thousand voters from each of a majority of the counties").fold = true := by decide
+
+/-- Article 136(2): 340 folded characters. -/
+def art136 : Text := law!"thepresidentshallbeelectedbyregisteredvotersinanationalelectionconductedinaccordancewiththisconstitutionandanyactofparliamentregulatingpresidentialelections(2)anelectionofthepresidentshallbeheld(a)onthesamedayasageneralelectionofmembersofparliamentbeingthesecondtuesdayinaugustineveryfifthyearor(b)inthecircumstancescontemplatedinarticle146"
+
+theorem art136_same_day :
+    art136.has 197 (law!"on the same day as a general election of Members of Parliament, being the second Tuesday in August, in every fifth year").fold = true := by decide
 
 /-- Article 139(1), (3): 755 folded characters. -/
 def art139 : Text := law!"ifapresidentelectdiesafterbeingdeclaredelectedaspresidentbutbeforeassumingoffice(a)thedeputypresidentelectshallbesworninasactingpresidentonthedateonwhichthepresidentelectwouldotherwisehavebeensworninand(b)afreshelectiontotheofficeofpresidentshallbeheldwithinsixtydaysafterthedeathofthepresidentelect(2)ifthedeputypresidentelectdiesbeforeassumingofficetheofficeofthedeputypresidentshallbedeclaredvacantontheassumptionofofficebythepersondeclaredelectedasthepresident(3)ifboththepersonsdeclaredelectedasthepresidentandthedeputypresidentdiebeforeassumingoffice(a)thespeakerofthenationalassemblyshallactaspresidentfromthedateonwhichthepresidentelectwouldotherwisehavebeensworninand(b)afreshpresidentialelectionshallbeconductedwithinsixtydaysaftertheseconddeath"

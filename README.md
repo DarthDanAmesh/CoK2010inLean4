@@ -22,6 +22,7 @@ it is not used here.
 | 115(1), (6) | 14 days to assent, refer, or be taken to assent | `assentWindow`, `daysToForce .deemed` = 35 |
 | 115(4), (5) | two-thirds override, 7-day re-submission, 7-day assent | `na_override` = 233, `senate_override` = 32 |
 | 116(1), (2) | publication in 7 days, in force on the 14th day after | `publicationWindow`, `commencementDelay` |
+| 9(3), 101(1), 136(2) | three national days; a general election on the second Tuesday of August every fifth year | `nationalDays`, `nationalElectionCycleYears` = 5 |
 | 101(4), (5) | 21-day notice, 90-day by-election, 3-month blackout | `noticeWindow`, `byElectionWindow` |
 | 138(1)-(4) | one nominee is elected; otherwise a poll, won on a majority and a spread | `HasMajority`, `majorityThreshold`, `HasSpread`, `spread_iff_24` |
 | 138(5)-(10) | runoff in 30 days, top two unless tied; new election in 60; result in 7 | `Contests`, `RunoffWinner`, `RunoffDeadline`, `CancellationDeadline` |
@@ -142,7 +143,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-289 such theorems for the articles and 49 for the Fifth Schedule's rows: 338 in
+294 such theorems for the articles and 49 for the Fifth Schedule's rows: 343 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -277,6 +278,12 @@ verbatim.
   decide when the effective date falls.
 - Article 146(4) applies 149(2)(a)'s two-and-a-half-year line to a President who
   succeeds; both use the same `DeemedFullTerm`.
+- Article 9(3)'s three national days are recorded as day and month numbers
+  (1 June, 20 October, 12 December); they are calendar dates, not clocks.
+- Article 101(1), repeated by 136(2)(a), puts the general election on the second
+  Tuesday of August every fifth year. The model keeps the five-year cycle; the
+  weekday phrase is pinned in `Kenya.Source` but not computed, as with 141's
+  first Tuesday.
 - Article 100 states no figure and is left unmodelled: it refers forward to an
   Act of Parliament for the promote-and-represent duty.
 - The PDF's table of contents prints Article 154 as "153", so 154 is absent from
@@ -309,9 +316,9 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             338 quotation theorems
+                             343 quotation theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
-                             31 theorems
+                             33 theorems
   Kenya/Amendment.lean       Articles 255-257: referendum, parliamentary and
                              popular amendment, 13 theorems
   Kenya/Boundaries.lean      Article 89: 290 seats, review gaps, margins, quota,
@@ -325,7 +332,7 @@ constitution/
   Kenya/County.lean          Articles 177 and 197: special seats and the county
                              two-thirds rule, 18 theorems
   Kenya/Devolution.lean      Articles 175-194: gender rule, committee size,
-                             boundaries, terms, suspension, 22 theorems
+                             boundaries, terms, suspension, 23 theorems
   Kenya/Election.lean        the presidential vote, spread, runoff and clocks,
                              18 theorems
   Kenya/Ethics.lean          Article 77: concurrent remunerative positions,
