@@ -1,0 +1,6 @@
+name = "kenya_constitution"
+version = "0.1.0"
+defaultTargets = ["Kenya"]
+
+[[lean_lib]]
+name = "Kenya"
