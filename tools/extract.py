@@ -714,6 +714,24 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art262",
+        "label": "Article 262",
+        "start": "The transitional and consequential provisions set out in the Sixth Schedule",
+        "end": "shall take effect on the effective date.",
+        "quotes": [
+            ("take_effect", "shall take effect on the effective date"),
+        ],
+    },
+    {
+        "id": "art264",
+        "label": "Article 264",
+        "start": "Subject to the Sixth Schedule, for the avoidance of doubt",
+        "end": "shall stand repealed on the effective date.",
+        "quotes": [
+            ("repeal", "shall stand repealed on the effective date"),
+        ],
+    },
+    {
         "id": "art263",
         "label": "Article 263",
         "start": "This Constitution shall come into force on its promulgation",
@@ -3874,6 +3892,24 @@ ARTICLES = [
              "three persons of integrity who have served the public with distinction"),
             ("deputies",
              "both Deputy Inspectors-General of the National Police Service"),
+        ],
+    },
+    {
+        "id": "art258",
+        "label": "Article 258",
+        "start": "Every person has the right to institute court proceedings, claiming that this Constitution has been contravened",
+        "end": "an association acting in the interest of one or more of its members.",
+        "quotes": [
+            ("self", "a person acting in their own interest"),
+            ("another",
+             "a person acting on behalf of another person who cannot act in "
+             "their own name"),
+            ("group",
+             "a person acting as a member of, or in the interest of, a group or "
+             "class of persons"),
+            ("public", "a person acting in the public interest"),
+            ("association",
+             "an association acting in the interest of one or more of its members"),
         ],
     },
     {

@@ -516,6 +516,18 @@ theorem art261_only_once :
 theorem art261_restart :
     art261.has 1547 (law!"beginning with the date of commencement of the term of the new Parliament").fold = true := by decide
 
+/-- Article 262: 98 folded characters. -/
+def art262 : Text := law!"thetransitionalandconsequentialprovisionssetoutinthesixthscheduleshalltakeeffectontheeffectivedate"
+
+theorem art262_take_effect :
+    art262.has 65 (law!"shall take effect on the effective date").fold = true := by decide
+
+/-- Article 264: 138 folded characters. -/
+def art264 : Text := law!"subjecttothesixthschedulefortheavoidanceofdoubttheconstitutioninforceimmediatelybeforetheeffectivedateshallstandrepealedontheeffectivedate"
+
+theorem art264_repeal :
+    art264.has 102 (law!"shall stand repealed on the effective date").fold = true := by decide
+
 /-- Article 263: 217 folded characters. -/
 def art263 : Text := law!"thisconstitutionshallcomeintoforceonitspromulgationbythepresidentorontheexpiryofaperiodoffourteendaysfromthedateofthepublicationinthegazetteofthefinalresultofthereferendumratifyingthisconstitutionwhicheveristheearlier"
 
@@ -2825,6 +2837,20 @@ theorem art246_three_integrity :
     art246.has 223 (law!"three persons of integrity who have served the public with distinction").fold = true := by decide
 theorem art246_deputies :
     art246.has 337 (law!"both Deputy Inspectors-General of the National Police Service").fold = true := by decide
+
+/-- Article 258: 445 folded characters. -/
+def art258 : Text := law!"everypersonhastherighttoinstitutecourtproceedingsclaimingthatthisconstitutionhasbeencontravenedoristhreatenedwithcontravention(2)inadditiontoapersonactingintheirowninterestcourtproceedingsunderclause(1)maybeinstitutedby(a)apersonactingonbehalfofanotherpersonwhocannotactintheirownname(b)apersonactingasamemberoforintheinterestofagrouporclassofpersons(c)apersonactinginthepublicinterestor(d)anassociationactingintheinterestofoneormoreofitsmembers"
+
+theorem art258_self :
+    art258.has 141 (law!"a person acting in their own interest").fold = true := by decide
+theorem art258_another :
+    art258.has 222 (law!"a person acting on behalf of another person who cannot act in their own name").fold = true := by decide
+theorem art258_group :
+    art258.has 287 (law!"a person acting as a member of, or in the interest of, a group or class of persons").fold = true := by decide
+theorem art258_public :
+    art258.has 353 (law!"a person acting in the public interest").fold = true := by decide
+theorem art258_association :
+    art258.has 390 (law!"an association acting in the interest of one or more of its members").fold = true := by decide
 
 /-- Article 259(5)-(6): 3214 folded characters. -/
 def art259 : Text := law!"thisconstitutionshallbeinterpretedinamannerthat(a)promotesitspurposesvaluesandprinciples(b)advancestheruleoflawandthehumanrightsandfundamentalfreedomsinthebillofrights(c)permitsthedevelopmentofthelawand(d)contributestogoodgovernance(2)ifthereisaconflictbetweendifferentlanguageversionsofthisconstitutiontheenglishlanguageversionprevails(3)everyprovisionofthisconstitutionshallbeconstruedaccordingtothedoctrineofinterpretationthatthelawisalwaysspeakingandthereforeamongotherthings(a)afunctionorpowerconferredbythisconstitutiononanofficemaybeperformedorexercisedasoccasionrequiresbythepersonholdingtheoffice(b)anyreferenceinthisconstitutiontoastateorotherpublicofficeorofficerorapersonholdingsuchanofficeincludesareferencetothepersonactinginorotherwiseperformingthefunctionsoftheofficeatanyparticulartime(c)areferenceinthisconstitutiontoanofficestateorganorlocalitynamedinthisconstitutionshallbereadwithanyformalalterationnecessarytomakeitapplicableinthecircumstancesand(d)areferenceinthisconstitutiontoanofficebodyororganisationisiftheofficebodyororganisationhasceasedtoexistareferencetoitssuccessorortotheequivalentofficebodyororganisation(4)inthisconstitutionunlessthecontextotherwiserequires(a)ifawordorexpressionisdefinedinthisconstitutionanygrammaticalvariationorcognateexpressionofthewordorexpressionhasacorrespondingmeaningreadwiththechangesrequiredbythecontextand(b)thewordincludesmeansincludesbutisnotlimitedto(5)incalculatingtimebetweentwoeventsforanypurposeunderthisconstitutionifthetimeisexpressed(a)asdaysthedayonwhichthefirsteventoccursshallbeexcludedandthedaybywhichthelasteventmayoccurshallbeincluded(b)asmonthsthetimeperiodendsatthebeginningofthedayintherelevantmonth(i)thathasthesamenumberasthedateonwhichtheperiodbeganifthatmonthhasacorrespondingdateor(ii)thatisthelastdayofthatmonthinanyothercaseor(c)asyearstheperiodoftimeendsatthebeginningofthedateoftherelevantyearthatcorrespondstothedateonwhichtheperiodbegan(6)ifaperiodoftimeprescribedbythisconstitutionforanypurposeissixdaysorlesssundaysandpublicholidaysshallnotcountwhencalculatingthetime(7)ifinanyparticularcircumstancestheperiodoftimeprescribedbythisconstitutionendsonasundayorapublicholidaytheperiodextendstothefirstsubsequentdaythatisnotasundayorpublicholiday(8)ifaparticulartimeisnotprescribedbythisconstitutionforperformingarequiredacttheactshallbedonewithoutunreasonabledelayandasoftenasoccasionarises(9)ifanypersonorstateorganhasauthorityunderthisconstitutiontoextendaperiodoftimeprescribedbythisconstitutiontheauthoritymaybeexercisedeitherbeforeoraftertheendoftheperiodunlessacontraryintentionisexpresslyspecifiedintheprovisionconferringtheauthority(10)excepttotheextentthatthisconstitutionprovidesotherwiseifapersonhasvacatedanofficeestablishedunderthisconstitutionthepersonmayifqualifiedagainbeappointedelectedorotherwiseselectedtoholdtheofficeinaccordancewiththisconstitution(11)ifafunctionorpowerconferredonapersonunderthisconstitutionisexercisablebythepersononlyontheadviceorrecommendationwiththeapprovalorconsentoforonconsultationwithanotherpersonthefunctionmaybeperformedorthepowerexercisedonlyonthatadvicerecommendationwiththatapprovalorconsentorafterthatconsultationexcepttotheextentthatthisconstitutionprovidesotherwise"

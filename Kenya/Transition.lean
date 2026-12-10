@@ -1,7 +1,11 @@
 import Kenya.Constitution
 
 /-!
-# The Sixth Schedule: transitional provisions
+# Chapter Eighteen: transitional provisions and the Sixth Schedule
+
+The chapter's own frame sits here too: Article 262 brings the Sixth Schedule
+into effect on the effective date, and Article 264 repeals the previous
+Constitution on that date. Each is quoted; neither states a figure.
 
 The Commission for the Implementation of the Constitution is nine members and
 lives five years; the first elections follow the dissolution of the National
