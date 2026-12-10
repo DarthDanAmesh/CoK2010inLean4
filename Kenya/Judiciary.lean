@@ -16,6 +16,10 @@ ten-year Chief Justiceship. Article 169: four subordinate courts, three of them
 named. Article 170: three Kadhis besides the Chief Kadhi. Article 171:
 fifteen-year advocates and two five-year terms on the Commission. Article 161:
 three named offices, with further registrars at the Commission's discretion.
+Article 159: five principles of judicial authority and three limits on
+traditional dispute resolution. Article 172: five Commission functions and two
+guiding principles. Articles 160 and 173 state independence, payment and fund
+rules with no list, so they are quotation coverage only.
 `Kenya.Source` proves each figure stands in the text; this file checks the
 arithmetic.
 
@@ -275,6 +279,44 @@ theorem jsc_max_service : jscTermYears * jscTerms = 10 := by decide
 def judiciaryOffices : Nat := 3
 
 theorem three_judiciary_offices : judiciaryOffices = 3 := by decide
+
+/-! ## Articles 159, 160: judicial authority and independence -/
+
+/-- 159(2)(a)-(e): justice to all, without delay, alternative dispute
+resolution, no undue technicalities, and the Constitution's purpose. -/
+def judicialPrinciples : Nat := 5
+
+/-- 159(3)(a)-(c): traditional dispute resolution may not contravene the Bill
+of Rights, be repugnant to justice or morality, or conflict with the
+Constitution or written law. -/
+def traditionalDisputeLimits : Nat := 3
+
+theorem five_judicial_principles : judicialPrinciples = 5 := by decide
+
+theorem three_traditional_dispute_limits : traditionalDisputeLimits = 3 := by
+  decide
+
+/- 160 has no list: independence, non-abolition, payment and immunity are
+quoted only. -/
+
+/-! ## Articles 172, 173: the Commission's functions and the Fund -/
+
+/-- 172(1)(a)-(e): recommend judges, review conditions of service, discipline
+staff, train, and advise on efficiency. -/
+def jscFunctions : Nat := 5
+
+/-- 172(2)(a)-(b): competitive appointment, and gender equality. -/
+def jscGuidingPrinciples : Nat := 2
+
+theorem five_jsc_functions : jscFunctions = 5 := by decide
+
+theorem two_jsc_guiding_principles : jscGuidingPrinciples = 2 := by decide
+
+/- 173 has no list: the Fund, its purpose, estimates, charge and legislation
+are quoted only. -/
+
+#eval s!"Article 159: {judicialPrinciples} principles of judicial authority, {traditionalDisputeLimits} limits on traditional dispute resolution"
+#eval s!"Article 172: {jscFunctions} Commission functions, {jscGuidingPrinciples} guiding principles"
 
 #eval s!"Article 161: {judiciaryOffices} named offices, plus any registrar the Commission establishes"
 

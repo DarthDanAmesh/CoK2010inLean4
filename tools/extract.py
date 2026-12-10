@@ -2202,6 +2202,56 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art159",
+        "label": "Article 159",
+        "start": "Judicial authority is derived from the people and vests in",
+        "end": "is inconsistent with this Constitution or any written law.",
+        "quotes": [
+            ("from_the_people",
+             "Judicial authority is derived from the people"),
+            ("justice_to_all",
+             "justice shall be done to all, irrespective of status"),
+            ("no_delay", "justice shall not be delayed"),
+            ("alternative_dispute",
+             "alternative forms of dispute resolution including "
+             "reconciliation, mediation, arbitration and traditional dispute "
+             "resolution mechanisms shall be promoted"),
+            ("technicalities",
+             "justice shall be administered without undue regard to "
+             "procedural technicalities"),
+            ("constitution_promoted",
+             "the purpose and principles of this Constitution shall be "
+             "protected and promoted"),
+            ("bill_of_rights", "contravenes the Bill of Rights"),
+            ("repugnant",
+             "is repugnant to justice and morality or results in outcomes "
+             "that are repugnant to justice or morality"),
+            ("inconsistent",
+             "is inconsistent with this Constitution or any written law"),
+        ],
+    },
+    {
+        "id": "art160",
+        "label": "Article 160",
+        "start": "In the exercise of judicial authority, the Judiciary, as constituted by Article 161",
+        "end": "in the lawful performance of a judicial function.",
+        "quotes": [
+            ("subject_only",
+             "shall be subject only to this Constitution and the law and "
+             "shall not be subject to the control or direction of any person "
+             "or authority"),
+            ("not_abolished",
+             "shall not be abolished while there is a substantive holder of "
+             "the office"),
+            ("consolidated_fund", "shall be a charge on the Consolidated Fund"),
+            ("not_varied",
+             "shall not be varied to the disadvantage of that judge"),
+            ("immunity",
+             "not liable in an action or suit in respect of anything done or "
+             "omitted to be done in good faith"),
+        ],
+    },
+    {
         "id": "art161",
         "label": "Article 161",
         "start": "The Judiciary consists of the judges of the superior courts",
@@ -2317,6 +2367,57 @@ ARTICLES = [
             ("public", "one woman and one man to represent the public"),
             ("term",
              "a term of five years and shall be eligible to be nominated for one further term of five years"),
+        ],
+    },
+    {
+        "id": "art172",
+        "label": "Article 172",
+        "start": "The Judicial Service Commission shall promote and facilitate the independence and accountability",
+        "end": "the promotion of gender equality.",
+        "quotes": [
+            ("recommend",
+             "recommend to the President persons for appointment as judges"),
+            ("conditions",
+             "review and make recommendations on the conditions of service of"),
+            ("appoint_discipline",
+             "appoint, receive complaints against, investigate and remove from "
+             "office or otherwise discipline registrars, magistrates, other "
+             "judicial officers and other staff of the Judiciary"),
+            ("training",
+             "prepare and implement programmes for the continuing education "
+             "and training of judges and judicial officers"),
+            ("advise",
+             "advise the national government on improving the efficiency of "
+             "the administration of justice"),
+            ("competitiveness",
+             "competitiveness and transparent processes of appointment of "
+             "judicial officers"),
+            ("gender", "the promotion of gender equality"),
+        ],
+    },
+    {
+        "id": "art173",
+        "label": "Article 173",
+        "start": "There is established a fund to be known as the Judiciary Fund",
+        "end": "Parliament shall enact legislation to provide for the regulation of the Fund.",
+        "quotes": [
+            ("administrator",
+             "which shall be administered by the Chief Registrar of the "
+             "Judiciary"),
+            ("purpose",
+             "The Fund shall be used for administrative expenses of the "
+             "Judiciary"),
+            ("estimates",
+             "the Chief Registrar shall prepare estimates of expenditure for "
+             "the following year, and submit them to the National Assembly for "
+             "approval"),
+            ("charge",
+             "the expenditure of the Judiciary shall be a charge on the "
+             "Consolidated Fund and the funds shall be paid directly into the "
+             "Judiciary Fund"),
+            ("legislation",
+             "Parliament shall enact legislation to provide for the regulation "
+             "of the Fund"),
         ],
     },
     {

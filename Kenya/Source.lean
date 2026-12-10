@@ -1570,6 +1570,42 @@ theorem art153_act :
 theorem art153_reports :
     art153.has 425 (law!"provide Parliament with full and regular reports concerning matters under their control").fold = true := by decide
 
+/-- Article 159: 828 folded characters. -/
+def art159 : Text := law!"judicialauthorityisderivedfromthepeopleandvestsinandshallbeexercisedbythecourtsandtribunalsestablishedbyorunderthisconstitution(2)inexercisingjudicialauthoritythecourtsandtribunalsshallbeguidedbythefollowingprinciples(a)justiceshallbedonetoallirrespectiveofstatus(b)justiceshallnotbedelayed(c)alternativeformsofdisputeresolutionincludingreconciliationmediationarbitrationandtraditionaldisputeresolutionmechanismsshallbepromotedsubjecttoclause(3)(d)justiceshallbeadministeredwithoutundueregardtoproceduraltechnicalitiesand(e)thepurposeandprinciplesofthisconstitutionshallbeprotectedandpromoted(3)traditionaldisputeresolutionmechanismsshallnotbeusedinawaythat(a)contravenesthebillofrights(b)isrepugnanttojusticeandmoralityorresultsinoutcomesthatarerepugnanttojusticeormoralityor(c)isinconsistentwiththisconstitutionoranywrittenlaw"
+
+theorem art159_from_the_people :
+    art159.has 0 (law!"Judicial authority is derived from the people").fold = true := by decide
+theorem art159_justice_to_all :
+    art159.has 220 (law!"justice shall be done to all, irrespective of status").fold = true := by decide
+theorem art159_no_delay :
+    art159.has 266 (law!"justice shall not be delayed").fold = true := by decide
+theorem art159_alternative_dispute :
+    art159.has 293 (law!"alternative forms of dispute resolution including reconciliation, mediation, arbitration and traditional dispute resolution mechanisms shall be promoted").fold = true := by decide
+theorem art159_technicalities :
+    art159.has 448 (law!"justice shall be administered without undue regard to procedural technicalities").fold = true := by decide
+theorem art159_constitution_promoted :
+    art159.has 524 (law!"the purpose and principles of this Constitution shall be protected and promoted").fold = true := by decide
+theorem art159_bill_of_rights :
+    art159.has 660 (law!"contravenes the Bill of Rights").fold = true := by decide
+theorem art159_repugnant :
+    art159.has 689 (law!"is repugnant to justice and morality or results in outcomes that are repugnant to justice or morality").fold = true := by decide
+theorem art159_inconsistent :
+    art159.has 779 (law!"is inconsistent with this Constitution or any written law").fold = true := by decide
+
+/-- Article 160: 757 folded characters. -/
+def art160 : Text := law!"intheexerciseofjudicialauthoritythejudiciaryasconstitutedbyarticle161shallbesubjectonlytothisconstitutionandthelawandshallnotbesubjecttothecontrolordirectionofanypersonorauthority(2)theofficeofajudgeofasuperiorcourtshallnotbeabolishedwhilethereisasubstantiveholderoftheoffice(3)theremunerationandbenefitspayabletoorinrespectofjudgesshallbeachargeontheconsolidatedfund(4)subjecttoarticle168(6)theremunerationandbenefitspayabletoorinrespectofajudgeshallnotbevariedtothedisadvantageofthatjudgeandtheretirementbenefitsofaretiredjudgeshallnotbevariedtothedisadvantageoftheretiredjudgeduringthelifetimeofthatretiredjudge(5)amemberofthejudiciaryisnotliableinanactionorsuitinrespectofanythingdoneoromittedtobedoneingoodfaithinthelawfulperformanceofajudicialfunction"
+
+theorem art160_subject_only :
+    art160.has 69 (law!"shall be subject only to this Constitution and the law and shall not be subject to the control or direction of any person or authority").fold = true := by decide
+theorem art160_not_abolished :
+    art160.has 215 (law!"shall not be abolished while there is a substantive holder of the office").fold = true := by decide
+theorem art160_consolidated_fund :
+    art160.has 332 (law!"shall be a charge on the Consolidated Fund").fold = true := by decide
+theorem art160_not_varied :
+    art160.has 446 (law!"shall not be varied to the disadvantage of that judge").fold = true := by decide
+theorem art160_immunity :
+    art160.has 640 (law!"not liable in an action or suit in respect of anything done or omitted to be done in good faith").fold = true := by decide
+
 /-- Article 161: 407 folded characters. -/
 def art161 : Text := law!"thejudiciaryconsistsofthejudgesofthesuperiorcourtsmagistratesotherjudicialofficersandstaff(2)thereisestablishedtheofficeof(a)chiefjusticewhoshallbetheheadofthejudiciary(b)deputychiefjusticewhoshallbethedeputyheadofthejudiciaryand(c)chiefregistrarofthejudiciarywhoshallbethechiefadministratorandaccountingofficerofthejudiciary(3)thejudicialservicecommissionmayestablishotherofficesofregistrarasmaybenecessary"
 
@@ -1663,6 +1699,38 @@ theorem art171_public :
     art171.has 602 (law!"one woman and one man to represent the public").fold = true := by decide
 theorem art171_term :
     art171.has 900 (law!"a term of five years and shall be eligible to be nominated for one further term of five years").fold = true := by decide
+
+/-- Article 172: 943 folded characters. -/
+def art172 : Text := law!"thejudicialservicecommissionshallpromoteandfacilitatetheindependenceandaccountabilityofthejudiciaryandtheefficienteffectiveandtransparentadministrationofjusticeandshall(a)recommendtothepresidentpersonsforappointmentasjudges(b)reviewandmakerecommendationsontheconditionsofserviceof(i)judgesandjudicialofficersotherthantheirremunerationand(ii)thestaffofthejudiciary(c)appointreceivecomplaintsagainstinvestigateandremovefromofficeorotherwisedisciplineregistrarsmagistratesotherjudicialofficersandotherstaffofthejudiciaryinthemannerprescribedbyanactofparliament(d)prepareandimplementprogrammesforthecontinuingeducationandtrainingofjudgesandjudicialofficersand(e)advisethenationalgovernmentonimprovingtheefficiencyoftheadministrationofjustice(2)intheperformanceofitsfunctionsthecommissionshallbeguidedbythefollowing(a)competitivenessandtransparentprocessesofappointmentofjudicialofficersandotherstaffofthejudiciaryand(b)thepromotionofgenderequality"
+
+theorem art172_recommend :
+    art172.has 171 (law!"recommend to the President persons for appointment as judges").fold = true := by decide
+theorem art172_conditions :
+    art172.has 226 (law!"review and make recommendations on the conditions of service of").fold = true := by decide
+theorem art172_appoint_discipline :
+    art172.has 366 (law!"appoint, receive complaints against, investigate and remove from office or otherwise discipline registrars, magistrates, other judicial officers and other staff of the Judiciary").fold = true := by decide
+theorem art172_training :
+    art172.has 560 (law!"prepare and implement programmes for the continuing education and training of judges and judicial officers").fold = true := by decide
+theorem art172_advise :
+    art172.has 658 (law!"advise the national government on improving the efficiency of the administration of justice").fold = true := by decide
+theorem art172_competitiveness :
+    art172.has 813 (law!"competitiveness and transparent processes of appointment of judicial officers").fold = true := by decide
+theorem art172_gender :
+    art172.has 915 (law!"the promotion of gender equality").fold = true := by decide
+
+/-- Article 173: 610 folded characters. -/
+def art173 : Text := law!"thereisestablishedafundtobeknownasthejudiciaryfundwhichshallbeadministeredbythechiefregistrarofthejudiciary(2)thefundshallbeusedforadministrativeexpensesofthejudiciaryandsuchotherpurposesasmaybenecessaryforthedischargeofthefunctionsofthejudiciary(3)eachfinancialyearthechiefregistrarshallprepareestimatesofexpenditureforthefollowingyearandsubmitthemtothenationalassemblyforapproval(4)onapprovaloftheestimatesbythenationalassemblytheexpenditureofthejudiciaryshallbeachargeontheconsolidatedfundandthefundsshallbepaiddirectlyintothejudiciaryfund(5)parliamentshallenactlegislationtoprovidefortheregulationofthefund"
+
+theorem art173_administrator :
+    art173.has 50 (law!"which shall be administered by the Chief Registrar of the Judiciary").fold = true := by decide
+theorem art173_purpose :
+    art173.has 110 (law!"The Fund shall be used for administrative expenses of the Judiciary").fold = true := by decide
+theorem art173_estimates :
+    art173.has 266 (law!"the Chief Registrar shall prepare estimates of expenditure for the following year, and submit them to the National Assembly for approval").fold = true := by decide
+theorem art173_charge :
+    art173.has 429 (law!"the expenditure of the Judiciary shall be a charge on the Consolidated Fund and the funds shall be paid directly into the Judiciary Fund").fold = true := by decide
+theorem art173_legislation :
+    art173.has 545 (law!"Parliament shall enact legislation to provide for the regulation of the Fund").fold = true := by decide
 
 /-- Article 174: 767 folded characters. -/
 def art174 : Text := law!"theobjectsofthedevolutionofgovernmentare(a)topromotedemocraticandaccountableexerciseofpower(b)tofosternationalunitybyrecognisingdiversity(c)togivepowersofselfgovernancetothepeopleandenhancetheparticipationofthepeopleintheexerciseofthepowersofthestateandinmakingdecisionsaffectingthem(d)torecognisetherightofcommunitiestomanagetheirownaffairsandtofurthertheirdevelopment(e)toprotectandpromotetheinterestsandrightsofminoritiesandmarginalisedcommunities(f)topromotesocialandeconomicdevelopmentandtheprovisionofproximateeasilyaccessibleservicesthroughoutkenya(g)toensureequitablesharingofnationalandlocalresourcesthroughoutkenya(h)tofacilitatethedecentralisationofstateorganstheirfunctionsandservicesfromthecapitalofkenyaand(i)toenhancechecksandbalancesandtheseparationof"
