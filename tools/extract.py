@@ -39,6 +39,66 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art43",
+        "label": "Article 43",
+        "start": "to the highest attainable standard of health",
+        "end": "unable to support themselves and their dependants.",
+        "quotes": [
+            ("health",
+             "the right to health care services, including reproductive "
+             "health care"),
+            ("housing",
+             "accessible and adequate housing, and to reasonable standards of "
+             "sanitation"),
+            ("food",
+             "to be free from hunger, and to have adequate food of acceptable "
+             "quality"),
+            ("water", "to clean and safe water in adequate quantities"),
+            ("social_security", "to social security"),
+            ("education", "to education"),
+            ("emergency",
+             "A person shall not be denied emergency medical treatment"),
+            ("dependants",
+             "The State shall provide appropriate social security to persons "
+             "who are unable to support themselves and their dependants"),
+        ],
+    },
+    {
+        "id": "art24",
+        "label": "Article 24",
+        "start": "A right or fundamental freedom in the Bill of Rights shall not "
+                 "be limited except by law",
+        "end": "Rights of arrested persons.",
+        "quotes": [
+            ("by_law", "shall not be limited except by law"),
+            ("justifiable",
+             "reasonable and justifiable in an open and democratic society "
+             "based on human dignity, equality and freedom"),
+            ("factors", "the nature of the right or fundamental freedom"),
+            ("purpose", "the importance of the purpose of the limitation"),
+            ("less_restrictive",
+             "whether there are less restrictive means to achieve the purpose"),
+            ("express",
+             "specifically expresses the intention to limit that right or "
+             "fundamental freedom"),
+            ("clear",
+             "clear and specific about the right or freedom to be limited"),
+            ("core", "derogate from its core or essential content"),
+            ("demonstrate",
+             "shall demonstrate to the court, tribunal or other authority"),
+            ("services",
+             "persons serving in the Kenya Defence Forces or the National "
+             "Police Service"),
+            ("article31", "Article 31 Privacy"),
+            ("article36", "Article 36 Freedom of association"),
+            ("article37",
+             "Article 37 Assembly, demonstration, picketing and petition"),
+            ("article41", "Article 41 Labour relations"),
+            ("article43", "Article 43 Economic and social rights"),
+            ("article49", "Article 49 Rights of arrested persons"),
+        ],
+    },
+    {
         "id": "art81",
         "label": "Article 81(b)",
         "start": "not more than two-thirds of the members of elective public bodies",
@@ -164,6 +224,25 @@ ARTICLES = [
             ("madaraka", "Madaraka Day, to be observed on 1st June"),
             ("mashujaa", "Mashujaa Day, to be observed on 20th October"),
             ("jamhuri", "Jamhuri Day, to be observed on 12th December"),
+        ],
+    },
+    {
+        "id": "art10",
+        "label": "Article 10",
+        "start": "The national values and principles of governance in this Article bind",
+        "end": "sustainable development.",
+        "quotes": [
+            ("bind",
+             "The national values and principles of governance in this Article "
+             "bind all State organs, State officers, public officers and all "
+             "persons"),
+            ("occasions", "applies or interprets this Constitution"),
+            ("values",
+             "patriotism, national unity, sharing and devolution of power, the "
+             "rule of law, democracy and participation of the people"),
+            ("governance",
+             "good governance, integrity, transparency and accountability"),
+            ("development", "sustainable development"),
         ],
     },
     {
@@ -484,6 +563,40 @@ ARTICLES = [
         "quotes": [
             ("ninety_nine_years", "shall not exceed ninety-nine years"),
             ("read_down", "greater than a ninety-nine year lease"),
+        ],
+    },
+    {
+        "id": "art68",
+        "label": "Article 68",
+        "start": "revise, consolidate and rationalise existing land laws",
+        "end": "to provide for any other matter necessary to give effect to the "
+               "provisions of this Chapter.",
+        "quotes": [
+            ("rationalise",
+             "revise, consolidate and rationalise existing land laws"),
+            ("principles",
+             "revise sectoral land use laws in accordance with the principles "
+             "set out in Article 60 (1)"),
+            ("acreages",
+             "to prescribe minimum and maximum land holding acreages in respect "
+             "of private land"),
+            ("conversion",
+             "to regulate the manner in which any land may be converted from "
+             "one category to another"),
+            ("matrimonial",
+             "to regulate the recognition and protection of matrimonial "
+             "property"),
+            ("public_land",
+             "to protect, conserve and provide access to all public land"),
+            ("grants",
+             "to enable the review of all grants or dispositions of public "
+             "land"),
+            ("dependants",
+             "to protect the dependants of deceased persons holding interests "
+             "in any land"),
+            ("other",
+             "to provide for any other matter necessary to give effect to the "
+             "provisions of this Chapter"),
         ],
     },
     {

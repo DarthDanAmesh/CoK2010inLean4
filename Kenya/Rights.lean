@@ -1,15 +1,19 @@
 import Kenya.Constitution
 
 /-!
-# Articles 49, 54 and 58: arrest, disability and emergency
+# Articles 24, 43, 49, 54 and 58: limitation, economic rights, arrest, disability and emergency
 
-49(1)(f) brings an arrested person before a court within twenty-four hours,
-or the end of the next court day if the twenty-four hours run out of hours.
-54(2) aims at five per cent of elective and appointive bodies. 58 states the
-emergency clocks and the two votes that extend one.
+43(1) enumerates six economic and social entitlements. 24 counts five
+limitation factors, three conditions a limiting provision must meet, and the
+six rights that may be limited for the Defence Forces and the police. 49(1)(f)
+brings an arrested person before a court within twenty-four hours, or the end
+of the next court day if the twenty-four hours run out of hours. 54(2) aims at
+five per cent of elective and appointive bodies. 58 states the emergency clocks
+and the two votes that extend one.
 
 What is not modelled: what an "ordinary court day" is (49(1)(f)(ii)), the
-speedy-trial guarantees in 50, and the rights that survive an emergency.
+speedy-trial guarantees in 50, whether a limitation is reasonable, the content
+of the economic rights, and the rights that survive an emergency.
 -/
 
 namespace Kenya
@@ -101,5 +105,41 @@ theorem three_quarters_of_349 :
 #eval s!"Article 49: appear within {appearanceHours} hours, or the end of the next court day"
 #eval s!"Article 54: {disabilitySharePercent} per cent aim; {disabilityFloor 100} of 100 members, {disabilityFloor 40} of 40"
 #eval s!"Article 58: {emergencyDays} days, extendable {extensionMonths} months at a time; first extension {ceilTwoThirds na.members} votes, later ones {laterExtensionVotes}"
+
+/-! ## Article 43(1): the economic and social rights -/
+
+/-- 43(1)(a)-(f): six entitlements. The text lists them; it never prints the
+number. -/
+def economicSocialRights : Nat := 6
+
+theorem six_economic_and_social_rights : economicSocialRights = 6 := by decide
+
+/-! ## Article 24: limiting a right -/
+
+/-- 24(1)(a)-(e): the five factors a limitation must weigh. -/
+def limitationFactors : Nat := 5
+
+/-- 24(2)(a)-(c): the three conditions a limiting provision must meet. -/
+def limitationConditions : Nat := 3
+
+/-- 24(5)(a)-(f): the six rights that legislation may limit for the Defence
+Forces and the National Police Service, in the order the clause lists them. -/
+def limitableInService : List Nat := [31, 36, 37, 41, 43, 49]
+
+/-- Whether legislation may limit the right in `article` for the services. -/
+def mayLimitInService (article : Nat) : Bool := limitableInService.contains article
+
+theorem five_limitation_factors : limitationFactors = 5 := by decide
+
+theorem three_limitation_conditions : limitationConditions = 3 := by decide
+
+theorem six_rights_limitable_in_service : limitableInService.length = 6 := by decide
+
+theorem economic_rights_are_limitable : mayLimitInService 43 = true := by decide
+
+theorem culture_is_not_limitable : mayLimitInService 44 = false := by decide
+
+#eval s!"Article 43: {economicSocialRights} economic and social rights"
+#eval s!"Article 24: {limitationFactors} factors, {limitationConditions} conditions; {limitableInService.length} rights limitable in the services"
 
 end Kenya

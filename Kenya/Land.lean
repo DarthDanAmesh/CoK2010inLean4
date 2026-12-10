@@ -1,14 +1,17 @@
-import Kenya.Constitution
+import Kenya.Structure
 
 /-!
-# Articles 65 and 69: non-citizen land and the environment
+# Articles 65, 68 and 69: non-citizen land, land legislation and the environment
 
 A non-citizen may hold land only on a lease, and no lease may run past
 ninety-nine years. A longer grant is read down instead of being voided.
-69(1)(b) aims at tree cover of ten per cent of the land area.
+68(2)(c)(i) hands the private-land acreages to an Act of Parliament, so the
+model records the delegation and no number. 69(1)(b) aims at tree cover of ten
+per cent of the land area.
 
 What is not modelled: the corporate and trust definitions in 65(3), the
-legislation 65(4) contemplates, and the rest of Article 69's duties.
+legislation 65(4) contemplates, the content of the seven land laws 68 requires,
+and the rest of Article 69's duties.
 -/
 
 namespace Kenya
@@ -27,6 +30,19 @@ theorem no_grant_exceeds_ninety_nine (requested : Nat) :
   unfold grantedLease
   exact Nat.min_le_right _ _
 
+/-! ## Article 68: the land legislation and the acreages left open -/
+
+/-- 68(2)(c)(i)-(vii): the seven matters the legislation must cover. -/
+def landLegislationItems : Nat := 7
+
+/-- 68(2)(c)(i): the acreages are delegated; the text names the matter and
+prints no figure. -/
+def landHoldingAcreages : Figure := .delegated .privateLandAcreages
+
+theorem seven_land_legislation_matters : landLegislationItems = 7 := by decide
+
+theorem the_acreages_are_delegated : landHoldingAcreages.value? = none := by decide
+
 /-! ## Article 69(1)(b): tree cover -/
 
 /-- 69(1)(b): ten per cent of the land area. -/
@@ -43,6 +59,7 @@ theorem the_tree_floor_meets_the_aim (area : Nat) :
 theorem a_tenth_of_a_hundred_thousand : treeCoverFloor 100000 = 10000 := by decide
 
 #eval s!"Article 65: non-citizen leases capped at {leaseYears} years; a 150-year grant becomes {grantedLease 150}"
+#eval s!"Article 68: {landLegislationItems} land laws; the acreages are delegated, not stated"
 #eval s!"Article 69: tree cover at {treeCoverPercent} per cent; {treeCoverFloor 100000} of 100,000 square kilometres"
 
 end Kenya

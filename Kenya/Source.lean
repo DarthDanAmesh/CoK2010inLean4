@@ -22,6 +22,62 @@ def art27 : Text := law!"inadditiontothemeasurescontemplatedinclause(6)thestates
 theorem art27_gender_elective_or_appointive :
     art27.has 117 (law!"not more than two-thirds of the members of elective or appointive bodies shall be of the same gender").fold = true := by decide
 
+/-- Article 43: 475 folded characters. -/
+def art43 : Text := law!"tothehighestattainablestandardofhealthwhichincludestherighttohealthcareservicesincludingreproductivehealthcare(b)toaccessibleandadequatehousingandtoreasonablestandardsofsanitation(c)tobefreefromhungerandtohaveadequatefoodofacceptablequality(d)tocleanandsafewaterinadequatequantities(e)tosocialsecurityand(f)toeducation(2)apersonshallnotbedeniedemergencymedicaltreatment(3)thestateshallprovideappropriatesocialsecuritytopersonswhoareunabletosupportthemselvesandtheirdependants"
+
+theorem art43_health :
+    art43.has 51 (law!"the right to health care services, including reproductive health care").fold = true := by decide
+theorem art43_housing :
+    art43.has 115 (law!"accessible and adequate housing, and to reasonable standards of sanitation").fold = true := by decide
+theorem art43_food :
+    art43.has 182 (law!"to be free from hunger, and to have adequate food of acceptable quality").fold = true := by decide
+theorem art43_water :
+    art43.has 243 (law!"to clean and safe water in adequate quantities").fold = true := by decide
+theorem art43_social_security :
+    art43.has 285 (law!"to social security").fold = true := by decide
+theorem art43_education :
+    art43.has 307 (law!"to education").fold = true := by decide
+theorem art43_emergency :
+    art43.has 321 (law!"A person shall not be denied emergency medical treatment").fold = true := by decide
+theorem art43_dependants :
+    art43.has 372 (law!"The State shall provide appropriate social security to persons who are unable to support themselves and their dependants").fold = true := by decide
+
+/-- Article 24: 1922 folded characters. -/
+def art24 : Text := law!"arightorfundamentalfreedominthebillofrightsshallnotbelimitedexceptbylawandthenonlytotheextentthatthelimitationisreasonableandjustifiableinanopenanddemocraticsocietybasedonhumandignityequalityandfreedomtakingintoaccountallrelevantfactorsincluding(a)thenatureoftherightorfundamentalfreedom(b)theimportanceofthepurposeofthelimitation(c)thenatureandextentofthelimitation(d)theneedtoensurethattheenjoymentofrightsandfundamentalfreedomsbyanyindividualdoesnotprejudicetherightsandfundamentalfreedomsofothersand(e)therelationbetweenthelimitationanditspurposeandwhethertherearelessrestrictivemeanstoachievethepurpose(2)despiteclause(1)aprovisioninlegislationlimitingarightorfundamentalfreedom(a)inthecaseofaprovisionenactedoramendedonoraftertheeffectivedateisnotvalidunlessthelegislationspecificallyexpressestheintentiontolimitthatrightorfundamentalfreedomandthenatureandextentofthelimitation(b)shallnotbeconstruedaslimitingtherightorfundamentalfreedomunlesstheprovisionisclearandspecificabouttherightorfreedomtobelimitedandthenatureandextentofthelimitationand(c)shallnotlimittherightorfundamentalfreedomsofarastoderogatefromitscoreoressentialcontent(3)thestateorapersonseekingtojustifyaparticularlimitationshalldemonstratetothecourttribunalorotherauthoritythattherequirementsofthisarticlehavebeensatisfied(4)theprovisionsofthischapteronequalityshallbequalifiedtotheextentstrictlynecessaryfortheapplicationofmuslimlawbeforethekadhiscourtstopersonswhoprofessthemuslimreligioninmattersrelatingtopersonalstatusmarriagedivorceandinheritance(5)despiteclause(1)and(2)aprovisioninlegislationmaylimittheapplicationoftherightsorfundamentalfreedomsinthefollowingprovisionstopersonsservinginthekenyadefenceforcesorthenationalpoliceservice(a)article31privacy(b)article36freedomofassociation(c)article37assemblydemonstrationpicketingandpetition(d)article41labourrelations(e)article43economicandsocialrightsand(f)article49rightsofarrestedpersons"
+
+theorem art24_by_law :
+    art24.has 43 (law!"shall not be limited except by law").fold = true := by decide
+theorem art24_justifiable :
+    art24.has 112 (law!"reasonable and justifiable in an open and democratic society based on human dignity, equality and freedom").fold = true := by decide
+theorem art24_factors :
+    art24.has 248 (law!"the nature of the right or fundamental freedom").fold = true := by decide
+theorem art24_purpose :
+    art24.has 290 (law!"the importance of the purpose of the limitation").fold = true := by decide
+theorem art24_less_restrictive :
+    art24.has 553 (law!"whether there are less restrictive means to achieve the purpose").fold = true := by decide
+theorem art24_express :
+    art24.has 778 (law!"specifically expresses the intention to limit that right or fundamental freedom").fold = true := by decide
+theorem art24_clear :
+    art24.has 963 (law!"clear and specific about the right or freedom to be limited").fold = true := by decide
+theorem art24_core :
+    art24.has 1104 (law!"derogate from its core or essential content").fold = true := by decide
+theorem art24_demonstrate :
+    art24.has 1198 (law!"shall demonstrate to the court, tribunal or other authority").fold = true := by decide
+theorem art24_services :
+    art24.has 1655 (law!"persons serving in the Kenya Defence Forces or the National Police Service").fold = true := by decide
+theorem art24_article31 :
+    art24.has 1721 (law!"Article 31 Privacy").fold = true := by decide
+theorem art24_article36 :
+    art24.has 1740 (law!"Article 36 Freedom of association").fold = true := by decide
+theorem art24_article37 :
+    art24.has 1772 (law!"Article 37 Assembly, demonstration, picketing and petition").fold = true := by decide
+theorem art24_article41 :
+    art24.has 1825 (law!"Article 41 Labour relations").fold = true := by decide
+theorem art24_article43 :
+    art24.has 1852 (law!"Article 43 Economic and social rights").fold = true := by decide
+theorem art24_article49 :
+    art24.has 1890 (law!"Article 49 Rights of arrested persons").fold = true := by decide
+
 /-- Article 81(b): 76 folded characters. -/
 def art81 : Text := law!"notmorethantwothirdsofthemembersofelectivepublicbodiesshallbeofthesamegender"
 
@@ -111,6 +167,20 @@ theorem art9_mashujaa :
     art9.has 56 (law!"Mashujaa Day, to be observed on 20th October").fold = true := by decide
 theorem art9_jamhuri :
     art9.has 98 (law!"Jamhuri Day, to be observed on 12th December").fold = true := by decide
+
+/-- Article 10: 594 folded characters. -/
+def art10 : Text := law!"thenationalvaluesandprinciplesofgovernanceinthisarticlebindallstateorgansstateofficerspublicofficersandallpersonswheneveranyofthem(a)appliesorinterpretsthisconstitution(b)enactsappliesorinterpretsanylawor(c)makesorimplementspublicpolicydecisions(2)thenationalvaluesandprinciplesofgovernanceinclude(a)patriotismnationalunitysharinganddevolutionofpowertheruleoflawdemocracyandparticipationofthepeople(b)humandignityequitysocialjusticeinclusivenessequalityhumanrightsnondiscriminationandprotectionofthemarginalised(c)goodgovernanceintegritytransparencyandaccountabilityand(d)sustainabledevelopment"
+
+theorem art10_bind :
+    art10.has 0 (law!"The national values and principles of governance in this Article bind all State organs, State officers, public officers and all persons").fold = true := by decide
+theorem art10_occasions :
+    art10.has 133 (law!"applies or interprets this Constitution").fold = true := by decide
+theorem art10_values :
+    art10.has 300 (law!"patriotism, national unity, sharing and devolution of power, the rule of law, democracy and participation of the people").fold = true := by decide
+theorem art10_governance :
+    art10.has 514 (law!"good governance, integrity, transparency and accountability").fold = true := by decide
+theorem art10_development :
+    art10.has 572 (law!"sustainable development").fold = true := by decide
 
 /-- Article 101(1)-(5): 1084 folded characters. -/
 def art101 : Text := law!"ageneralelectionofmembersofparliamentshallbeheldonthesecondtuesdayinaugustineveryfifthyear(2)wheneveravacancyoccursintheofficeofamemberofthenationalassemblyunderarticle97(1)(c)orofthesenateunderarticle98(1)(b)(c)or(d)therespectivespeakershallwithintwentyonedaysoftheoccurrenceofthevacancygivenoticeinwritingofthevacancyto(a)theindependentelectoralandboundariescommissionand(b)thepoliticalpartyonwhosepartylistthememberwaselectedornominated(3)avacancyreferredtoinclause(2)shallsubjecttoclause(5)befilledinthemannerprescribedbyanactofparliamentwithintwentyonedaysofthenotificationbytherespectivespeaker(4)wheneveravacancyoccursintheofficeofamemberofthenationalassemblyelectedunderarticle97(1)(a)or(b)orofthesenateelectedunderarticle98(1)(a)(a)therespectivespeakershallwithintwentyonedaysaftertheoccurrenceofthevacancygivenoticeinwritingofthevacancytotheindependentelectoralandboundariescommissionand(b)abyelectionshallbeheldwithinninetydaysoftheoccurrenceofthevacancysubjecttoclause(5)(5)avacancyreferredtoinclause(4)shallnotbefilledwithinthethreemonthsimmediatelybeforeageneralelection"
@@ -331,6 +401,28 @@ theorem art65_ninety_nine_years :
     art65.has 94 (law!"shall not exceed ninety-nine years").fold = true := by decide
 theorem art65_read_down :
     art65.has 249 (law!"greater than a ninety-nine year lease").fold = true := by decide
+
+/-- Article 68: 773 folded characters. -/
+def art68 : Text := law!"reviseconsolidateandrationaliseexistinglandlaws(b)revisesectorallanduselawsinaccordancewiththeprinciplessetoutinarticle60(1)and(c)enactlegislation(i)toprescribeminimumandmaximumlandholdingacreagesinrespectofprivateland(ii)toregulatethemannerinwhichanylandmaybeconvertedfromonecategorytoanother(iii)toregulatetherecognitionandprotectionofmatrimonialpropertyandinparticularthematrimonialhomeduringandontheterminationofmarriage(iv)toprotectconserveandprovideaccesstoallpublicland(v)toenablethereviewofallgrantsordispositionsofpubliclandtoestablishtheirproprietyorlegality(vi)toprotectthedependantsofdeceasedpersonsholdinginterestsinanylandincludingtheinterestsofspousesinactualoccupationoflandand(vii)toprovideforanyothermatternecessarytogiveeffecttotheprovisionsofthischapter"
+
+theorem art68_rationalise :
+    art68.has 0 (law!"revise, consolidate and rationalise existing land laws").fold = true := by decide
+theorem art68_principles :
+    art68.has 50 (law!"revise sectoral land use laws in accordance with the principles set out in Article 60 (1)").fold = true := by decide
+theorem art68_acreages :
+    art68.has 149 (law!"to prescribe minimum and maximum land holding acreages in respect of private land").fold = true := by decide
+theorem art68_conversion :
+    art68.has 222 (law!"to regulate the manner in which any land may be converted from one category to another").fold = true := by decide
+theorem art68_matrimonial :
+    art68.has 298 (law!"to regulate the recognition and protection of matrimonial property").fold = true := by decide
+theorem art68_public_land :
+    art68.has 428 (law!"to protect, conserve and provide access to all public land").fold = true := by decide
+theorem art68_grants :
+    art68.has 479 (law!"to enable the review of all grants or dispositions of public land").fold = true := by decide
+theorem art68_dependants :
+    art68.has 572 (law!"to protect the dependants of deceased persons holding interests in any land").fold = true := by decide
+theorem art68_other :
+    art68.has 698 (law!"to provide for any other matter necessary to give effect to the provisions of this Chapter").fold = true := by decide
 
 /-- Article 83(1): 455 folded characters. -/
 def art83 : Text := law!"apersonqualifiesforregistrationasavoteratelectionsorreferendaiftheperson(a)isanadultcitizen(b)isnotdeclaredtobeofunsoundmindand(c)hasnotbeenconvictedofanelectionoffenceduringtheprecedingfiveyears(2)acitizenwhoqualifiesforregistrationasavotershallberegisteredatonlyoneregistrationcentre(3)administrativearrangementsfortheregistrationofvotersandtheconductofelectionsshallbedesignedtofacilitateandshallnotdenyaneligiblecitizentherighttovoteorstandforelection"

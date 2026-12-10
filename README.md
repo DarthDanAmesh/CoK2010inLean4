@@ -9,8 +9,10 @@ The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
 text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
 The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
 it is not used here. `tools/articles.py` lists all 264 articles and marks the
-97 the model covers and the 167 it does not; it fails unless the table of
-contents and the body headers both yield Articles 1 to 264.
+101 the model covers and the 163 it does not; it fails unless the table of
+contents and the body headers both yield Articles 1 to 264. `tools/citemap.py`
+prints the reference edges among the unmodelled articles, any cycles, and a
+write order that puts dependencies first.
 
 ## What is modelled
 
@@ -43,6 +45,7 @@ contents and the body headers both yield Articles 1 to 264.
 | 14, 17 | a found child under eight; revocation in five years, three-year sentence, seven-year penalty | `FoundChild`, `treason_outlasts_the_window` |
 | 49, 54, 58 | court within 24 hours; six months bars remand; five per cent disability aim; emergency for 14 days | `appearanceDeadline`, `RemandBar`, `disabilityFloor`, `laterExtensionVotes` = 262 |
 | 65, 69 | non-citizen leases capped at 99 years; tree cover at ten per cent | `grantedLease`, `treeCoverFloor` |
+| 10, 24, 43, 68 | four value clusters and three binding occasions; six economic rights; five limitation factors, three conditions, six rights limitable in the services; seven land-law matters, with the acreages delegated | `valueClusters` = 4, `economicSocialRights` = 6, `limitationFactors` = 5, `mayLimitInService 43`, `landLegislationItems` = 7, `landHoldingAcreages` = `delegated` |
 | 77(3) | at most two concurrent remunerative positions | `concurrentPositions` = 2 |
 | 83, 85, 88 | voter bars, independent candidates, Commission cooling | `voterBarYears`, `independentQuietMonths`, `commissionCoolingYears` |
 | 99, 102, 103, 105 | candidate bars, 6-month wartime extensions, absence, 6-month petition | `wartimeLimitMonths` = 12, `absenceSittings` = 8, `petitionMonths` = 6 |
@@ -119,10 +122,13 @@ Article 163: Supreme Court 7 judges, quorum 5; Court of Appeal at least 12
 Article 167: retire at 70, elect at 65; Chief Justice at most 10 years
 Article 165: a substantial question of law goes to 3 or more judges, always an odd number
 Article 65: non-citizen leases capped at 99 years; a 150-year grant becomes 99
+Article 68: 7 land laws; the acreages are delegated, not stated
 Article 69: tree cover at 10 per cent; 10000 of 100,000 square kilometres
 Article 49: appear within 24 hours, or the end of the next court day
 Article 54: 5 per cent aim; 5 of 100 members, 2 of 40
 Article 58: 14 days, extendable 2 months at a time; first extension 233 votes, later ones 262
+Article 43: 6 economic and social rights
+Article 24: 5 factors, 3 conditions; 6 rights limitable in the services
 Fifth Schedule: 49 items, longest 60 months; 12m x16, 18m x5, 24m x9, 36m x4, 48m x8, 60m x7
 Latest deadline after the once-only year: 72 months
 Sixth Schedule: implementation commission 9 members for 5 years
@@ -145,7 +151,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-294 such theorems for the articles and 49 for the Fifth Schedule's rows: 343 in
+332 such theorems for the articles and 49 for the Fifth Schedule's rows: 381 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -303,10 +309,23 @@ verbatim.
 - The word-list audits are curated lists, not proofs: they can miss a figure
   phrased in words not listed, and they read body slices rather than the
   extractor's anchors. A supplemental vocabulary (quorum, limit, minimum and
-  maximum, quota, ratio, proportion, generations) produced thirteen hits in
-  nine of the 167 articles; the only threshold is 68(2)'s delegation of
-  "minimum and maximum land holding acreages" to legislation, and 120's
-  "Quorum" is the swallowed heading of modelled 121.
+  maximum, quota, ratio, proportion, generations) produced eight hits in seven
+  of the 163 unmodelled articles: 22's and 40's "limit", 42's and 201's
+  "generations", 76's title, 90's "in proportion", and 120's "Quorum", which is
+  the swallowed heading of modelled 121. The one threshold the wider pass found,
+  68(2)'s delegated acreages, is now modelled.
+- Articles 10, 24, 43 and 68 are modelled for their enumerations, not their
+  content. 10 counts three binding occasions and four value clusters; 43 counts
+  six economic and social rights; 24 counts five limitation factors, three
+  conditions and the six rights limitable in the services; 68 counts seven
+  land-law matters. The text never prints these numbers — they come from the
+  letters (a)-(f) — so they are recorded as derived structure, and 10(2)'s
+  "include" means its four clusters are an open list.
+- A figure the Constitution hands to legislation is a `Figure`, not a `Nat`
+  (`Kenya/Structure.lean`): 68(2)(c)(i)'s acreages are `delegated`, and the
+  theorem `the_acreages_are_delegated` says the value is `none`. A duty with no
+  figure is not represented at all; there is nothing to prove, and the chapter
+  docstrings name what is left out.
 
 ## Build
 
@@ -334,9 +353,11 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             343 quotation theorems
+                             381 quotation theorems
+  Kenya/Structure.lean       stated versus delegated figures; a delegated
+                             figure carries no value, 2 theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
-                             33 theorems
+                             35 theorems
   Kenya/Amendment.lean       Articles 255-257: referendum, parliamentary and
                              popular amendment, 13 theorems
   Kenya/Boundaries.lean      Article 89: 290 seats, review gaps, margins, quota,
@@ -363,20 +384,22 @@ constitution/
                              financial year, 9 theorems
   Kenya/Judiciary.lean       Articles 163-171: the courts, judge removal and the
                              JSC, 32 theorems
-  Kenya/Land.lean            Articles 65 and 69: the 99-year lease and tree
-                             cover, 5 theorems
+  Kenya/Land.lean            Articles 65, 68 and 69: the 99-year lease, the
+                             delegated acreages and tree cover, 7 theorems
   Kenya/Removal.lean         Articles 144-145: thresholds, tribunal, clocks,
                              25 theorems
   Kenya/Representation.lean  Articles 83-127: candidacy, majorities, clocks,
                              19 theorems
-  Kenya/Rights.lean          Articles 49, 54 and 58: appearance, disability and
-                             emergency, 13 theorems
+  Kenya/Rights.lean          Articles 24, 43, 49, 54 and 58: limitation,
+                             economic rights, appearance, disability and
+                             emergency, 19 theorems
   Kenya/Schedule.lean        Fifth Schedule counts and the 261 clock,
                              21 theorems
   Kenya/Transition.lean      Sixth Schedule: the transitional clocks and the
                              converted lease, 13 theorems
   tools/extract.py           PDF -> Source.lean, with the SHA-256 pin
   tools/articles.py          all 264 articles, the 154 TOC fix, coverage
+  tools/citemap.py           the reference edges, cycles and a write order
 ```
 
 ## Design note

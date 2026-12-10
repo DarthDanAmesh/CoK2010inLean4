@@ -254,6 +254,20 @@ def nationalElectionCycleYears : Nat := 5
 theorem the_general_election_is_five_yearly :
     nationalElectionCycleYears = 5 := by decide
 
+/-! ## Article 10: how many occasions and clusters the values have -/
+
+/-- 10(1)(a)-(c): the three occasions on which the values bind — applying or
+interpreting the Constitution, making law, or making policy. -/
+def valueBindingOccasions : Nat := 3
+
+/-- 10(2)(a)-(d): four clusters. The clause says "include", so four is what the
+letters enumerate, not a closed list of values. -/
+def valueClusters : Nat := 4
+
+theorem three_binding_occasions : valueBindingOccasions = 3 := by decide
+
+theorem four_value_clusters : valueClusters = 4 := by decide
+
 /-! ## A report a person can read -/
 
 #eval s!"National Assembly: {na.members} members, one gender at most {cap na.members}, at least {na.members - cap na.members}"
