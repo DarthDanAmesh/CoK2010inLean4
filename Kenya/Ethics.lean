@@ -4,14 +4,16 @@ import Kenya.Constitution
 # Chapter Six: leadership and integrity
 
 77(3) states the only cardinal figure: a retired State officer on a public
-pension may hold at most two concurrent remunerative positions. 75(1) lists
-three conflicts a State officer must avoid; 76(2) lists two financial
-prohibitions on a serving officer; 78(3) two exemptions from the citizenship
-bar; and 80 four matters the leadership legislation must cover. The chapter's
-other articles are duties and codes, not arithmetic.
+pension may hold at most two concurrent remunerative positions. 73(1)(a)(i)-(iv)
+gives four qualities of the public trust and 73(2)(a)-(e) five guiding
+principles of leadership; 75(1) lists three conflicts a State officer must
+avoid; 76(2) lists two financial prohibitions on a serving officer; 78(3) two
+exemptions from the citizenship bar; and 80 four matters the leadership
+legislation must cover. 74's oath and 79's ethics commission state duties, not
+numbers, and are quoted only.
 
-What is not modelled: the code of conduct, the oath in the Third Schedule, and
-the legislation Articles 79 and 80 contemplate.
+What is not modelled: the code of conduct, the oath's form in the Third
+Schedule, and the work of the commission Article 79 contemplates.
 -/
 
 namespace Kenya
@@ -54,6 +56,19 @@ def leadershipLegislationItems : Nat := 4
 theorem four_leadership_legislation_items : leadershipLegislationItems = 4 := by
   decide
 
+/-! ## Article 73: the public trust and its principles -/
+
+/-- 73(1)(a)(i)-(iv): four qualities of the authority's exercise. -/
+def trustQualities : Nat := 4
+
+/-- 73(2)(a)-(e): five guiding principles of leadership and integrity. -/
+def leadershipPrinciples : Nat := 5
+
+theorem four_trust_qualities : trustQualities = 4 := by decide
+
+theorem five_leadership_principles : leadershipPrinciples = 5 := by decide
+
+#eval s!"Article 73: {trustQualities} qualities of the public trust, {leadershipPrinciples} guiding principles"
 #eval s!"Article 77: a retired State officer holds at most {concurrentPositions} concurrent remunerative positions"
 #eval s!"Article 76: {officerProhibitions} financial prohibitions on a State officer"
 #eval s!"Article 78: {citizenshipExemptions} exemptions from the citizenship bar"

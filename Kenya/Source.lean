@@ -2532,6 +2532,38 @@ def art69 : Text := law!"ensuresustainableexploitationutilisationmanagementandco
 theorem art69_ten_percent :
     art69.has 188 (law!"at least ten per cent of the land area of Kenya").fold = true := by decide
 
+/-- Article 73: 931 folded characters. -/
+def art73 : Text := law!"authorityassignedtoastateofficer(a)isapublictrusttobeexercisedinamannerthat(i)isconsistentwiththepurposesandobjectsofthisconstitution(ii)demonstratesrespectforthepeople(iii)bringshonourtothenationanddignitytotheofficeand(iv)promotespublicconfidenceintheintegrityoftheofficeand(b)vestsinthestateofficertheresponsibilitytoservethepeopleratherthanthepowertorulethem(2)theguidingprinciplesofleadershipandintegrityinclude(a)selectiononthebasisofpersonalintegritycompetenceandsuitabilityorelectioninfreeandfairelections(b)objectivityandimpartialityindecisionmakingandinensuringthatdecisionsarenotinfluencedbynepotismfavouritismotherimpropermotivesorcorruptpractices(c)selflessservicebasedsolelyonthepublicinterestdemonstratedby(i)honestyintheexecutionofpublicdutiesand(ii)thedeclarationofanypersonalinterestthatmayconflictwithpublicduties(d)accountabilitytothepublicfordecisionsandactionsand(e)disciplineandcommitmentinservicetothepeople"
+
+theorem art73_consistent :
+    art73.has 78 (law!"is consistent with the purposes and objects of this Constitution").fold = true := by decide
+theorem art73_respect :
+    art73.has 137 (law!"demonstrates respect for the people").fold = true := by decide
+theorem art73_honour :
+    art73.has 173 (law!"brings honour to the nation and dignity to the office").fold = true := by decide
+theorem art73_confidence :
+    art73.has 224 (law!"promotes public confidence in the integrity of the office").fold = true := by decide
+theorem art73_serve :
+    art73.has 301 (law!"the responsibility to serve the people, rather than the power to rule them").fold = true := by decide
+theorem art73_integrity :
+    art73.has 419 (law!"selection on the basis of personal integrity, competence and suitability").fold = true := by decide
+theorem art73_objectivity :
+    art73.has 516 (law!"objectivity and impartiality in decision making").fold = true := by decide
+theorem art73_selfless :
+    art73.has 662 (law!"selfless service based solely on the public interest").fold = true := by decide
+theorem art73_accountability :
+    art73.has 835 (law!"accountability to the public for decisions and actions").fold = true := by decide
+theorem art73_discipline :
+    art73.has 888 (law!"discipline and commitment in service to the people").fold = true := by decide
+
+/-- Article 74: 210 folded characters. -/
+def art74 : Text := law!"beforeassumingastateofficeactinginastateofficeorperforminganyfunctionsofastateofficeapersonshalltakeandsubscribetheoathoraffirmationofofficeinthemannerandformprescribedbythethirdscheduleorunderanactofparliament"
+
+theorem art74_oath :
+    art74.has 91 (law!"shall take and subscribe the oath or affirmation of office").fold = true := by decide
+theorem art74_third_schedule :
+    art74.has 140 (law!"in the manner and form prescribed by the Third Schedule or under an Act of Parliament").fold = true := by decide
+
 /-- Article 75: 678 folded characters. -/
 def art75 : Text := law!"astateofficershallbehavewhetherinpublicandofficiallifeinprivatelifeorinassociationwithotherpersonsinamannerthatavoids(a)anyconflictbetweenpersonalinterestsandpublicorofficialduties(b)compromisinganypublicorofficialinterestinfavourofapersonalinterestor(c)demeaningtheofficetheofficerholds(2)apersonwhocontravenesclause(1)orarticle7677or78(2)(a)shallbesubjecttotheapplicabledisciplinaryprocedurefortherelevantofficeand(b)mayinaccordancewiththedisciplinaryprocedurereferredtoinparagraph(a)bedismissedorotherwiseremovedfromoffice(3)apersonwhohasbeendismissedorotherwiseremovedfromofficeforacontraventionoftheprovisionsspecifiedinclause(2)isdisqualifiedfromholdinganyotherstateoffice"
 
@@ -2571,6 +2603,16 @@ theorem art78_judges :
     art78.has 194 (law!"judges and members of commissions").fold = true := by decide
 theorem art78_by_operation :
     art78.has 247 (law!"made a citizen of another country by operation of that country").fold = true := by decide
+
+/-- Article 79: 234 folded characters. -/
+def art79 : Text := law!"parliamentshallenactlegislationtoestablishanindependentethicsandanticorruptioncommissionwhichshallbeandhavethestatusandpowersofacommissionunderchapterfifteenforpurposesofensuringcompliancewithandenforcementoftheprovisionsofthischapter"
+
+theorem art79_commission :
+    art79.has 42 (law!"an independent ethics and anti-corruption commission").fold = true := by decide
+theorem art79_status :
+    art79.has 93 (law!"shall be and have the status and powers of a commission under Chapter Fifteen").fold = true := by decide
+theorem art79_compliance :
+    art79.has 170 (law!"ensuring compliance with, and enforcement of, the provisions of this Chapter").fold = true := by decide
 
 /-- Article 80: 434 folded characters. -/
 def art80 : Text := law!"establishingproceduresandmechanismsfortheeffectiveadministrationofthischapter(b)prescribingthepenaltiesinadditiontothepenaltiesreferredtoinarticle75thatmaybeimposedforacontraventionofthischapter(c)providingfortheapplicationofthischapterwiththenecessarymodificationstopublicofficersand(d)makinganyotherprovisionnecessaryforensuringthepromotionoftheprinciplesofleadershipandintegrityreferredtointhischapterandtheenforcementofthischapter"

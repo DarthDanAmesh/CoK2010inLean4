@@ -9,7 +9,7 @@ The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
 text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
 The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
 it is not used here. `tools/articles.py` lists all 264 articles and marks the
-241 the model covers and the 23 it does not; it fails unless the table of
+244 the model covers and the 20 it does not; it fails unless the table of
 contents and the body headers both yield Articles 1 to 264. `tools/citemap.py`
 prints the reference edges among the unmodelled articles, any cycles, and a
 write order that puts dependencies first.
@@ -56,7 +56,7 @@ write order that puts dependencies first.
 | 174, 181, 185, 186, 189–191, 195, 196 | nine objects of devolution; four removal grounds; two plan objects; four allocation rules; three duties between governments; two intervention grounds and four requirements; two prevalence routes and three conditions; three summons powers; two participation duties | `devolutionObjects` = 9, `governorRemovalGrounds` = 4, `countyPlanObjects` = 2, `functionAllocationRules` = 4, `intergovernmentalDuties` = 3, `interventionGrounds` = 2, `interventionRequirements` = 4, `prevalenceRoutes` = 2, `prevalenceConditions` = 3, `summonsPowers` = 3, `participationDuties` = 2 |
 | 176, 178, 183, 187 | two parts of a county government; two presiding options; four executive-committee functions; two transfer conditions and two arrangements | `countyGovernmentComponents` = 2, `presidingOptions` = 2, `executiveCommitteeFunctions` = 4, `transferConditions` = 2, `transferArrangements` = 2 |
 | 62, 63 | fourteen public-land categories, split five county, eight national and one Act-declared; four community-land categories, three kinds under (2)(d) | `publicLandCategories` = 14, `the_public_land_split`, `communityLandCategories` = 4, `communityLandHeldKinds` = 3 |
-| 75, 80 | three conflicts of interest; four matters for the leadership legislation | `conflictDuties` = 3, `leadershipLegislationItems` = 4 |
+| 73, 75, 80 | four qualities of the public trust and five guiding principles; three conflicts of interest; four matters for the leadership legislation | `trustQualities` = 4, `leadershipPrinciples` = 5, `conflictDuties` = 3, `leadershipLegislationItems` = 4 |
 | 96, 108, 109 | four Senate functions; two party leaders ranked after the Speaker; four routing rules for Bills | `senateFunctions` = 4, `partyLeaders` = 2, `precedenceRanks` = 3, `billRoutingRules` = 4 |
 | 154–156, 161 | four Secretary-to-the-Cabinet functions, one Principal Secretary per department, three Attorney-General functions, three named judicial offices | `secretaryToCabinetFunctions` = 4, `principalSecretariesPerDepartment` = 1, `attorneyGeneralFunctions` = 3, `judiciaryOffices` = 3 |
 | 232, 238–240 | nine public-service values in two spheres, three equal-opportunity groups; four principles of national security; three security organs and three partisan prohibitions; nine Council members and two deployment approvals | `publicServiceValues` = 9, `publicServiceSpheres` = 2, `equalOpportunityGroups` = 3, `securityPrinciples` = 4, `securityOrgans` = 3, `partisanProhibitions` = 3, `securityCouncilMembers` = 9, `deploymentApprovals` = 2 |
@@ -135,6 +135,7 @@ Article 179: executive committee capped at 9 of 29, 10 of 47
 Article 188: boundaries need 233 in the Assembly, 32 delegations in the Senate
 Article 180: governors and deputies serve 2 terms; elections every 5 years
 Article 194: 8 unexplained sittings vacate a county seat
+Article 73: 4 qualities of the public trust, 5 guiding principles
 Article 77: a retired State officer holds at most 2 concurrent remunerative positions
 Article 76: 2 financial prohibitions on a State officer
 Article 78: 2 exemptions from the citizenship bar
@@ -238,7 +239,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-962 such theorems for the articles and 49 for the Fifth Schedule's rows: 1011 in
+977 such theorems for the articles and 49 for the Fifth Schedule's rows: 1026 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -395,15 +396,14 @@ verbatim.
   that is why chapter names appear in the word scans.
 - The word-list audits are curated lists, not proofs: they can miss a figure
   phrased in words not listed, and they read body slices rather than the
-  extractor's anchors. Over the 23 unmodelled articles the threshold vocabulary
+  extractor's anchors. Over the 20 unmodelled articles the threshold vocabulary
   (per cent, half, quarter, two-thirds, majority) returns no hit at all. The
   supplemental vocabulary (quorum, limit, minimum and maximum, quota, ratio,
   proportion, generations) returns one, a cross-reference rather than a
   figure: 12's "the limits provided or permitted by this Constitution". The
-  numeral-and-period scan returns 7 hits in 7 of the 23, and none is a
-  cardinal figure: chapter headings caught at slice ends (3, 11, 18, 72),
-  Schedule references in the text (6's First, 74's Third), and a chapter
-  reference (79's "Chapter Fifteen"). A digit-plus-unit scan of the same 23
+  numeral-and-period scan returns 5 hits in 5 of the 20, and none is a
+  cardinal figure: chapter headings caught at slice ends (3, 11, 18, 72) and
+  a Schedule reference (6's First). A digit-plus-unit scan of the same 20
   returns nothing.
   The one threshold the wider pass found, 68(2)'s delegated acreages, is now
   modelled; 90's "in proportion" and 120's "Quorum" heading became modelled
@@ -418,7 +418,9 @@ verbatim.
 - The later enumerations are derived the same way. 22's five routes are the
   litigant in clause (1) plus 22(2)'s four; its five criteria are 22(3)(a)-(e),
   with (c) fixing the fee at nothing. 33 counts 33(1)(a)-(c) and 33(2)(a)-(d).
-  76 counts 76(2)(a)-(b), not the gift rule in 76(1). 78 counts 78(3)(a)-(b);
+  73 counts 73(1)(a)(i)-(iv) and 73(2)(a)-(e), with 73(2)(c)(i)-(ii) nested in
+  a counted item. 76 counts 76(2)(a)-(b), not the gift rule in 76(1). 78 counts
+  78(3)(a)-(b);
   the bar itself in 78(1)-(2) is not a figure. 114 counts 114(3)(a)-(e), where
   (e) is "matters incidental" and 114(4) excludes a county's own taxes. 154
   counts 154(3)(a)-(d); the appointment route in 154(2) is not counted. 155(2)
@@ -493,6 +495,10 @@ verbatim.
   like 108(1)'s two leaders: 93(1)'s two Houses, 94(6)'s four specifications and
   120(1)'s three languages. Articles 84, 104, 117, 119 and 128 state duties or
   procedures with no list and are quotation coverage only.
+- Chapter Six's 73 is the one list the chapter adds: 73(1)(a)(i)-(iv) gives
+  four qualities of exercised authority and 73(2)(a)-(e) five guiding
+  principles, with 73(2)(c)(i)-(ii) nested inside a counted item. 74's oath and
+  79's ethics commission state no number and are quoted only.
 - Chapter Nine's remaining articles are counted the same way. 131(1)(a)-(e) and
   131(2)(a)-(e) are two closed lists of five; 132 counts its four lettered
   lists and the annual-report triple nested in 132(1)(c); 143 counts the
@@ -574,7 +580,7 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             1011 quotation theorems
+                             1026 quotation theorems
   Kenya/Structure.lean       stated versus delegated figures; a delegated
                              figure carries no value, 2 theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
@@ -599,9 +605,10 @@ constitution/
                              of laws, summons, openness, 39 theorems
   Kenya/Election.lean        the presidential vote, spread, runoff and clocks,
                              18 theorems
-  Kenya/Ethics.lean          Articles 75-80: conflicts of interest, financial
+  Kenya/Ethics.lean          Articles 73-80: the public trust and its guiding
+                             principles, conflicts of interest, financial
                              probity, citizenship, concurrent positions and the
-                             leadership legislation, 6 theorems
+                             leadership legislation, 8 theorems
   Kenya/Executive.lean       Articles 129-158: the executive's principles and
                              shape, the President's authority and functions,
                              immunity, succession, temporary incumbency,
@@ -651,7 +658,7 @@ constitution/
   tools/citemap.py           the reference edges, cycles and a write order
 ```
 
-## Where the remaining 23 live
+## Where the remaining 20 live
 
 The layout is thematic, not one file per chapter. A chapter is split only where
 its articles already belong to different themes (Chapter 4's rights sit in
@@ -664,15 +671,14 @@ articles it takes.
 |---|---|---|---|
 | 1-3 | 1-8, 11-13, 16, 18 | `Constitution.lean` | Q |
 | 5 | 60, 61, 64, 66, 67, 71, 72 | `Land.lean` | E: 60, 61, 64, 67; Q: 66, 71, 72 |
-| 6 | 73, 74, 79 | `Ethics.lean` | Q |
 
 `E` means a closed list whose count is defensible; `Q` means quotation coverage
 only. `D` — a figure handed to an Act — does not occur in the remainder: every
 remaining "Parliament shall enact legislation" clause is a duty with no number,
 so `Figure.delegated` would misrepresent it. The kinds are a working
-classification from reading the clauses. Chapters Four, Seven, Eight, Nine, Ten,
-Eleven, Twelve, Thirteen, Fourteen, Fifteen, Sixteen, Seventeen and Eighteen
-are now fully covered: the readings found three "in particular"
+classification from reading the clauses. Chapters Four, Six, Seven, Eight,
+Nine, Ten, Eleven, Twelve, Thirteen, Fourteen, Fifteen, Sixteen, Seventeen and
+Eighteen are now fully covered: the readings found three "in particular"
 lists (184(1), 190(4), 200(2)) and one "including" list (189(4)) in Chapter
 Eleven, and "including" lists in 23(3), 32(2) and 21(3) of Chapter Four, all
 quoted without a count. Chapter Seven's 82-92 and Chapter Eight's 93-128 are

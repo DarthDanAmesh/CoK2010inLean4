@@ -3466,6 +3466,41 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art73",
+        "label": "Article 73",
+        "start": "Authority assigned to a State officer",
+        "end": "discipline and commitment in service to the people.",
+        "quotes": [
+            ("consistent",
+             "is consistent with the purposes and objects of this Constitution"),
+            ("respect", "demonstrates respect for the people"),
+            ("honour", "brings honour to the nation and dignity to the office"),
+            ("confidence", "promotes public confidence in the integrity of the office"),
+            ("serve",
+             "the responsibility to serve the people, rather than the power to "
+             "rule them"),
+            ("integrity",
+             "selection on the basis of personal integrity, competence and "
+             "suitability"),
+            ("objectivity", "objectivity and impartiality in decision making"),
+            ("selfless", "selfless service based solely on the public interest"),
+            ("accountability", "accountability to the public for decisions and actions"),
+            ("discipline", "discipline and commitment in service to the people"),
+        ],
+    },
+    {
+        "id": "art74",
+        "label": "Article 74",
+        "start": "Before assuming a State office",
+        "end": "prescribed by the Third Schedule or under an Act of Parliament.",
+        "quotes": [
+            ("oath", "shall take and subscribe the oath or affirmation of office"),
+            ("third_schedule",
+             "in the manner and form prescribed by the Third Schedule or under "
+             "an Act of Parliament"),
+        ],
+    },
+    {
         "id": "art75",
         "label": "Article 75",
         "start": "A State officer shall behave, whether in public and official life",
@@ -3520,6 +3555,21 @@ ARTICLES = [
             ("judges", "judges and members of commissions"),
             ("by_operation",
              "made a citizen of another country by operation of that country"),
+        ],
+    },
+    {
+        "id": "art79",
+        "label": "Article 79",
+        "start": "Parliament shall enact legislation to establish an independent ethics and anti-corruption commission",
+        "end": "the provisions of this Chapter.",
+        "quotes": [
+            ("commission", "an independent ethics and anti-corruption commission"),
+            ("status",
+             "shall be and have the status and powers of a commission under "
+             "Chapter Fifteen"),
+            ("compliance",
+             "ensuring compliance with, and enforcement of, the provisions of "
+             "this Chapter"),
         ],
     },
     {
