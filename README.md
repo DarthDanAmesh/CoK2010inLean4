@@ -4,7 +4,8 @@
 
 <sub>Each dot is an article, clockwise from 1; each thread is a citation,
 coloured by the citing chapter. [Open the interactive version](viz/citation-graph.html)
-to highlight one article's references.</sub>
+to trace an article's references, pin it, filter by chapter, or jump to an
+article by number.</sub>
 
 Lean 4 definitions of the figures the Constitution states in words, each tied
 to a quotation that Lean proves stands in the enacted text. The design follows
@@ -625,7 +626,7 @@ python tools/difftest.py
 ```
 
 Render the citation graph (writes `viz/`; the README png is a screenshot of
-`viz/citation-graph.html`):
+the interactive page, which needs no network access):
 
 ```
 python tools/citegraph.py
