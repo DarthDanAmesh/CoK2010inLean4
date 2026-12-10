@@ -8,7 +8,9 @@ in Lean, Apache-2.0).
 The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
 text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
 The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
-it is not used here.
+it is not used here. `tools/articles.py` lists all 264 articles and marks the
+97 the model covers and the 167 it does not; it fails unless the table of
+contents and the body headers both yield Articles 1 to 264.
 
 ## What is modelled
 
@@ -286,9 +288,13 @@ verbatim.
   first Tuesday.
 - Article 100 states no figure and is left unmodelled: it refers forward to an
   Act of Parliament for the promote-and-represent duty.
-- The PDF's table of contents prints Article 154 as "153", so 154 is absent from
-  the TOC even though the article is in the body. The chapter map comes from the
-  TOC (263 rows); the misprint is recorded, not corrected in the PDF.
+- Article 132(1)(b)-(c)'s "once every year", 224(1)'s annual county budget and
+  240(7)'s annual security report state recurrence without a numeral. The year
+  is 260's twelve months (`financialYearMonths`), so no new figure arises.
+- The PDF's table of contents prints Article 154 (Secretary to the Cabinet) as
+  "153", a second row numbered 153. `tools/articles.py` renumbers the duplicate
+  and prints 264 rows; Article 154 is cited by 132(1)(c). The misprint is
+  recorded, not corrected in the PDF.
 
 ## Build
 
@@ -358,6 +364,7 @@ constitution/
   Kenya/Transition.lean      Sixth Schedule: the transitional clocks and the
                              converted lease, 13 theorems
   tools/extract.py           PDF -> Source.lean, with the SHA-256 pin
+  tools/articles.py          all 264 articles, the 154 TOC fix, coverage
 ```
 
 ## Design note
