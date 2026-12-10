@@ -1,5 +1,11 @@
 # The Constitution of Kenya, 2010, as checkable arithmetic
 
+![The 264 articles as a citation graph: 130 references between them, coloured by chapter](viz/citation-graph.png)
+
+<sub>Each dot is an article, clockwise from 1; each thread is a citation,
+coloured by the citing chapter. [Open the interactive version](viz/citation-graph.html)
+to highlight one article's references.</sub>
+
 Lean 4 definitions of the figures the Constitution states in words, each tied
 to a quotation that Lean proves stands in the enacted text. The design follows
 [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan) (India's Constitution
@@ -277,6 +283,11 @@ verbatim.
   `tools/difftest.py` re-extracts with `pdftotext` and finds every quotation
   there too, so a defect would have to fool two independent text extractors;
   it does not verify the offsets, which remain PyMuPDF's.
+- The citation graph is a reading of the text, not something Lean checks. It
+  follows `Article(s) N` references and expands ranges like "109 to 113"
+  inclusively; it draws article-to-article edges only, so the Fifth and Sixth
+  Schedules' own references are out. It is a map of how the body cites itself,
+  not a claim that every citation was found.
 - Legal meaning is not modelled. The file formalises the arithmetic and the
   statutory clocks, not the doctrines courts read into the words.
 - The `amended` route in `daysToForce` is a floor, not a bound: Parliament's
@@ -613,6 +624,13 @@ Check the quotations against a second extractor (needs `pdftotext`):
 python tools/difftest.py
 ```
 
+Render the citation graph (writes `viz/`; the README png is a screenshot of
+`viz/citation-graph.html`):
+
+```
+python tools/citegraph.py
+```
+
 ## Layout
 
 ```
@@ -703,6 +721,8 @@ constitution/
   tools/citemap.py           the reference edges, cycles and a write order
   tools/scans.py             the word-list audits and the header-doubling check
   tools/difftest.py          every quotation present in a second extractor
+  tools/citegraph.py         the article citation graph -> viz/ (JSON, SVG, HTML)
+  viz/citation-graph.*       the rendered graph; the png is the README image
 ```
 
 ## How the chapters map to files

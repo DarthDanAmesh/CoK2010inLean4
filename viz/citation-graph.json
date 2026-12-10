@@ -1,0 +1,2377 @@
+{
+ "nodes": [
+  {
+   "id": 1,
+   "chapter": "Sovereignty",
+   "title": "Sovereignty of the people",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 2,
+   "chapter": "Sovereignty",
+   "title": "Supremacy of this Constitution",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 3,
+   "chapter": "Sovereignty",
+   "title": "Defence of this Constitution",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 4,
+   "chapter": "Republic",
+   "title": "Declaration of the Republic",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 5,
+   "chapter": "Republic",
+   "title": "Territory of Kenya",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 6,
+   "chapter": "Republic",
+   "title": "Devolution and access to services",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 7,
+   "chapter": "Republic",
+   "title": "National, official and other languages",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 8,
+   "chapter": "Republic",
+   "title": "State and Religion",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 9,
+   "chapter": "Republic",
+   "title": "National symbols and national days",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 10,
+   "chapter": "Republic",
+   "title": "National values and principles of governance",
+   "in": 5,
+   "out": 0
+  },
+  {
+   "id": 11,
+   "chapter": "Republic",
+   "title": "Culture",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 12,
+   "chapter": "Citizenship",
+   "title": "Entitlements of citizens",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 13,
+   "chapter": "Citizenship",
+   "title": "Retention and acquisition of citizenship",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 14,
+   "chapter": "Citizenship",
+   "title": "Citizenship by birth",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 15,
+   "chapter": "Citizenship",
+   "title": "Citizenship by registration",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 16,
+   "chapter": "Citizenship",
+   "title": "Dual citizenship",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 17,
+   "chapter": "Citizenship",
+   "title": "Revocation of citizenship",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 18,
+   "chapter": "Citizenship",
+   "title": "Legislation on citizenship",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 19,
+   "chapter": "Rights",
+   "title": "Rights and fundamental freedoms",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 20,
+   "chapter": "Rights",
+   "title": "Application of Bill of Rights",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 21,
+   "chapter": "Rights",
+   "title": "Implementation of rights and fundamental freedoms",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 22,
+   "chapter": "Rights",
+   "title": "Enforcement of Bill of Rights",
+   "in": 2,
+   "out": 0
+  },
+  {
+   "id": 23,
+   "chapter": "Rights",
+   "title": "Authority of courts to uphold and enforce the Bill of Rights",
+   "in": 0,
+   "out": 2
+  },
+  {
+   "id": 24,
+   "chapter": "Rights",
+   "title": "Limitation of rights and fundamental freedoms",
+   "in": 2,
+   "out": 6
+  },
+  {
+   "id": 25,
+   "chapter": "Rights",
+   "title": "Fundamental Rights and freedoms that may not be limited",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 26,
+   "chapter": "Rights",
+   "title": "Right to life",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 27,
+   "chapter": "Rights",
+   "title": "Equality and freedom from discrimination",
+   "in": 3,
+   "out": 0
+  },
+  {
+   "id": 28,
+   "chapter": "Rights",
+   "title": "Human dignity",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 29,
+   "chapter": "Rights",
+   "title": "Freedom and security of the person",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 30,
+   "chapter": "Rights",
+   "title": "Slavery, servitude and forced labour",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 31,
+   "chapter": "Rights",
+   "title": "Privacy",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 32,
+   "chapter": "Rights",
+   "title": "Freedom of conscience, religion, belief and opinion",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 33,
+   "chapter": "Rights",
+   "title": "Freedom of expression",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 34,
+   "chapter": "Rights",
+   "title": "Freedom of the media",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 35,
+   "chapter": "Rights",
+   "title": "Access to information",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 36,
+   "chapter": "Rights",
+   "title": "Freedom of association",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 37,
+   "chapter": "Rights",
+   "title": "Assembly, demonstration, picketing and petition",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 38,
+   "chapter": "Rights",
+   "title": "Political rights",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 39,
+   "chapter": "Rights",
+   "title": "Freedom of movement and residence",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 40,
+   "chapter": "Rights",
+   "title": "Protection of right to property",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 41,
+   "chapter": "Rights",
+   "title": "Labour relations",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 42,
+   "chapter": "Rights",
+   "title": "Environment",
+   "in": 1,
+   "out": 2
+  },
+  {
+   "id": 43,
+   "chapter": "Rights",
+   "title": "Economic and social rights",
+   "in": 3,
+   "out": 0
+  },
+  {
+   "id": 44,
+   "chapter": "Rights",
+   "title": "Language and culture",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 45,
+   "chapter": "Rights",
+   "title": "Family",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 46,
+   "chapter": "Rights",
+   "title": "Consumer rights",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 47,
+   "chapter": "Rights",
+   "title": "Fair administrative action",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 48,
+   "chapter": "Rights",
+   "title": "Access to justice",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 49,
+   "chapter": "Rights",
+   "title": "Rights of arrested persons",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 50,
+   "chapter": "Rights",
+   "title": "Fair hearing",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 51,
+   "chapter": "Rights",
+   "title": "Rights of persons detained, held in custody or imprisoned",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 52,
+   "chapter": "Rights",
+   "title": "Interpretation of this Part",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 53,
+   "chapter": "Rights",
+   "title": "Children",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 54,
+   "chapter": "Rights",
+   "title": "Persons with disabilities",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 55,
+   "chapter": "Rights",
+   "title": "Youth",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 56,
+   "chapter": "Rights",
+   "title": "Minorities and marginalised groups",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 57,
+   "chapter": "Rights",
+   "title": "Older members of society",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 58,
+   "chapter": "Rights",
+   "title": "State of emergency",
+   "in": 2,
+   "out": 0
+  },
+  {
+   "id": 59,
+   "chapter": "Rights",
+   "title": "Kenya National Human Rights and Equality Commission",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 60,
+   "chapter": "Land & Env.",
+   "title": "Principles of land policy",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 61,
+   "chapter": "Land & Env.",
+   "title": "Classification of land",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 62,
+   "chapter": "Land & Env.",
+   "title": "Public land",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 63,
+   "chapter": "Land & Env.",
+   "title": "Community land",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 64,
+   "chapter": "Land & Env.",
+   "title": "Private land",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 65,
+   "chapter": "Land & Env.",
+   "title": "Landholding by non-citizens",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 66,
+   "chapter": "Land & Env.",
+   "title": "Regulation of land use and property",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 67,
+   "chapter": "Land & Env.",
+   "title": "National Land Commission",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 68,
+   "chapter": "Land & Env.",
+   "title": "Legislation on land",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 69,
+   "chapter": "Land & Env.",
+   "title": "Obligations in respect of the environment",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 70,
+   "chapter": "Land & Env.",
+   "title": "Enforcement of environmental rights",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 71,
+   "chapter": "Land & Env.",
+   "title": "Agreements relating to natural resource",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 72,
+   "chapter": "Land & Env.",
+   "title": "Legislation relating to the environment",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 73,
+   "chapter": "Leadership",
+   "title": "Responsibilities of leadership",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 74,
+   "chapter": "Leadership",
+   "title": "Oath of office of State officers",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 75,
+   "chapter": "Leadership",
+   "title": "Conduct of State officers",
+   "in": 1,
+   "out": 3
+  },
+  {
+   "id": 76,
+   "chapter": "Leadership",
+   "title": "Financial probity of State officers",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 77,
+   "chapter": "Leadership",
+   "title": "Restriction on activities of State officers",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 78,
+   "chapter": "Leadership",
+   "title": "Citizenship and leadership",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 79,
+   "chapter": "Leadership",
+   "title": "commission",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 80,
+   "chapter": "Leadership",
+   "title": "Legislation on leadership",
+   "in": 2,
+   "out": 1
+  },
+  {
+   "id": 81,
+   "chapter": "Representation",
+   "title": "General principles for the electoral system",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 82,
+   "chapter": "Representation",
+   "title": "Legislation on elections",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 83,
+   "chapter": "Representation",
+   "title": "Registration as a voter",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 84,
+   "chapter": "Representation",
+   "title": "of conduct",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 85,
+   "chapter": "Representation",
+   "title": "Eligibility to stand as an independent candidate",
+   "in": 0,
+   "out": 2
+  },
+  {
+   "id": 86,
+   "chapter": "Representation",
+   "title": "Voting",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 87,
+   "chapter": "Representation",
+   "title": "Electoral disputes",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 88,
+   "chapter": "Representation",
+   "title": "Independent Electoral and Boundaries Commission",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 89,
+   "chapter": "Representation",
+   "title": "Delimitation of electoral units",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 90,
+   "chapter": "Representation",
+   "title": "Allocation of party list seats",
+   "in": 3,
+   "out": 2
+  },
+  {
+   "id": 91,
+   "chapter": "Representation",
+   "title": "Basic requirements for political parties",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 92,
+   "chapter": "Representation",
+   "title": "Legislation on political parties",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 93,
+   "chapter": "Legislature",
+   "title": "Establishment of Parliament",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 94,
+   "chapter": "Legislature",
+   "title": "Role of Parliament",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 95,
+   "chapter": "Legislature",
+   "title": "Role of the National Assembly",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 96,
+   "chapter": "Legislature",
+   "title": "Role of the Senate",
+   "in": 0,
+   "out": 7
+  },
+  {
+   "id": 97,
+   "chapter": "Legislature",
+   "title": "Membership of the National Assembly",
+   "in": 3,
+   "out": 1
+  },
+  {
+   "id": 98,
+   "chapter": "Legislature",
+   "title": "Membership of the Senate",
+   "in": 3,
+   "out": 1
+  },
+  {
+   "id": 99,
+   "chapter": "Legislature",
+   "title": "Parliament",
+   "in": 2,
+   "out": 0
+  },
+  {
+   "id": 100,
+   "chapter": "Legislature",
+   "title": "Promotion of representation of marginalised groups",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 101,
+   "chapter": "Legislature",
+   "title": "Election of members of Parliament",
+   "in": 1,
+   "out": 2
+  },
+  {
+   "id": 102,
+   "chapter": "Legislature",
+   "title": "Term of Parliament",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 103,
+   "chapter": "Legislature",
+   "title": "Vacation of office of member of Parliament",
+   "in": 1,
+   "out": 2
+  },
+  {
+   "id": 104,
+   "chapter": "Legislature",
+   "title": "Right of recall",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 105,
+   "chapter": "Legislature",
+   "title": "Determination of questions of membership",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 106,
+   "chapter": "Legislature",
+   "title": "Speakers and Deputy Speakers of Parliament",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 107,
+   "chapter": "Legislature",
+   "title": "Presiding in Parliament",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 108,
+   "chapter": "Legislature",
+   "title": "Party leaders",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 109,
+   "chapter": "Legislature",
+   "title": "Exercise of legislative powers",
+   "in": 1,
+   "out": 7
+  },
+  {
+   "id": 110,
+   "chapter": "Legislature",
+   "title": "Bills concerning county government",
+   "in": 2,
+   "out": 3
+  },
+  {
+   "id": 111,
+   "chapter": "Legislature",
+   "title": "Special Bills concerning county governments",
+   "in": 3,
+   "out": 0
+  },
+  {
+   "id": 112,
+   "chapter": "Legislature",
+   "title": "Ordinary Bills concerning county governments",
+   "in": 3,
+   "out": 1
+  },
+  {
+   "id": 113,
+   "chapter": "Legislature",
+   "title": "Mediation committees",
+   "in": 4,
+   "out": 0
+  },
+  {
+   "id": 114,
+   "chapter": "Legislature",
+   "title": "Money Bills",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 115,
+   "chapter": "Legislature",
+   "title": "Presidential assent and referral",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 116,
+   "chapter": "Legislature",
+   "title": "Coming into force of laws",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 117,
+   "chapter": "Legislature",
+   "title": "Powers, privileges and immunities",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 118,
+   "chapter": "Legislature",
+   "title": "Public access and participation",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 119,
+   "chapter": "Legislature",
+   "title": "Right to petition Parliament",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 120,
+   "chapter": "Legislature",
+   "title": "Official languages of Parliament",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 121,
+   "chapter": "Legislature",
+   "title": "Quorum",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 122,
+   "chapter": "Legislature",
+   "title": "Voting in Parliament",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 123,
+   "chapter": "Legislature",
+   "title": "Decisions of Senate",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 124,
+   "chapter": "Legislature",
+   "title": "Committees and Standing Orders",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 125,
+   "chapter": "Legislature",
+   "title": "Power to call for evidence",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 126,
+   "chapter": "Legislature",
+   "title": "Location of sittings of Parliament",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 127,
+   "chapter": "Legislature",
+   "title": "Parliamentary Service Commission",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 128,
+   "chapter": "Legislature",
+   "title": "Clerks and staff of Parliament",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 129,
+   "chapter": "Executive",
+   "title": "Principles of executive authority",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 130,
+   "chapter": "Executive",
+   "title": "The National Executive",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 131,
+   "chapter": "Executive",
+   "title": "Authority of the President",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 132,
+   "chapter": "Executive",
+   "title": "Functions of the President",
+   "in": 0,
+   "out": 6
+  },
+  {
+   "id": 133,
+   "chapter": "Executive",
+   "title": "Power of mercy",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 134,
+   "chapter": "Executive",
+   "title": "Exercise of presidential powers during temporary incumbency",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 135,
+   "chapter": "Executive",
+   "title": "Decisions of the President",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 136,
+   "chapter": "Executive",
+   "title": "Election of the President",
+   "in": 4,
+   "out": 1
+  },
+  {
+   "id": 137,
+   "chapter": "Executive",
+   "title": "Qualifications and disqualifications for election as President",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 138,
+   "chapter": "Executive",
+   "title": "Procedure at presidential election",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 139,
+   "chapter": "Executive",
+   "title": "Death before assuming office",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 140,
+   "chapter": "Executive",
+   "title": "Questions as to validity of presidential election",
+   "in": 2,
+   "out": 0
+  },
+  {
+   "id": 141,
+   "chapter": "Executive",
+   "title": "Assumption of office of President",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 142,
+   "chapter": "Executive",
+   "title": "Term of office of President",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 143,
+   "chapter": "Executive",
+   "title": "Protection from legal proceedings",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 144,
+   "chapter": "Executive",
+   "title": "Removal of President on grounds of incapacity",
+   "in": 3,
+   "out": 0
+  },
+  {
+   "id": 145,
+   "chapter": "Executive",
+   "title": "Removal of President by impeachment",
+   "in": 3,
+   "out": 0
+  },
+  {
+   "id": 146,
+   "chapter": "Executive",
+   "title": "Vacancy in the office of President",
+   "in": 1,
+   "out": 4
+  },
+  {
+   "id": 147,
+   "chapter": "Executive",
+   "title": "Functions of the Deputy President",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 148,
+   "chapter": "Executive",
+   "title": "Election and swearing in of Deputy President",
+   "in": 1,
+   "out": 2
+  },
+  {
+   "id": 149,
+   "chapter": "Executive",
+   "title": "Vacancy in the office of Deputy President",
+   "in": 0,
+   "out": 2
+  },
+  {
+   "id": 150,
+   "chapter": "Executive",
+   "title": "Removal of Deputy President",
+   "in": 0,
+   "out": 2
+  },
+  {
+   "id": 151,
+   "chapter": "Executive",
+   "title": "Remuneration and benefits of President and Deputy President",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 152,
+   "chapter": "Executive",
+   "title": "Cabinet",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 153,
+   "chapter": "Executive",
+   "title": "Decisions, responsibility and accountability of the Cabinet",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 154,
+   "chapter": "Executive",
+   "title": "Secretary to the Cabinet",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 155,
+   "chapter": "Executive",
+   "title": "Principal Secretaries",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 156,
+   "chapter": "Executive",
+   "title": "Attorney-General",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 157,
+   "chapter": "Executive",
+   "title": "Director of Public Prosecutions",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 158,
+   "chapter": "Executive",
+   "title": "Removal and resignation of Director of Public Prosecutions",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 159,
+   "chapter": "Judiciary",
+   "title": "Judicial authority",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 160,
+   "chapter": "Judiciary",
+   "title": "Independence of the Judiciary",
+   "in": 1,
+   "out": 2
+  },
+  {
+   "id": 161,
+   "chapter": "Judiciary",
+   "title": "Judicial offices and officers",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 162,
+   "chapter": "Judiciary",
+   "title": "System of courts",
+   "in": 2,
+   "out": 1
+  },
+  {
+   "id": 163,
+   "chapter": "Judiciary",
+   "title": "Supreme Court",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 164,
+   "chapter": "Judiciary",
+   "title": "Court of Appeal",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 165,
+   "chapter": "Judiciary",
+   "title": "High Court",
+   "in": 0,
+   "out": 3
+  },
+  {
+   "id": 166,
+   "chapter": "Judiciary",
+   "title": "judges",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 167,
+   "chapter": "Judiciary",
+   "title": "Tenure of office of the Chief Justice and other judges",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 168,
+   "chapter": "Judiciary",
+   "title": "Removal from office",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 169,
+   "chapter": "Judiciary",
+   "title": "Subordinate courts",
+   "in": 2,
+   "out": 1
+  },
+  {
+   "id": 170,
+   "chapter": "Judiciary",
+   "title": "Kadhis\u2019 Courts",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 171,
+   "chapter": "Judiciary",
+   "title": "Establishment of the Judicial Service Commission",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 172,
+   "chapter": "Judiciary",
+   "title": "Functions of the Judicial Service Commission",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 173,
+   "chapter": "Judiciary",
+   "title": "Judiciary Fund",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 174,
+   "chapter": "Devolution",
+   "title": "Objects of devolution",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 175,
+   "chapter": "Devolution",
+   "title": "Principles of devolved government",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 176,
+   "chapter": "Devolution",
+   "title": "County governments",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 177,
+   "chapter": "Devolution",
+   "title": "Membership of county assembly",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 178,
+   "chapter": "Devolution",
+   "title": "Speaker of a county assembly",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 179,
+   "chapter": "Devolution",
+   "title": "County executive committees",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 180,
+   "chapter": "Devolution",
+   "title": "Election of county governor and deputy county governor",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 181,
+   "chapter": "Devolution",
+   "title": "Removal of a county governor",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 182,
+   "chapter": "Devolution",
+   "title": "Vacancy in the office of county governor",
+   "in": 1,
+   "out": 1
+  },
+  {
+   "id": 183,
+   "chapter": "Devolution",
+   "title": "Functions of county executive committees",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 184,
+   "chapter": "Devolution",
+   "title": "Urban areas and cities",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 185,
+   "chapter": "Devolution",
+   "title": "Legislative authority of county assemblies",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 186,
+   "chapter": "Devolution",
+   "title": "governments",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 187,
+   "chapter": "Devolution",
+   "title": "Transfer of functions and powers between levels of government",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 188,
+   "chapter": "Devolution",
+   "title": "Boundaries of counties",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 189,
+   "chapter": "Devolution",
+   "title": "Cooperation between national and county governments",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 190,
+   "chapter": "Devolution",
+   "title": "Support for county governments",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 191,
+   "chapter": "Devolution",
+   "title": "Conflict of laws",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 192,
+   "chapter": "Devolution",
+   "title": "Suspension of a county government",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 193,
+   "chapter": "Devolution",
+   "title": "Qualifications for election as member of county assembly",
+   "in": 2,
+   "out": 0
+  },
+  {
+   "id": 194,
+   "chapter": "Devolution",
+   "title": "Vacation of office of member of county assembly",
+   "in": 0,
+   "out": 2
+  },
+  {
+   "id": 195,
+   "chapter": "Devolution",
+   "title": "County assembly power to summon witnesses",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 196,
+   "chapter": "Devolution",
+   "title": "immunities",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 197,
+   "chapter": "Devolution",
+   "title": "County assembly gender balance and diversity",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 198,
+   "chapter": "Devolution",
+   "title": "County government during transition",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 199,
+   "chapter": "Devolution",
+   "title": "Publication of county legislation",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 200,
+   "chapter": "Devolution",
+   "title": "Legislation on Chapter",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 201,
+   "chapter": "Public Finance",
+   "title": "Principles of public finance",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 202,
+   "chapter": "Public Finance",
+   "title": "Equitable sharing of national revenue",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 203,
+   "chapter": "Public Finance",
+   "title": "Equitable share and other financial laws",
+   "in": 3,
+   "out": 1
+  },
+  {
+   "id": 204,
+   "chapter": "Public Finance",
+   "title": "Equalisation Fund",
+   "in": 2,
+   "out": 0
+  },
+  {
+   "id": 205,
+   "chapter": "Public Finance",
+   "title": "Consultation on financial legislation affecting counties",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 206,
+   "chapter": "Public Finance",
+   "title": "Consolidated Fund and other public funds",
+   "in": 1,
+   "out": 2
+  },
+  {
+   "id": 207,
+   "chapter": "Public Finance",
+   "title": "Revenue Funds for county governments",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 208,
+   "chapter": "Public Finance",
+   "title": "Contingencies Fund",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 209,
+   "chapter": "Public Finance",
+   "title": "Power to impose taxes and charges",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 210,
+   "chapter": "Public Finance",
+   "title": "Imposition of tax",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 211,
+   "chapter": "Public Finance",
+   "title": "Borrowing by national government",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 212,
+   "chapter": "Public Finance",
+   "title": "Borrowing by counties",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 213,
+   "chapter": "Public Finance",
+   "title": "Loan guarantees by national government",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 214,
+   "chapter": "Public Finance",
+   "title": "Public debt",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 215,
+   "chapter": "Public Finance",
+   "title": "Commission on Revenue Allocation",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 216,
+   "chapter": "Public Finance",
+   "title": "Functions of the Commission on Revenue Allocation",
+   "in": 0,
+   "out": 2
+  },
+  {
+   "id": 217,
+   "chapter": "Public Finance",
+   "title": "Division of revenue",
+   "in": 2,
+   "out": 2
+  },
+  {
+   "id": 218,
+   "chapter": "Public Finance",
+   "title": "Annual Division and Allocation of Revenue Bills",
+   "in": 3,
+   "out": 2
+  },
+  {
+   "id": 219,
+   "chapter": "Public Finance",
+   "title": "Transfer of equitable share",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 220,
+   "chapter": "Public Finance",
+   "title": "Form, content and timing of budgets",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 221,
+   "chapter": "Public Finance",
+   "title": "Budget estimates and annual Appropriation Bill",
+   "in": 0,
+   "out": 2
+  },
+  {
+   "id": 222,
+   "chapter": "Public Finance",
+   "title": "Expenditure before annual budget is passed",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 223,
+   "chapter": "Public Finance",
+   "title": "Supplementary appropriation",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 224,
+   "chapter": "Public Finance",
+   "title": "County appropriation Bills",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 225,
+   "chapter": "Public Finance",
+   "title": "Financial control",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 226,
+   "chapter": "Public Finance",
+   "title": "Accounts and audit of public entities",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 227,
+   "chapter": "Public Finance",
+   "title": "Procurement of public goods and services",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 228,
+   "chapter": "Public Finance",
+   "title": "Controller of Budget",
+   "in": 0,
+   "out": 4
+  },
+  {
+   "id": 229,
+   "chapter": "Public Finance",
+   "title": "Auditor-General",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 230,
+   "chapter": "Public Finance",
+   "title": "Salaries and Remuneration Commission",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 231,
+   "chapter": "Public Finance",
+   "title": "Central Bank of Kenya",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 232,
+   "chapter": "Public Service",
+   "title": "Values and principles of public service",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 233,
+   "chapter": "Public Service",
+   "title": "The Public Service Commission",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 234,
+   "chapter": "Public Service",
+   "title": "Functions and powers of the Public Service Commission",
+   "in": 0,
+   "out": 2
+  },
+  {
+   "id": 235,
+   "chapter": "Public Service",
+   "title": "Staffing of county governments",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 236,
+   "chapter": "Public Service",
+   "title": "Protection of public officers",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 237,
+   "chapter": "Public Service",
+   "title": "Teachers Service Commission",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 238,
+   "chapter": "Security",
+   "title": "Principles of national security",
+   "in": 1,
+   "out": 0
+  },
+  {
+   "id": 239,
+   "chapter": "Security",
+   "title": "National security organs",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 240,
+   "chapter": "Security",
+   "title": "Establishment of the National Security Council",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 241,
+   "chapter": "Security",
+   "title": "Establishment of Defence Forces and Defence Council",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 242,
+   "chapter": "Security",
+   "title": "Establishment of National Intelligence Service",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 243,
+   "chapter": "Security",
+   "title": "Establishment of the National Police Service",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 244,
+   "chapter": "Security",
+   "title": "Objects and functions of the National Police Service",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 245,
+   "chapter": "Security",
+   "title": "Command of the National Police Service",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 246,
+   "chapter": "Security",
+   "title": "National Police Service Commission",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 247,
+   "chapter": "Security",
+   "title": "Other police services",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 248,
+   "chapter": "Commissions",
+   "title": "Application of Chapter",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 249,
+   "chapter": "Commissions",
+   "title": "offices",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 250,
+   "chapter": "Commissions",
+   "title": "Composition, appointment and terms of office",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 251,
+   "chapter": "Commissions",
+   "title": "Removal from office",
+   "in": 2,
+   "out": 0
+  },
+  {
+   "id": 252,
+   "chapter": "Commissions",
+   "title": "General functions and powers",
+   "in": 0,
+   "out": 1
+  },
+  {
+   "id": 253,
+   "chapter": "Commissions",
+   "title": "Incorporation of commissions and independent offices",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 254,
+   "chapter": "Commissions",
+   "title": "Reporting by commissions and independent offices",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 255,
+   "chapter": "Amendment",
+   "title": "Amendment of this Constitution",
+   "in": 2,
+   "out": 3
+  },
+  {
+   "id": 256,
+   "chapter": "Amendment",
+   "title": "Amendment by parliamentary initiative",
+   "in": 2,
+   "out": 1
+  },
+  {
+   "id": 257,
+   "chapter": "Amendment",
+   "title": "Amendment by popular initiative",
+   "in": 1,
+   "out": 2
+  },
+  {
+   "id": 258,
+   "chapter": "General",
+   "title": "Enforcement of this Constitution",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 259,
+   "chapter": "General",
+   "title": "Construing this Constitution",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 260,
+   "chapter": "General",
+   "title": "Interpretation",
+   "in": 0,
+   "out": 2
+  },
+  {
+   "id": 261,
+   "chapter": "Transitional",
+   "title": "Consequential legislation",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 262,
+   "chapter": "Transitional",
+   "title": "Transitional and consequential provisions",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 263,
+   "chapter": "Transitional",
+   "title": "Effective Date",
+   "in": 0,
+   "out": 0
+  },
+  {
+   "id": 264,
+   "chapter": "Transitional",
+   "title": "Repeal of previous constitution",
+   "in": 0,
+   "out": 0
+  }
+ ],
+ "edges": [
+  {
+   "source": 4,
+   "target": 10
+  },
+  {
+   "source": 12,
+   "target": 24
+  },
+  {
+   "source": 17,
+   "target": 14
+  },
+  {
+   "source": 20,
+   "target": 43
+  },
+  {
+   "source": 21,
+   "target": 43
+  },
+  {
+   "source": 23,
+   "target": 22
+  },
+  {
+   "source": 23,
+   "target": 24
+  },
+  {
+   "source": 24,
+   "target": 31
+  },
+  {
+   "source": 24,
+   "target": 36
+  },
+  {
+   "source": 24,
+   "target": 37
+  },
+  {
+   "source": 24,
+   "target": 41
+  },
+  {
+   "source": 24,
+   "target": 43
+  },
+  {
+   "source": 24,
+   "target": 49
+  },
+  {
+   "source": 29,
+   "target": 58
+  },
+  {
+   "source": 33,
+   "target": 27
+  },
+  {
+   "source": 34,
+   "target": 33
+  },
+  {
+   "source": 40,
+   "target": 27
+  },
+  {
+   "source": 42,
+   "target": 69
+  },
+  {
+   "source": 42,
+   "target": 70
+  },
+  {
+   "source": 62,
+   "target": 63
+  },
+  {
+   "source": 63,
+   "target": 62
+  },
+  {
+   "source": 68,
+   "target": 60
+  },
+  {
+   "source": 70,
+   "target": 42
+  },
+  {
+   "source": 75,
+   "target": 76
+  },
+  {
+   "source": 75,
+   "target": 77
+  },
+  {
+   "source": 75,
+   "target": 78
+  },
+  {
+   "source": 80,
+   "target": 75
+  },
+  {
+   "source": 81,
+   "target": 38
+  },
+  {
+   "source": 85,
+   "target": 99
+  },
+  {
+   "source": 85,
+   "target": 193
+  },
+  {
+   "source": 88,
+   "target": 82
+  },
+  {
+   "source": 89,
+   "target": 97
+  },
+  {
+   "source": 90,
+   "target": 97
+  },
+  {
+   "source": 90,
+   "target": 98
+  },
+  {
+   "source": 96,
+   "target": 109
+  },
+  {
+   "source": 96,
+   "target": 110
+  },
+  {
+   "source": 96,
+   "target": 111
+  },
+  {
+   "source": 96,
+   "target": 112
+  },
+  {
+   "source": 96,
+   "target": 113
+  },
+  {
+   "source": 96,
+   "target": 145
+  },
+  {
+   "source": 96,
+   "target": 217
+  },
+  {
+   "source": 97,
+   "target": 90
+  },
+  {
+   "source": 98,
+   "target": 90
+  },
+  {
+   "source": 101,
+   "target": 97
+  },
+  {
+   "source": 101,
+   "target": 98
+  },
+  {
+   "source": 103,
+   "target": 80
+  },
+  {
+   "source": 103,
+   "target": 99
+  },
+  {
+   "source": 106,
+   "target": 103
+  },
+  {
+   "source": 109,
+   "target": 110
+  },
+  {
+   "source": 109,
+   "target": 111
+  },
+  {
+   "source": 109,
+   "target": 112
+  },
+  {
+   "source": 109,
+   "target": 113
+  },
+  {
+   "source": 109,
+   "target": 114
+  },
+  {
+   "source": 109,
+   "target": 122
+  },
+  {
+   "source": 109,
+   "target": 123
+  },
+  {
+   "source": 110,
+   "target": 111
+  },
+  {
+   "source": 110,
+   "target": 112
+  },
+  {
+   "source": 110,
+   "target": 218
+  },
+  {
+   "source": 112,
+   "target": 113
+  },
+  {
+   "source": 114,
+   "target": 218
+  },
+  {
+   "source": 123,
+   "target": 98
+  },
+  {
+   "source": 132,
+   "target": 10
+  },
+  {
+   "source": 132,
+   "target": 58
+  },
+  {
+   "source": 132,
+   "target": 152
+  },
+  {
+   "source": 132,
+   "target": 154
+  },
+  {
+   "source": 132,
+   "target": 155
+  },
+  {
+   "source": 132,
+   "target": 156
+  },
+  {
+   "source": 134,
+   "target": 147
+  },
+  {
+   "source": 136,
+   "target": 146
+  },
+  {
+   "source": 138,
+   "target": 101
+  },
+  {
+   "source": 141,
+   "target": 140
+  },
+  {
+   "source": 142,
+   "target": 136
+  },
+  {
+   "source": 146,
+   "target": 136
+  },
+  {
+   "source": 146,
+   "target": 142
+  },
+  {
+   "source": 146,
+   "target": 144
+  },
+  {
+   "source": 146,
+   "target": 145
+  },
+  {
+   "source": 147,
+   "target": 134
+  },
+  {
+   "source": 148,
+   "target": 136
+  },
+  {
+   "source": 148,
+   "target": 137
+  },
+  {
+   "source": 149,
+   "target": 136
+  },
+  {
+   "source": 149,
+   "target": 148
+  },
+  {
+   "source": 150,
+   "target": 144
+  },
+  {
+   "source": 150,
+   "target": 145
+  },
+  {
+   "source": 160,
+   "target": 161
+  },
+  {
+   "source": 160,
+   "target": 168
+  },
+  {
+   "source": 162,
+   "target": 169
+  },
+  {
+   "source": 163,
+   "target": 140
+  },
+  {
+   "source": 165,
+   "target": 144
+  },
+  {
+   "source": 165,
+   "target": 162
+  },
+  {
+   "source": 165,
+   "target": 191
+  },
+  {
+   "source": 167,
+   "target": 166
+  },
+  {
+   "source": 168,
+   "target": 160
+  },
+  {
+   "source": 169,
+   "target": 162
+  },
+  {
+   "source": 177,
+   "target": 90
+  },
+  {
+   "source": 180,
+   "target": 182
+  },
+  {
+   "source": 182,
+   "target": 180
+  },
+  {
+   "source": 194,
+   "target": 80
+  },
+  {
+   "source": 194,
+   "target": 193
+  },
+  {
+   "source": 203,
+   "target": 202
+  },
+  {
+   "source": 206,
+   "target": 222
+  },
+  {
+   "source": 206,
+   "target": 223
+  },
+  {
+   "source": 216,
+   "target": 203
+  },
+  {
+   "source": 216,
+   "target": 204
+  },
+  {
+   "source": 217,
+   "target": 113
+  },
+  {
+   "source": 217,
+   "target": 203
+  },
+  {
+   "source": 218,
+   "target": 203
+  },
+  {
+   "source": 218,
+   "target": 217
+  },
+  {
+   "source": 219,
+   "target": 225
+  },
+  {
+   "source": 221,
+   "target": 127
+  },
+  {
+   "source": 221,
+   "target": 173
+  },
+  {
+   "source": 224,
+   "target": 218
+  },
+  {
+   "source": 228,
+   "target": 204
+  },
+  {
+   "source": 228,
+   "target": 206
+  },
+  {
+   "source": 228,
+   "target": 207
+  },
+  {
+   "source": 228,
+   "target": 251
+  },
+  {
+   "source": 229,
+   "target": 251
+  },
+  {
+   "source": 234,
+   "target": 10
+  },
+  {
+   "source": 234,
+   "target": 232
+  },
+  {
+   "source": 239,
+   "target": 238
+  },
+  {
+   "source": 245,
+   "target": 157
+  },
+  {
+   "source": 250,
+   "target": 10
+  },
+  {
+   "source": 252,
+   "target": 22
+  },
+  {
+   "source": 255,
+   "target": 10
+  },
+  {
+   "source": 255,
+   "target": 256
+  },
+  {
+   "source": 255,
+   "target": 257
+  },
+  {
+   "source": 256,
+   "target": 255
+  },
+  {
+   "source": 257,
+   "target": 255
+  },
+  {
+   "source": 257,
+   "target": 256
+  },
+  {
+   "source": 260,
+   "target": 27
+  },
+  {
+   "source": 260,
+   "target": 169
+  }
+ ],
+ "cited": 83,
+ "isolated": 143,
+ "sources": 75
+}
