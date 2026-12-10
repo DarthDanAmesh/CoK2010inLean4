@@ -1,12 +1,18 @@
 import Kenya.Constitution
 
 /-!
-# Article 168: removal of a superior court judge
+# Chapter Ten: the courts and the Judicial Service Commission
 
-A fourteen-day suspension, a seven-member tribunal in either of its two shapes,
-an appeal lodged within ten days, and the President acting on the later of the
-appeal deadline and the end of any appeal actually taken. `Kenya.Source` proves
-each figure stands in the text; this file checks the arithmetic.
+Article 168: a fourteen-day suspension, a seven-member tribunal in either of its
+two shapes, an appeal lodged within ten days, and the President acting on the
+later of the appeal deadline and the end of any appeal actually taken.
+Article 163: a seven-judge Supreme Court with a five-judge quorum. Article 164: a
+Court of Appeal of at least twelve. Article 166: fifteen years' experience for
+the Supreme Court, ten for the Court of Appeal and the High Court. Article 167:
+retirement at seventy, election at sixty-five, a ten-year Chief Justiceship.
+Article 170: three Kadhis besides the Chief Kadhi. Article 171: fifteen-year
+advocates and two five-year terms on the Commission. `Kenya.Source` proves each
+figure stands in the text; this file checks the arithmetic.
 
 What is not modelled: the grounds in 168(1) and the petition route in
 168(2)-(4), the three-year cooling-off period for tribunal members in
@@ -91,7 +97,92 @@ theorem a_quick_appeal_does_not_advance_the_day :
 theorem a_slow_appeal_moves_the_day :
     actDay 100 (some 130) = 130 := by decide
 
+/-! ## Article 163: the Supreme Court -/
+
+/-- 163(1)(c): besides the Chief Justice and the Deputy Chief Justice. -/
+def supremeOtherJudges : Nat := 5
+
+/-- 163(1): the Chief Justice, the Deputy Chief Justice and five other judges. -/
+def supremeCourtSize : Nat := 2 + supremeOtherJudges
+
+/-- 163(2): five judges make the Court properly constituted. -/
+def supremeQuorum : Nat := 5
+
+theorem supreme_court_is_seven : supremeCourtSize = 7 := by decide
+
+theorem supreme_quorum : supremeQuorum = 5 := by decide
+
+/-- A five-judge quorum is a majority of the seven-judge court. -/
+theorem quorum_is_a_majority : 2 * supremeQuorum > supremeCourtSize := by decide
+
+/-! ## Article 164: the Court of Appeal -/
+
+/-- 164(1)(a): not fewer than twelve judges. -/
+def appealJudgesFloor : Nat := 12
+
+theorem appeal_judges_floor : appealJudgesFloor = 12 := by decide
+
+/-! ## Article 166: experience for appointment -/
+
+/-- 166(3): fifteen years for the Supreme Court. -/
+def supremeExperienceYears : Nat := 15
+
+/-- 166(4): ten years for the Court of Appeal. -/
+def appellateExperienceYears : Nat := 10
+
+/-- 166(5): ten years for the High Court. -/
+def highCourtExperienceYears : Nat := 10
+
+theorem supreme_five_years_more :
+    supremeExperienceYears = appellateExperienceYears + 5 := by decide
+
+theorem both_superior_courts_ask_ten :
+    appellateExperienceYears = highCourtExperienceYears := by decide
+
+/-! ## Article 167: retirement -/
+
+/-- 167(1): a judge retires at seventy. -/
+def retirementAge : Nat := 70
+
+/-- 167(1): a judge may elect to retire from sixty-five. -/
+def earlyRetirementAge : Nat := 65
+
+/-- 167(2): the Chief Justice serves at most ten years. -/
+def chiefJusticeTermYears : Nat := 10
+
+theorem retirement_ages : retirementAge = 70 ∧ earlyRetirementAge = 65 := by decide
+
+theorem chief_justice_term : chiefJusticeTermYears = 10 := by decide
+
+/-- The election window opens five years before compulsory retirement. -/
+theorem early_window : retirementAge - earlyRetirementAge = 5 := by decide
+
+/-! ## Article 170: the Kadhi's courts -/
+
+/-- 170(1): at least three Kadhis besides the Chief Kadhi. -/
+def kadhiFloor : Nat := 3
+
+theorem kadhi_floor : kadhiFloor = 3 := by decide
+
+/-! ## Article 171: the Judicial Service Commission -/
+
+/-- 171(2)(f): each elected advocate has fifteen years' experience. -/
+def jscAdvocateExperienceYears : Nat := 15
+
+/-- 171(4): a term of five years. -/
+def jscTermYears : Nat := 5
+
+/-- 171(4): eligible for one further term. -/
+def jscTerms : Nat := 2
+
+theorem jsc_term_is_five : jscTermYears = 5 := by decide
+
+/-- The longest continuous service is two five-year terms. -/
+theorem jsc_max_service : jscTermYears * jscTerms = 10 := by decide
+
 #eval s!"Article 168: tribunal {chiefJusticeTribunal} members either way; suspend within {suspensionDays} days, appeal within {appealWindowDays}"
 #eval s!"Article 168: act on the later of the deadline and any appeal, never before day {appealWindowDays}; suspended pay is one half"
+#eval s!"Article 163: Supreme Court {supremeCourtSize} judges, quorum {supremeQuorum}; Court of Appeal at least {appealJudgesFloor}"
+#eval s!"Article 167: retire at {retirementAge}, elect at {earlyRetirementAge}; Chief Justice at most {chiefJusticeTermYears} years"
 
 end Kenya
