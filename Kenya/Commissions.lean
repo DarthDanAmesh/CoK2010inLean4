@@ -9,12 +9,16 @@ Article 245(6): the Inspector-General serves a single four-year term. Article
 Inspector-General and his two deputies. Article 250: each commission has at
 least three and at most nine members, and each member serves a single six-year
 term. Article 251(6): after a tribunal reports, the President acts within
-thirty days, and 251(7) keeps a suspended member on half pay. `Kenya.Source` proves each figure stands in the text; this file checks the
-arithmetic.
+thirty days, and 251(7) keeps a suspended member on half pay. Chapter Fifteen's
+frame sits here too: 248 lists ten commissions and two independent offices, 249
+gives the commissions three objects and two marks of independence, 252 four
+powers and four summoning bodies, 253 two corporate features, and 254 two
+report recipients against three bodies that may demand one. `Kenya.Source`
+proves each figure stands in the text; this file checks the arithmetic.
 
-What is not modelled: the grounds for removal in 245(7) and 251(1), the
-appointment route for a tribunal in 251(3)-(5), and the disciplines of the
-commissions set by Articles 249 and 252.
+What is not modelled: the grounds for removal in 245(7) and 251(1), and the
+appointment route for a tribunal in 251(3)-(5). The content of 249's and 252's
+lists is quoted, not restated; only their counts and sizes are modelled.
 -/
 
 namespace Kenya
@@ -97,9 +101,71 @@ theorem suspension_halves_the_remuneration (pay : Nat) :
 
 theorem half_of_a_hundred_thousand : suspendedShare 100000 = 50000 := by decide
 
+/-! ## Article 248: what the chapter covers -/
+
+/-- 248(2)(a)-(j): the ten commissions. -/
+def chapterCommissions : Nat := 10
+
+/-- 248(3)(a)-(b): the Auditor-General and the Controller of Budget. -/
+def independentOffices : Nat := 2
+
+theorem ten_commissions_under_the_chapter : chapterCommissions = 10 := by decide
+
+theorem two_independent_offices : independentOffices = 2 := by decide
+
+/-! ## Article 249: objects and independence -/
+
+/-- 249(1)(a)-(c): sovereignty, democratic values, constitutionalism. -/
+def commissionObjects : Nat := 3
+
+/-- 249(2): subject only to the Constitution and the law; free of direction. -/
+def independenceMarks : Nat := 2
+
+theorem three_commission_objects : commissionObjects = 3 := by decide
+
+theorem two_independence_marks : independenceMarks = 2 := by decide
+
+/-! ## Article 252: general functions and powers -/
+
+/-- 252(1)(a)-(d): investigate, conciliate, recruit staff, exercise
+legislated powers. -/
+def commissionPowers : Nat := 4
+
+/-- 252(3)(a)-(d): the bodies that may summon a witness. -/
+def summoningBodies : Nat := 4
+
+theorem four_commission_powers : commissionPowers = 4 := by decide
+
+theorem four_summoning_bodies : summoningBodies = 4 := by decide
+
+/-! ## Article 253: corporate form -/
+
+/-- 253(a)-(b): perpetual succession and a seal; sue and be sued. -/
+def corporateFeatures : Nat := 2
+
+theorem two_corporate_features : corporateFeatures = 2 := by decide
+
+/-! ## Article 254: reporting -/
+
+/-- 254(1): a report goes to the President and to Parliament. -/
+def reportRecipients : Nat := 2
+
+/-- 254(2): the President, the National Assembly or the Senate may demand one. -/
+def reportRequesters : Nat := 3
+
+theorem two_report_recipients : reportRecipients = 2 := by decide
+
+theorem three_report_requesters : reportRequesters = 3 := by decide
+
+/-- More bodies can demand a report than receive the annual one. -/
+theorem the_annual_audience_is_smaller :
+    reportRecipients < reportRequesters := by decide
+
 #eval s!"Article 245: Inspector-General one {igTermYears}-year term, no re-appointment"
 #eval s!"Article 250: commissions from {commissionMin} to {commissionMax} members, a single {commissionTermYears}-year term"
 #eval s!"Article 251: act within {removalActionDays} days; a suspended member keeps half the pay"
 #eval s!"Article 241: Defence Council with {defenceCommanders} service commanders; Article 246: police commission {npscMembers}"
+#eval s!"Article 248: {chapterCommissions} commissions and {independentOffices} independent offices; 249: {commissionObjects} objects"
+#eval s!"Article 252: {commissionPowers} powers, {summoningBodies} may summon; 254: {reportRecipients} recipients, {reportRequesters} requesters"
 
 end Kenya

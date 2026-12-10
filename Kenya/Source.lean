@@ -2370,6 +2370,32 @@ def art245 : Text := law!"thereisestablishedtheofficeoftheinspectorgeneralofthen
 theorem art245_term :
     art245.has 1138 (law!"a single four-year term").fold = true := by decide
 
+/-- Article 248: 615 folded characters. -/
+def art248 : Text := law!"thischapterappliestothecommissionsspecifiedinclause(2)andtheindependentofficesspecifiedinclause(3)excepttotheextentthatthisconstitutionprovidesotherwise(2)thecommissionsare(a)thekenyanationalhumanrightsandequalitycommission(b)thenationallandcommission(c)theindependentelectoralandboundariescommission(d)theparliamentaryservicecommission(e)thejudicialservicecommission(f)thecommissiononrevenueallocation(g)thepublicservicecommission(h)thesalariesandremunerationcommission(i)theteachersservicecommissionand(j)thenationalpoliceservicecommission(3)theindependentofficesare(a)theauditorgeneraland(b)thecontrollerofbudget"
+
+theorem art248_human_rights :
+    art248.has 175 (law!"the Kenya National Human Rights and Equality Commission").fold = true := by decide
+theorem art248_land :
+    art248.has 226 (law!"the National Land Commission").fold = true := by decide
+theorem art248_police :
+    art248.has 507 (law!"the National Police Service Commission").fold = true := by decide
+theorem art248_auditor :
+    art248.has 571 (law!"the Auditor-General").fold = true := by decide
+theorem art248_controller :
+    art248.has 594 (law!"the Controller of Budget").fold = true := by decide
+
+/-- Article 249: 358 folded characters. -/
+def art249 : Text := law!"theobjectsofthecommissionsandtheindependentofficesareto(a)protectthesovereigntyofthepeople(b)securetheobservancebyallstateorgansofdemocraticvaluesandprinciplesand(c)promoteconstitutionalism(2)thecommissionsandtheholdersofindependentoffices(a)aresubjectonlytothisconstitutionandthelawand(b)areindependentandnotsubjecttodirectionorcontrolbyanypersonorauthority"
+
+theorem art249_sovereignty :
+    art249.has 58 (law!"protect the sovereignty of the people").fold = true := by decide
+theorem art249_democratic :
+    art249.has 93 (law!"secure the observance by all State organs of democratic values and principles").fold = true := by decide
+theorem art249_constitutionalism :
+    art249.has 165 (law!"promote constitutionalism").fold = true := by decide
+theorem art249_independence :
+    art249.has 292 (law!"independent and not subject to direction or control by any person or authority").fold = true := by decide
+
 /-- Article 250: 1735 folded characters. -/
 def art250 : Text := law!"eachcommissionshallconsistofatleastthreebutnotmorethanninemembers(2)thechairpersonandeachmemberofacommissionandtheholderofanindependentofficeshallbe(a)identifiedandrecommendedforappointmentinamannerprescribedbynationallegislation(b)approvedbythenationalassemblyand(c)appointedbythepresident(3)tobeappointedapersonshallhavethespecificqualificationsrequiredbythisconstitutionornationallegislation(4)appointmentstocommissionsandindependentofficesshalltakeintoaccountthenationalvaluesreferredtoinarticle10andtheprinciplethatthecompositionofthecommissionsandofficestakenasawholeshallreflecttheregionalandethnicdiversityofthepeopleofkenya(5)amemberofacommissionmayserveonaparttimebasis(6)amemberofacommissionortheholderofanindependentoffice(a)unlessexofficioshallbeappointedforasingletermofsixyearsandisnoteligibleforreappointmentand(b)unlessexofficioorparttimeshallnotholdanyotherofficeoremploymentforprofitwhetherpublicorprivate(7)theremunerationandbenefitspayabletoorinrespectofacommissionerortheholderofanindependentofficeshallbeachargeontheconsolidatedfund(8)theremunerationandbenefitspayabletoorinrespectofacommissionerortheholderofanindependentofficeshallnotbevariedtothedisadvantageofthatcommissionerorholderofanindependentoffice(9)amemberofacommissionortheholderofanindependentofficeisnotliableforanythingdoneingoodfaithintheperformanceofafunctionofoffice(10)themembersofacommissionshallelectavicechairpersonfromamongthemselves(a)atthefirstsittingofthecommissionand(b)wheneveritisnecessarytofillavacancyintheofficeofthevicechairperson(11)thechairpersonandvicechairpersonofacommissionshallnotbeofthesamegender(12)thereshallbeasecretarytoeachcommissionwhoshallbe(a)appointedbythecommissionand(b)thechiefexecutiveofficerofthecommission"
 
@@ -2385,6 +2411,38 @@ theorem art251_action_days :
     art251.has 1291 (law!"within thirty days").fold = true := by decide
 theorem art251_half_pay :
     art251.has 1371 (law!"one-half of the remuneration and benefits of the office while suspended").fold = true := by decide
+
+/-- Article 252: 744 folded characters. -/
+def art252 : Text := law!"eachcommissionandeachholderofanindependentoffice(a)mayconductinvestigationsonitsowninitiativeoronacomplaintmadebyamemberofthepublic(b)hasthepowersnecessaryforconciliationmediationandnegotiation(c)shallrecruititsownstaffand(d)mayperformanyfunctionsandexerciseanypowersprescribedbylegislationinadditiontothefunctionsandpowersconferredbythisconstitution(2)acomplainttoacommissionortheholderofanindependentofficemaybemadebyanypersonentitledtoinstitutecourtproceedingsunderarticle22(1)and(2)(3)thefollowingcommissionsandindependentofficeshavethepowertoissueasummonstoawitnesstoassistforthepurposesofitsinvestigations(a)thekenyanationalhumanrightsandequalitycommission(b)thejudicialservicecommission(c)thenationallandcommissionand(d)theauditorgeneral"
+
+theorem art252_investigate :
+    art252.has 51 (law!"may conduct investigations on its own initiative").fold = true := by decide
+theorem art252_conciliation :
+    art252.has 134 (law!"has the powers necessary for conciliation, mediation and negotiation").fold = true := by decide
+theorem art252_staff :
+    art252.has 196 (law!"shall recruit its own staff").fold = true := by decide
+theorem art252_legislation_powers :
+    art252.has 225 (law!"may perform any functions and exercise any powers prescribed by legislation").fold = true := by decide
+theorem art252_summons :
+    art252.has 537 (law!"the power to issue a summons to a witness").fold = true := by decide
+
+/-- Article 253: 99 folded characters. -/
+def art253 : Text := law!"isabodycorporatewithperpetualsuccessionandasealand(b)iscapableofsuingandbeingsuedinitscorporatename"
+
+theorem art253_corporate :
+    art253.has 0 (law!"is a body corporate with perpetual succession and a seal").fold = true := by decide
+theorem art253_sue :
+    art253.has 53 (law!"is capable of suing and being sued in its corporate name").fold = true := by decide
+
+/-- Article 254: 392 folded characters. -/
+def art254 : Text := law!"assoonaspracticableaftertheendofeachfinancialyeareachcommissionandeachholderofanindependentofficeshallsubmitareporttothepresidentandtoparliament(2)atanytimethepresidentthenationalassemblyorthesenatemayrequireacommissionorholderofanindependentofficetosubmitareportonaparticularissue(3)everyreportrequiredfromacommissionorholderofanindependentofficeunderthisarticleshallbepublishedandpublicised"
+
+theorem art254_recipients :
+    art254.has 97 (law!"shall submit a report to the President and to Parliament").fold = true := by decide
+theorem art254_requesters :
+    art254.has 156 (law!"the President, the National Assembly or the Senate may require a commission").fold = true := by decide
+theorem art254_publish :
+    art254.has 363 (law!"shall be published and publicised").fold = true := by decide
 
 /-- Article 255: 1032 folded characters. -/
 def art255 : Text := law!"aproposedamendmenttothisconstitutionshallbeenactedinaccordancewitharticle256or257andapprovedinaccordancewithclause(2)byareferendumiftheamendmentrelatestoanyofthefollowingmatters(a)thesupremacyofthisconstitution(b)theterritoryofkenya(c)thesovereigntyofthepeople(d)thenationalvaluesandprinciplesofgovernancereferredtoinarticle10(2)(a)to(d)(e)thebillofrights(f)thetermofofficeofthepresident(g)theindependenceofthejudiciaryandthecommissionsandindependentofficestowhichchapterfifteenapplies(h)thefunctionsofparliament(i)theobjectsprinciplesandstructureofdevolvedgovernmentor(j)theprovisionsofthischapter(2)aproposedamendmentshallbeapprovedbyareferendumunderclause(1)if(a)atleasttwentypercentoftheregisteredvotersineachofatleasthalfofthecountiesvoteinthereferendumand(b)theamendmentissupportedbyasimplemajorityofthecitizensvotinginthereferendum(3)anamendmenttothisconstitutionthatdoesnotrelatetoamatterspecifiedinclause(1)shallbeenactedeither(a)byparliamentinaccordancewitharticle256or(b)bythepeopleandparliamentinaccordancewitharticle257"

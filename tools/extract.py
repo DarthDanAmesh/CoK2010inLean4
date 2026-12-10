@@ -3267,6 +3267,35 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art248",
+        "label": "Article 248",
+        "start": "This Chapter applies to the commissions specified in clause (2)",
+        "end": "the Controller of Budget.",
+        "quotes": [
+            ("human_rights", "the Kenya National Human Rights and Equality Commission"),
+            ("land", "the National Land Commission"),
+            ("police", "the National Police Service Commission"),
+            ("auditor", "the Auditor-General"),
+            ("controller", "the Controller of Budget"),
+        ],
+    },
+    {
+        "id": "art249",
+        "label": "Article 249",
+        "start": "The objects of the commissions and the independent offices are to",
+        "end": "not subject to direction or control by any person or authority.",
+        "quotes": [
+            ("sovereignty", "protect the sovereignty of the people"),
+            ("democratic",
+             "secure the observance by all State organs of democratic values "
+             "and principles"),
+            ("constitutionalism", "promote constitutionalism"),
+            ("independence",
+             "independent and not subject to direction or control by any person "
+             "or authority"),
+        ],
+    },
+    {
         "id": "art250",
         "label": "Article 250",
         "start": "Each commission shall consist of at least three",
@@ -3285,6 +3314,47 @@ ARTICLES = [
             ("action_days", "within thirty days"),
             ("half_pay",
              "one-half of the remuneration and benefits of the office while suspended"),
+        ],
+    },
+    {
+        "id": "art252",
+        "label": "Article 252",
+        "start": "Each commission, and each holder of an independent office",
+        "end": "the Auditor-General.",
+        "quotes": [
+            ("investigate", "may conduct investigations on its own initiative"),
+            ("conciliation",
+             "has the powers necessary for conciliation, mediation and negotiation"),
+            ("staff", "shall recruit its own staff"),
+            ("legislation_powers",
+             "may perform any functions and exercise any powers prescribed by "
+             "legislation"),
+            ("summons", "the power to issue a summons to a witness"),
+        ],
+    },
+    {
+        "id": "art253",
+        "label": "Article 253",
+        "start": "is a body corporate with perpetual succession and a seal",
+        "end": "is capable of suing and being sued in its corporate name.",
+        "quotes": [
+            ("corporate",
+             "is a body corporate with perpetual succession and a seal"),
+            ("sue", "is capable of suing and being sued in its corporate name"),
+        ],
+    },
+    {
+        "id": "art254",
+        "label": "Article 254",
+        "start": "As soon as practicable after the end of each financial year, each commission",
+        "end": "shall be published and publicised.",
+        "quotes": [
+            ("recipients",
+             "shall submit a report to the President and to Parliament"),
+            ("requesters",
+             "the President, the National Assembly or the Senate may require a "
+             "commission"),
+            ("publish", "shall be published and publicised"),
         ],
     },
     {
