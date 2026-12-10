@@ -1576,6 +1576,38 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art60",
+        "label": "Article 60",
+        "start": "Land in Kenya shall be held, used and managed",
+        "end": "recognised local community initiatives consistent with this Constitution.",
+        "quotes": [
+            ("equitable_access", "equitable access to land"),
+            ("security", "security of land rights"),
+            ("sustainable", "sustainable and productive management of land resources"),
+            ("administration", "transparent and cost effective administration of land"),
+            ("conservation",
+             "sound conservation and protection of ecologically sensitive areas"),
+            ("gender",
+             "elimination of gender discrimination in law, customs and practices "
+             "related to land"),
+            ("disputes",
+             "encouragement of communities to settle land disputes through "
+             "recognised local community initiatives"),
+        ],
+    },
+    {
+        "id": "art61",
+        "label": "Article 61",
+        "start": "All land in Kenya belongs to the people of Kenya collectively",
+        "end": "classified as public, community or private.",
+        "quotes": [
+            ("collective",
+             "belongs to the people of Kenya collectively as a nation, as "
+             "communities and as individuals"),
+            ("classes", "classified as public, community or private"),
+        ],
+    },
+    {
         "id": "art62",
         "label": "Article 62",
         "start": "land which at the effective date was unalienated government land",
@@ -1635,6 +1667,56 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art64",
+        "label": "Article 64",
+        "start": "Private land consists of",
+        "end": "any other land declared private land under an Act of Parliament.",
+        "quotes": [
+            ("freehold",
+             "registered land held by any person under any freehold tenure"),
+            ("leasehold", "land held by any person under leasehold tenure"),
+            ("act", "any other land declared private land under an Act of Parliament"),
+        ],
+    },
+    {
+        "id": "art66",
+        "label": "Article 66",
+        "start": "The State may regulate the use of any land",
+        "end": "investments in property benefit local communities and their economies.",
+        "quotes": [
+            ("interests",
+             "in the interest of defence, public safety, public order, public "
+             "morality, public health, or land use planning"),
+            ("investment",
+             "investments in property benefit local communities and their economies"),
+        ],
+    },
+    {
+        "id": "art67",
+        "label": "Article 67",
+        "start": "There is established the National Land Commission",
+        "end": "any other functions prescribed by national legislation.",
+        "quotes": [
+            ("manage",
+             "to manage public land on behalf of the national and county governments"),
+            ("policy", "to recommend a national land policy to the national government"),
+            ("registration",
+             "advise the national government on a comprehensive programme for the "
+             "registration of title in land"),
+            ("research",
+             "to conduct research related to land and the use of natural resources"),
+            ("injustices",
+             "into present or historical land injustices, and recommend "
+             "appropriate redress"),
+            ("traditional",
+             "to encourage the application of traditional dispute resolution "
+             "mechanisms in land conflicts"),
+            ("tax", "to assess tax on land and premiums on immovable property"),
+            ("oversight",
+             "to monitor and have oversight responsibilities over land use planning"),
+        ],
+    },
+    {
         "id": "art65",
         "label": "Article 65(1)-(2)",
         "start": "A person who is not a citizen may hold land on the basis of leasehold tenure only",
@@ -1676,6 +1758,30 @@ ARTICLES = [
             ("other",
              "to provide for any other matter necessary to give effect to the "
              "provisions of this Chapter"),
+        ],
+    },
+    {
+        "id": "art71",
+        "label": "Article 71",
+        "start": "A transaction is subject to ratification by Parliament",
+        "end": "providing for the classes of transactions subject to ratification under clause (1).",
+        "quotes": [
+            ("grant", "involves the grant of a right or concession"),
+            ("exploitation", "for the exploitation of any natural resource of Kenya"),
+            ("date", "is entered into on or after the effective date"),
+            ("classes",
+             "providing for the classes of transactions subject to ratification"),
+        ],
+    },
+    {
+        "id": "art72",
+        "label": "Article 72",
+        "start": "Parliament shall enact legislation to give full effect to the provisions of this Part",
+        "end": "to give full effect to the provisions of this Part.",
+        "quotes": [
+            ("effect",
+             "Parliament shall enact legislation to give full effect to the "
+             "provisions of this Part"),
         ],
     },
     {

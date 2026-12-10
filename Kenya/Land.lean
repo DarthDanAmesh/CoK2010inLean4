@@ -1,16 +1,21 @@
 import Kenya.Structure
 
 /-!
-# Articles 62, 63, 65, 68 and 69: public and community land, non-citizen land, land legislation and the environment
+# Chapter Five: land and environment
 
-62 classifies public land in fourteen ways: five (62(1)(a)-(e)) held by a
-county government, eight (62(1)(f)-(m)) by the national government, and one
-(62(1)(n)) left to an Act. 63 classifies community land in four ways, three of
-them within clause (2)(d). A non-citizen may hold land only on a lease, and no
-lease may run past ninety-nine years; a longer grant is read down instead of
-being voided. 68(2)(c)(i) hands the private-land acreages to an Act of
-Parliament, so the model records the delegation and no number. 69(1)(b) aims at
-tree cover of ten per cent of the land area.
+60(1)(a)-(g) gives seven principles of land policy; 61(2) classifies land in
+three ways; 64(a)-(c) gives three kinds of private land; 66(1) names six
+interests for which the State may regulate land use; and 67(2)(a)-(h) gives the
+National Land Commission eight functions. 71(1)(a)-(b) makes ratification
+depend on two conditions. 62 classifies public land in fourteen ways: five
+(62(1)(a)-(e)) held by a county government, eight (62(1)(f)-(m)) by the
+national government, and one (62(1)(n)) left to an Act. 63 classifies community
+land in four ways, three of them within clause (2)(d). A non-citizen may hold
+land only on a lease, and no lease may run past ninety-nine years; a longer
+grant is read down instead of being voided. 68(2)(c)(i) hands the private-land
+acreages to an Act of Parliament, so the model records the delegation and no
+number. 69(1)(b) aims at tree cover of ten per cent of the land area. 72 states
+a duty and is quoted only.
 
 What is not modelled: the corporate and trust definitions in 65(3), the
 legislation 65(4) contemplates, the content of the seven land laws 68 requires,
@@ -19,6 +24,50 @@ Article 69's duties.
 -/
 
 namespace Kenya
+
+/-! ## Article 60: the principles of land policy -/
+
+/-- 60(1)(a)-(g): seven principles, printed as letters. -/
+def landPrinciples : Nat := 7
+
+theorem seven_land_principles : landPrinciples = 7 := by decide
+
+/-! ## Article 61: the classification of land -/
+
+/-- 61(2): public, community or private. -/
+def landClassifications : Nat := 3
+
+theorem three_land_classifications : landClassifications = 3 := by decide
+
+/-! ## Article 64: private land -/
+
+/-- 64(a)-(c): freehold, leasehold, and whatever an Act declares private. -/
+def privateLandKinds : Nat := 3
+
+theorem three_private_land_kinds : privateLandKinds = 3 := by decide
+
+/-! ## Article 66: regulating land use -/
+
+/-- 66(1): six interests that justify regulation. -/
+def regulationInterests : Nat := 6
+
+theorem six_regulation_interests : regulationInterests = 6 := by decide
+
+/-! ## Article 67: the National Land Commission -/
+
+/-- 67(2)(a)-(h): eight functions. -/
+def landCommissionFunctions : Nat := 8
+
+theorem eight_land_commission_functions : landCommissionFunctions = 8 := by
+  decide
+
+/-! ## Article 71: ratification of resource transactions -/
+
+/-- 71(1)(a)-(b): a grant or concession for exploitation, made on or after the
+effective date. -/
+def ratificationConditions : Nat := 2
+
+theorem two_ratification_conditions : ratificationConditions = 2 := by decide
 
 /-! ## Article 62: the public-land classification -/
 
@@ -98,6 +147,9 @@ theorem the_tree_floor_meets_the_aim (area : Nat) :
 
 theorem a_tenth_of_a_hundred_thousand : treeCoverFloor 100000 = 10000 := by decide
 
+#eval s!"Article 60: {landPrinciples} principles of land policy; 61: {landClassifications} classifications"
+#eval s!"Article 64: {privateLandKinds} kinds of private land; 66: {regulationInterests} regulation interests"
+#eval s!"Article 67: {landCommissionFunctions} National Land Commission functions; 71: {ratificationConditions} ratification conditions"
 #eval s!"Article 65: non-citizen leases capped at {leaseYears} years; a 150-year grant becomes {grantedLease 150}"
 #eval s!"Article 62: {publicLandCategories} public-land categories; {countyHeldCategories} county, {nationalHeldCategories} national, {actDeclaredCategories} left to an Act"
 #eval s!"Article 63: {communityLandCategories} community-land categories, {communityLandHeldKinds} kinds under clause (2)(d)"

@@ -9,7 +9,7 @@ The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
 text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
 The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
 it is not used here. `tools/articles.py` lists all 264 articles and marks the
-244 the model covers and the 20 it does not; it fails unless the table of
+251 the model covers and the 13 it does not; it fails unless the table of
 contents and the body headers both yield Articles 1 to 264. `tools/citemap.py`
 prints the reference edges among the unmodelled articles, any cycles, and a
 write order that puts dependencies first.
@@ -55,6 +55,7 @@ write order that puts dependencies first.
 | 82, 84, 86, 90–95, 100, 104, 107, 117–120, 124, 125, 128 | five election-law subjects, three voting qualities and two special-needs groups; four Commission duties at every election; three party-list rules; eight party requirements and five prohibitions; nine subjects for the party legislation; two Houses; four specifications for delegated law-making; three Assembly revenue powers and two oversight functions; five groups whose representation legislation must promote; three ways to preside; two duties of openness; three official languages; two grounds on which proceedings stay valid and three steps to approve an appointment; three summons powers | `electionLegislationSubjects` = 5, `votingQualities` = 3, `specialNeedsGroups` = 2, `commissionElectionDuties` = 4, `proportionalListRules` = 3, `partyRequirements` = 8, `partyProhibitions` = 5, `partyLegislationSubjects` = 9, `housesOfParliament` = 2, `delegationSpecifications` = 4, `assemblyRevenuePowers` = 3, `assemblyOversightFunctions` = 2, `representationPromotionGroups` = 5, `sittingPresiders` = 3, `parliamentOpennessDuties` = 2, `parliamentLanguages` = 3, `proceedingsValidityExclusions` = 2, `appointmentApprovalSteps` = 3, `summonsCourtPowers` = 3 |
 | 174, 181, 185, 186, 189–191, 195, 196 | nine objects of devolution; four removal grounds; two plan objects; four allocation rules; three duties between governments; two intervention grounds and four requirements; two prevalence routes and three conditions; three summons powers; two participation duties | `devolutionObjects` = 9, `governorRemovalGrounds` = 4, `countyPlanObjects` = 2, `functionAllocationRules` = 4, `intergovernmentalDuties` = 3, `interventionGrounds` = 2, `interventionRequirements` = 4, `prevalenceRoutes` = 2, `prevalenceConditions` = 3, `summonsPowers` = 3, `participationDuties` = 2 |
 | 176, 178, 183, 187 | two parts of a county government; two presiding options; four executive-committee functions; two transfer conditions and two arrangements | `countyGovernmentComponents` = 2, `presidingOptions` = 2, `executiveCommitteeFunctions` = 4, `transferConditions` = 2, `transferArrangements` = 2 |
+| 60, 61, 64, 66, 67, 71 | seven principles of land policy; three classifications; three kinds of private land; six interests for regulating use; eight Commission functions; two ratification conditions | `landPrinciples` = 7, `landClassifications` = 3, `privateLandKinds` = 3, `regulationInterests` = 6, `landCommissionFunctions` = 8, `ratificationConditions` = 2 |
 | 62, 63 | fourteen public-land categories, split five county, eight national and one Act-declared; four community-land categories, three kinds under (2)(d) | `publicLandCategories` = 14, `the_public_land_split`, `communityLandCategories` = 4, `communityLandHeldKinds` = 3 |
 | 73, 75, 80 | four qualities of the public trust and five guiding principles; three conflicts of interest; four matters for the leadership legislation | `trustQualities` = 4, `leadershipPrinciples` = 5, `conflictDuties` = 3, `leadershipLegislationItems` = 4 |
 | 96, 108, 109 | four Senate functions; two party leaders ranked after the Speaker; four routing rules for Bills | `senateFunctions` = 4, `partyLeaders` = 2, `precedenceRanks` = 3, `billRoutingRules` = 4 |
@@ -210,6 +211,9 @@ Article 163: Supreme Court 7 judges, quorum 5; Court of Appeal at least 12
 Article 167: retire at 70, elect at 65; Chief Justice at most 10 years
 Article 165: a substantial question of law goes to 3 or more judges, always an odd number
 Article 65: non-citizen leases capped at 99 years; a 150-year grant becomes 99
+Article 60: 7 principles of land policy; 61: 3 classifications
+Article 64: 3 kinds of private land; 66: 6 regulation interests
+Article 67: 8 National Land Commission functions; 71: 2 ratification conditions
 Article 68: 7 land laws; the acreages are delegated, not stated
 Article 69: tree cover at 10 per cent; 10000 of 100,000 square kilometres
 Article 49: appear within 24 hours, or the end of the next court day
@@ -239,7 +243,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-977 such theorems for the articles and 49 for the Fifth Schedule's rows: 1026 in
+1004 such theorems for the articles and 49 for the Fifth Schedule's rows: 1053 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -396,14 +400,14 @@ verbatim.
   that is why chapter names appear in the word scans.
 - The word-list audits are curated lists, not proofs: they can miss a figure
   phrased in words not listed, and they read body slices rather than the
-  extractor's anchors. Over the 20 unmodelled articles the threshold vocabulary
+  extractor's anchors. Over the 13 unmodelled articles the threshold vocabulary
   (per cent, half, quarter, two-thirds, majority) returns no hit at all. The
   supplemental vocabulary (quorum, limit, minimum and maximum, quota, ratio,
   proportion, generations) returns one, a cross-reference rather than a
   figure: 12's "the limits provided or permitted by this Constitution". The
-  numeral-and-period scan returns 5 hits in 5 of the 20, and none is a
-  cardinal figure: chapter headings caught at slice ends (3, 11, 18, 72) and
-  a Schedule reference (6's First). A digit-plus-unit scan of the same 20
+  numeral-and-period scan returns 4 hits in 4 of the 13, and none is a
+  cardinal figure: chapter headings caught at slice ends (3, 11, 18) and a
+  Schedule reference (6's First). A digit-plus-unit scan of the same 13
   returns nothing.
   The one threshold the wider pass found, 68(2)'s delegated acreages, is now
   modelled; 90's "in proportion" and 120's "Quorum" heading became modelled
@@ -495,6 +499,12 @@ verbatim.
   like 108(1)'s two leaders: 93(1)'s two Houses, 94(6)'s four specifications and
   120(1)'s three languages. Articles 84, 104, 117, 119 and 128 state duties or
   procedures with no list and are quotation coverage only.
+- Chapter Five's remaining articles are counted where the clause enumerates:
+  60(1)(a)-(g) seven principles; 61(2)'s "public, community or private" and
+  64(a)-(c) three kinds each; 66(1)'s six interests for regulating use;
+  67(2)(a)-(h) eight Commission functions; and 71(1)(a)-(b) two ratification
+  conditions. 72 states a duty and is quoted only; 62, 63, 65, 68 and 69 were
+  already modelled.
 - Chapter Six's 73 is the one list the chapter adds: 73(1)(a)(i)-(iv) gives
   four qualities of exercised authority and 73(2)(a)-(e) five guiding
   principles, with 73(2)(c)(i)-(ii) nested inside a counted item. 74's oath and
@@ -580,7 +590,7 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             1026 quotation theorems
+                             1053 quotation theorems
   Kenya/Structure.lean       stated versus delegated figures; a delegated
                              figure carries no value, 2 theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
@@ -624,9 +634,12 @@ constitution/
                              principles, the courts and their kinds, their
                              offices, judge removal, the JSC and the Judiciary
                              Fund, 41 theorems
-  Kenya/Land.lean            Articles 62, 63, 65, 68 and 69: the public-land
-                             classification, community land, the 99-year lease,
-                             the delegated acreages and tree cover, 11 theorems
+  Kenya/Land.lean            Chapter Five: seven land principles, three
+                             classifications, three kinds of private land, six
+                             regulation interests and eight Commission
+                             functions; the public-land classification,
+                             community land, the 99-year lease, the delegated
+                             acreages and tree cover, 17 theorems
   Kenya/Removal.lean         Articles 144-145: thresholds, tribunal, clocks,
                              25 theorems
   Kenya/Parliament.lean      Articles 82-128: elections law, political
@@ -658,7 +671,7 @@ constitution/
   tools/citemap.py           the reference edges, cycles and a write order
 ```
 
-## Where the remaining 20 live
+## Where the remaining 13 live
 
 The layout is thematic, not one file per chapter. A chapter is split only where
 its articles already belong to different themes (Chapter 4's rights sit in
@@ -670,13 +683,12 @@ articles it takes.
 | Chapter | Remaining articles | Home | Working kind |
 |---|---|---|---|
 | 1-3 | 1-8, 11-13, 16, 18 | `Constitution.lean` | Q |
-| 5 | 60, 61, 64, 66, 67, 71, 72 | `Land.lean` | E: 60, 61, 64, 67; Q: 66, 71, 72 |
 
 `E` means a closed list whose count is defensible; `Q` means quotation coverage
 only. `D` — a figure handed to an Act — does not occur in the remainder: every
 remaining "Parliament shall enact legislation" clause is a duty with no number,
 so `Figure.delegated` would misrepresent it. The kinds are a working
-classification from reading the clauses. Chapters Four, Six, Seven, Eight,
+classification from reading the clauses. Chapters Four, Five, Six, Seven, Eight,
 Nine, Ten, Eleven, Twelve, Thirteen, Fourteen, Fifteen, Sixteen, Seventeen and
 Eighteen are now fully covered: the readings found three "in particular"
 lists (184(1), 190(4), 200(2)) and one "including" list (189(4)) in Chapter

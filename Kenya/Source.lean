@@ -1116,6 +1116,32 @@ theorem art128_appointment :
 theorem art128_service :
     art128.has 183 (law!"shall be offices in the Parliamentary Service").fold = true := by decide
 
+/-- Article 60: 558 folded characters. -/
+def art60 : Text := law!"landinkenyashallbeheldusedandmanagedinamannerthatisequitableefficientproductiveandsustainableandinaccordancewiththefollowingprinciples(a)equitableaccesstoland(b)securityoflandrights(c)sustainableandproductivemanagementoflandresources(d)transparentandcosteffectiveadministrationofland(e)soundconservationandprotectionofecologicallysensitiveareas(f)eliminationofgenderdiscriminationinlawcustomsandpracticesrelatedtolandandpropertyinlandand(g)encouragementofcommunitiestosettlelanddisputesthroughrecognisedlocalcommunityinitiativesconsistentwiththisconstitution"
+
+theorem art60_equitable_access :
+    art60.has 137 (law!"equitable access to land").fold = true := by decide
+theorem art60_security :
+    art60.has 161 (law!"security of land rights").fold = true := by decide
+theorem art60_sustainable :
+    art60.has 184 (law!"sustainable and productive management of land resources").fold = true := by decide
+theorem art60_administration :
+    art60.has 236 (law!"transparent and cost effective administration of land").fold = true := by decide
+theorem art60_conservation :
+    art60.has 286 (law!"sound conservation and protection of ecologically sensitive areas").fold = true := by decide
+theorem art60_gender :
+    art60.has 347 (law!"elimination of gender discrimination in law, customs and practices related to land").fold = true := by decide
+theorem art60_disputes :
+    art60.has 440 (law!"encouragement of communities to settle land disputes through recognised local community initiatives").fold = true := by decide
+
+/-- Article 61: 141 folded characters. -/
+def art61 : Text := law!"alllandinkenyabelongstothepeopleofkenyacollectivelyasanationascommunitiesandasindividuals(2)landinkenyaisclassifiedaspubliccommunityorprivate"
+
+theorem art61_collective :
+    art61.has 14 (law!"belongs to the people of Kenya collectively as a nation, as communities and as individuals").fold = true := by decide
+theorem art61_classes :
+    art61.has 105 (law!"classified as public, community or private").fold = true := by decide
+
 /-- Article 62: 1606 folded characters. -/
 def art62 : Text := law!"landwhichattheeffectivedatewasunalienatedgovernmentlandasdefinedbyanactofparliamentinforceattheeffectivedate(b)landlawfullyheldusedoroccupiedbyanystateorganexceptanysuchlandthatisoccupiedbythestateorganaslesseeunderaprivatelease(c)landtransferredtothestatebywayofsalereversionorsurrender(d)landinrespectofwhichnoindividualorcommunityownershipcanbeestablishedbyanylegalprocess(e)landinrespectofwhichnoheircanbeidentifiedbyanylegalprocess(f)allmineralsandmineraloilsasdefinedbylaw(g)governmentforestsotherthanforeststowhicharticle63(2)(d)(i)appliesgovernmentgamereserveswatercatchmentareasnationalparksgovernmentanimalsanctuariesandspeciallyprotectedareas(h)allroadsandthoroughfaresprovidedforbyanactofparliament(i)allriverslakesandotherwaterbodiesasdefinedbyanactofparliament(j)theterritorialseatheexclusiveeconomiczoneandtheseabed(k)thecontinentalshelf(l)alllandbetweenthehighandlowwatermarks(m)anylandnotclassifiedasprivateorcommunitylandunderthisconstitutionand(n)anyotherlanddeclaredtobepubliclandbyanactofparliament(i)inforceattheeffectivedateor(ii)enactedaftertheeffectivedate(2)publiclandshallvestinandbeheldbyacountygovernmentintrustforthepeopleresidentinthecountyandshallbeadministeredontheirbehalfbythenationallandcommissionifitisclassifiedunder(a)clause(1)(a)(c)(d)or(e)and(b)clause(1)(b)otherthanlandheldusedoroccupiedbyanationalstateorgan(3)publiclandclassifiedunderclause(1)(f)to(m)shallvestinandbeheldbythenationalgovernmentintrustforthepeopleofkenyaandshallbeadministeredontheirbehalfbythenationallandcommission(4)publiclandshallnotbedisposedoforotherwiseusedexceptintermsofanactofparliament"
 
@@ -1158,6 +1184,44 @@ theorem art63_trust_land :
 theorem art63_disposal :
     art63.has 760 (law!"Community land shall not be disposed of or otherwise used except in terms of legislation").fold = true := by decide
 
+/-- Article 64: 176 folded characters. -/
+def art64 : Text := law!"privatelandconsistsof(a)registeredlandheldbyanypersonunderanyfreeholdtenure(b)landheldbyanypersonunderleaseholdtenureand(c)anyotherlanddeclaredprivatelandunderanactofparliament"
+
+theorem art64_freehold :
+    art64.has 24 (law!"registered land held by any person under any freehold tenure").fold = true := by decide
+theorem art64_leasehold :
+    art64.has 78 (law!"land held by any person under leasehold tenure").fold = true := by decide
+theorem art64_act :
+    art64.has 123 (law!"any other land declared private land under an Act of Parliament").fold = true := by decide
+
+/-- Article 66: 262 folded characters. -/
+def art66 : Text := law!"thestatemayregulatetheuseofanylandoranyinterestinorrightoveranylandintheinterestofdefencepublicsafetypublicorderpublicmoralitypublichealthorlanduseplanning(2)parliamentshallenactlegislationensuringthatinvestmentsinpropertybenefitlocalcommunitiesandtheireconomies"
+
+theorem art66_interests :
+    art66.has 67 (law!"in the interest of defence, public safety, public order, public morality, public health, or land use planning").fold = true := by decide
+theorem art66_investment :
+    art66.has 201 (law!"investments in property benefit local communities and their economies").fold = true := by decide
+
+/-- Article 67: 870 folded characters. -/
+def art67 : Text := law!"thereisestablishedthenationallandcommission(2)thefunctionsofthenationallandcommissionare(a)tomanagepubliclandonbehalfofthenationalandcountygovernments(b)torecommendanationallandpolicytothenationalgovernment(c)toadvisethenationalgovernmentonacomprehensiveprogrammefortheregistrationoftitleinlandthroughoutkenya(d)toconductresearchrelatedtolandandtheuseofnaturalresourcesandmakerecommendationstoappropriateauthorities(e)toinitiateinvestigationsonitsowninitiativeoronacomplaintintopresentorhistoricallandinjusticesandrecommendappropriateredress(f)toencouragetheapplicationoftraditionaldisputeresolutionmechanismsinlandconflicts(g)toassesstaxonlandandpremiumsonimmovablepropertyinanyareadesignatedbylawand(h)tomonitorandhaveoversightresponsibilitiesoverlanduseplanningthroughoutthecountry(3)thenationallandcommissionmayperformanyotherfunctionsprescribedbynationallegislation"
+
+theorem art67_manage :
+    art67.has 91 (law!"to manage public land on behalf of the national and county governments").fold = true := by decide
+theorem art67_policy :
+    art67.has 153 (law!"to recommend a national land policy to the national government").fold = true := by decide
+theorem art67_registration :
+    art67.has 211 (law!"advise the national government on a comprehensive programme for the registration of title in land").fold = true := by decide
+theorem art67_research :
+    art67.has 312 (law!"to conduct research related to land and the use of natural resources").fold = true := by decide
+theorem art67_injustices :
+    art67.has 474 (law!"into present or historical land injustices, and recommend appropriate redress").fold = true := by decide
+theorem art67_traditional :
+    art67.has 544 (law!"to encourage the application of traditional dispute resolution mechanisms in land conflicts").fold = true := by decide
+theorem art67_tax :
+    art67.has 627 (law!"to assess tax on land and premiums on immovable property").fold = true := by decide
+theorem art67_oversight :
+    art67.has 704 (law!"to monitor and have oversight responsibilities over land use planning").fold = true := by decide
+
 /-- Article 65(1)-(2): 708 folded characters. -/
 def art65 : Text := law!"apersonwhoisnotacitizenmayholdlandonthebasisofleaseholdtenureonlyandanysuchleasehowevergrantedshallnotexceedninetynineyears(2)ifaprovisionofanyagreementdeedconveyanceordocumentofwhatevernaturepurportstoconferonapersonwhoisnotacitizenaninterestinlandgreaterthananinetynineyearleasetheprovisionshallberegardedasconferringonthepersonaninetynineyearleaseholdinterestandnomore(3)forpurposesofthisarticle(a)abodycorporateshallberegardedasacitizenonlyifthebodycorporateiswhollyownedbyoneormorecitizensand(b)propertyheldintrustshallberegardedasbeingheldbyacitizenonlyifallofthebeneficialinterestofthetrustisheldbypersonswhoarecitizens(4)parliamentmayenactlegislationtomakefurtherprovisionfortheoperationofthisarticle"
 
@@ -1187,6 +1251,24 @@ theorem art68_dependants :
     art68.has 572 (law!"to protect the dependants of deceased persons holding interests in any land").fold = true := by decide
 theorem art68_other :
     art68.has 698 (law!"to provide for any other matter necessary to give effect to the provisions of this Chapter").fold = true := by decide
+
+/-- Article 71: 352 folded characters. -/
+def art71 : Text := law!"atransactionissubjecttoratificationbyparliamentifit(a)involvesthegrantofarightorconcessionbyoronbehalfofanypersonincludingthenationalgovernmenttoanotherpersonfortheexploitationofanynaturalresourceofkenyaand(b)isenteredintoonoraftertheeffectivedate(2)parliamentshallenactlegislationprovidingfortheclassesoftransactionssubjecttoratificationunderclause(1)"
+
+theorem art71_grant :
+    art71.has 54 (law!"involves the grant of a right or concession").fold = true := by decide
+theorem art71_exploitation :
+    art71.has 158 (law!"for the exploitation of any natural resource of Kenya").fold = true := by decide
+theorem art71_date :
+    art71.has 209 (law!"is entered into on or after the effective date").fold = true := by decide
+theorem art71_classes :
+    art71.has 281 (law!"providing for the classes of transactions subject to ratification").fold = true := by decide
+
+/-- Article 72: 72 folded characters. -/
+def art72 : Text := law!"parliamentshallenactlegislationtogivefulleffecttotheprovisionsofthispart"
+
+theorem art72_effect :
+    art72.has 0 (law!"Parliament shall enact legislation to give full effect to the provisions of this Part").fold = true := by decide
 
 /-- Article 83(1): 455 folded characters. -/
 def art83 : Text := law!"apersonqualifiesforregistrationasavoteratelectionsorreferendaiftheperson(a)isanadultcitizen(b)isnotdeclaredtobeofunsoundmindand(c)hasnotbeenconvictedofanelectionoffenceduringtheprecedingfiveyears(2)acitizenwhoqualifiesforregistrationasavotershallberegisteredatonlyoneregistrationcentre(3)administrativearrangementsfortheregistrationofvotersandtheconductofelectionsshallbedesignedtofacilitateandshallnotdenyaneligiblecitizentherighttovoteorstandforelection"
