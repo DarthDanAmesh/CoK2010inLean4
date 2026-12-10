@@ -9,7 +9,7 @@ The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
 text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
 The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
 it is not used here. `tools/articles.py` lists all 264 articles and marks the
-208 the model covers and the 56 it does not; it fails unless the table of
+225 the model covers and the 39 it does not; it fails unless the table of
 contents and the body headers both yield Articles 1 to 264. `tools/citemap.py`
 prints the reference edges among the unmodelled articles, any cycles, and a
 write order that puts dependencies first.
@@ -74,6 +74,7 @@ write order that puts dependencies first.
 | 159, 172 | five principles of judicial authority and three limits on traditional dispute resolution; five Commission functions and two guiding principles | `judicialPrinciples` = 5, `traditionalDisputeLimits` = 3, `jscFunctions` = 5, `jscGuidingPrinciples` = 2 |
 | 175, 179, 180, 182, 188, 192, 193, 194 | gender rule in counties, committee size, terms, suspension | `executiveCeiling`, `governorTermLimit`, `countyAbsenceSittings` = 8 |
 | 211, 213, 215, 217, 218, 221–223, 225, 228, 229, 230, 233 | allocation resolution, revenue bills, stopped transfers, finance officers | `resolutionAmendmentVotes` = 233, `craMembers` = 9, `srcMembers` = 14 |
+| 201, 202, 206, 207, 209, 210, 212, 216, 220, 226, 227 | five principles of public finance; two kinds of additional allocation; two exclusions and three exits at the Consolidated Fund, two county routes; four national and three county taxes, two waiver duties; two borrowing conditions; two recommendation fronts and three aims; three budget contents, two accounting duties, five procurement principles and four framework items | `publicFinancePrinciples` = 5, `additionalAllocationModes` = 2, `consolidatedFundExceptions` = 2, `consolidatedFundWithdrawalModes` = 3, `countyWithdrawalRoutes` = 2, `nationalTaxes` = 4, `countyTaxes` = 3, `taxWaiverDuties` = 2, `countyBorrowingConditions` = 2, `craRecommendationRecipients` = 2, `craRecommendationAims` = 3, `budgetContents` = 3, `accountingDuties` = 2, `procurementPrinciples` = 5, `procurementFrameworkItems` = 4 |
 | 241, 245, 246, 250, 251 | the Defence Council, the Inspector-General, the police commission | `defenceCommanders` = 3, `igTermYears` = 4, `npscMembers` = 9 |
 | 255–257 | referendum, parliamentary and popular amendment | `countiesInHalf` = 24, `amendmentVotes` = 233, `initiativeVoters` = 1000000 |
 | 259, 260 | the last day counts, short periods skip Sundays; adult, child, youth, financial year | `countsSundays`, `adultAge` = 18, `youthCeiling` = 35 |
@@ -106,6 +107,11 @@ Article 89: margins 40% cities, 30% elsewhere; file within 30 days, decide withi
 Article 14: a found child under 8 is presumed a citizen by birth
 Article 17: revoke within 5 years; 3-year sentence, 7-year penalty
 Article 15: registration after 7 years of marriage or 7 of residence, i.e. 84 months
+Article 201: 5 principles of public finance; 202: 2 kinds of additional allocation
+Article 206: 2 exclusions, 3 ways out; 207: 2 county routes
+Article 209: 4 national taxes, 3 county taxes; 210: 2 waiver duties
+Article 212: 2 conditions on county borrowing; 216: 2 recipients, 3 aims
+Article 220: 3 budget contents; 226: 2 accounting duties; 227: 5 principles, 4 framework items
 Article 217: referral within 10 days, consider within 60, amend by 233
 Article 225: stop at half the due funds, for 60 days, approved within 30
 Article 233: Public Service Commission 9 members, 5 years, eligible once more
@@ -222,7 +228,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-827 such theorems for the articles and 49 for the Fifth Schedule's rows: 876 in
+889 such theorems for the articles and 49 for the Fifth Schedule's rows: 938 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -379,20 +385,19 @@ verbatim.
   that is why chapter names appear in the word scans.
 - The word-list audits are curated lists, not proofs: they can miss a figure
   phrased in words not listed, and they read body slices rather than the
-  extractor's anchors. Over the 56 unmodelled articles the threshold vocabulary
+  extractor's anchors. Over the 39 unmodelled articles the threshold vocabulary
   (per cent, half, quarter, two-thirds, majority) returns no hit at all. The
   supplemental vocabulary (quorum, limit, minimum and maximum, quota, ratio,
-  proportion, generations) returns two, both cross-references rather than
-  figures: 12's "the limits provided or permitted by this Constitution" and
-  201's "future generations". The numeral-and-period scan returns 17 hits in
-  17 of the 56, and none is a cardinal figure: chapter headings caught at
-  slice ends (3, 11, 18, 72, 231, 237, 247, 254), Schedule references in
-  the text (6's First, 74's Third, 262's and 264's Sixth), a chapter reference
-  (79's "Chapter Fifteen"), "any one or more" (234, 258), and annual
-  recurrences (220 and 224's budgets). A digit-plus-unit scan of the same 56
-  returns nothing. The one threshold the wider pass found, 68(2)'s delegated
-  acreages, is now modelled; 90's "in proportion" and 120's "Quorum" heading
-  became modelled with their articles.
+  proportion, generations) returns one, a cross-reference rather than a
+  figure: 12's "the limits provided or permitted by this Constitution". The
+  numeral-and-period scan returns 14 hits in 14 of the 39, and none is a
+  cardinal figure: chapter headings caught at slice ends (3, 11, 18, 72, 237,
+  247, 254), Schedule references in the text (6's First, 74's Third, 262's
+  and 264's Sixth), a chapter reference (79's "Chapter Fifteen"), and "any one
+  or more" (234, 258). A digit-plus-unit scan of the same 39 returns nothing.
+  The one threshold the wider pass found, 68(2)'s delegated acreages, is now
+  modelled; 90's "in proportion" and 120's "Quorum" heading became modelled
+  with their articles, as did 220 and 224's annual budgets.
 - Articles 10, 24, 43 and 68 are modelled for their enumerations, not their
   content. 10 counts three binding occasions and four value clusters; 43 counts
   six economic and social rights; 24 counts five limitation factors, three
@@ -495,6 +500,15 @@ verbatim.
   already counted, so its four modes are quoted but not added. Article 160's
   five election, payment and immunity clauses and Article 173's five fund
   clauses are prose without a list, so they are quotation coverage only.
+- Chapter Twelve's counts follow the text's own signals: 201(1)(a)-(e),
+  202(2)'s "conditionally or unconditionally", 206(1)(a)-(b) and 206(2)(a)-(c),
+  207(2)(a)-(b), 209(1)(a)-(d) and 209(3)(a)-(c), 210(2)(a)-(b), 212(a)-(b),
+  216(1)(a)-(b) and 216(3)(a)-(c), 220(1)(a)-(c), 226(1)(a)-(b), and 227(2)(a)-(d)
+  beside the five printed qualities of 227(1). 201(1)(b)(i)-(iii) is nested in
+  a clause already counted, so its three particulars are quoted but not added.
+  216(5)'s five named recipients are prose like 108(1)'s two leaders and are
+  quoted without a count; 205, 208, 214, 219, 224 and 231 state rules with no
+  list, and 231's three functions end in "and performing other functions".
 - A figure the Constitution hands to legislation is a `Figure`, not a `Nat`
   (`Kenya/Structure.lean`): 68(2)(c)(i)'s acreages are `delegated`, and the
   theorem `the_acreages_are_delegated` says the value is `none`. A duty with no
@@ -527,7 +541,7 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             876 quotation theorems
+                             938 quotation theorems
   Kenya/Structure.lean       stated versus delegated figures; a delegated
                              figure carries no value, 2 theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
@@ -558,9 +572,10 @@ constitution/
                              immunity, succession, temporary incumbency,
                              Cabinet, the Deputy President, secretaries, the
                              Attorney-General, mercy, DPP, 41 theorems
-  Kenya/Finance.lean         Articles 211-233: allocations, revenue bills, stops,
-                             finance officers, commissions, public-service
-                             values, 27 theorems
+  Kenya/Finance.lean         Articles 201-233: principles, funds, taxes, borrowing,
+                             budgets, procurement, allocations, revenue bills,
+                             stops, finance officers, commissions,
+                             public-service values, 43 theorems
   Kenya/Interpretation.lean  Articles 259 and 260: day counting, ages and the
                              financial year, 9 theorems
   Kenya/Judiciary.lean       Articles 159-173: judicial authority and its
@@ -598,7 +613,7 @@ constitution/
   tools/citemap.py           the reference edges, cycles and a write order
 ```
 
-## Where the remaining 56 live
+## Where the remaining 39 live
 
 The layout is thematic, not one file per chapter. A chapter is split only where
 its articles already belong to different themes (Chapter 4's rights sit in
@@ -612,7 +627,6 @@ articles it takes.
 | 1-3 | 1-8, 11-13, 16, 18 | `Constitution.lean` | Q |
 | 5 | 60, 61, 64, 66, 67, 71, 72 | `Land.lean` | E: 60, 61, 64, 67; Q: 66, 71, 72 |
 | 6 | 73, 74, 79 | `Ethics.lean` | Q |
-| 12 | 201, 202, 205-210, 212, 214, 216, 219, 220, 224, 226, 227, 231 | `Finance.lean` | Q |
 | 13 | 234-237 | `PublicService.lean` | Q |
 | 14 | 242-244, 247 | `Security.lean` | Q |
 | 15 | 248, 249, 252-254 | `Commissions.lean` | Q |
@@ -623,8 +637,8 @@ articles it takes.
 only. `D` — a figure handed to an Act — does not occur in the remainder: every
 remaining "Parliament shall enact legislation" clause is a duty with no number,
 so `Figure.delegated` would misrepresent it. The kinds are a working
-classification from reading the clauses. Chapters Four, Seven, Eight, Nine, Ten
-and Eleven are now fully covered: the readings found three "in particular"
+classification from reading the clauses. Chapters Four, Seven, Eight, Nine, Ten,
+Eleven and Twelve are now fully covered: the readings found three "in particular"
 lists (184(1), 190(4), 200(2)) and one "including" list (189(4)) in Chapter
 Eleven, and "including" lists in 23(3), 32(2) and 21(3) of Chapter Four, all
 quoted without a count. Chapter Seven's 82-92 and Chapter Eight's 93-128 are
@@ -632,7 +646,10 @@ counted where the clause enumerates and quoted elsewhere. Chapter Nine's
 129-132, 143 and 150 are counted the same way, and 135 and 151 state duties
 with no list, so they are quotation coverage only. Chapter Ten's 159 and 172
 carry its only closed lists; 160 and 173 state independence, payment and fund
-rules without one.
+rules without one. Chapter Twelve's closed lists are 201, 202, 206, 207, 209,
+210, 212, 216, 220, 226 and 227; 205, 208, 214, 219, 224 and 231 state
+consultation, fund, debt, transfer, budget and central-bank rules without one,
+and 231's three named functions trail "and performing other functions".
 
 ## Design note
 

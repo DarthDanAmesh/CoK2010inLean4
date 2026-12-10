@@ -1970,6 +1970,132 @@ theorem art200_offices :
 theorem art200_quorum :
     art200.has 490 (law!"the procedure of assemblies and executive committees, including the chairing and frequency of meetings, quorums and voting").fold = true := by decide
 
+/-- Article 201: 719 folded characters. -/
+def art201 : Text := law!"thefollowingprinciplesshallguideallaspectsofpublicfinanceintherepublic(a)thereshallbeopennessandaccountabilityincludingpublicparticipationinfinancialmatters(b)thepublicfinancesystemshallpromoteanequitablesocietyandinparticular(i)theburdenoftaxationshallbesharedfairly(ii)revenueraisednationallyshallbesharedequitablyamongnationalandcountygovernmentsand(iii)expenditureshallpromotetheequitabledevelopmentofthecountryincludingbymakingspecialprovisionformarginalisedgroupsandareas(c)theburdensandbenefitsoftheuseofresourcesandpublicborrowingshallbesharedequitablybetweenpresentandfuturegenerations(d)publicmoneyshallbeusedinaprudentandresponsiblewayand(e)financialmanagementshallberesponsibleandfiscalreportingshallbeclear"
+
+theorem art201_openness :
+    art201.has 85 (law!"openness and accountability, including public participation in financial matters").fold = true := by decide
+theorem art201_equitable_society :
+    art201.has 159 (law!"the public finance system shall promote an equitable society").fold = true := by decide
+theorem art201_generations :
+    art201.has 545 (law!"shared equitably between present and future generations").fold = true := by decide
+theorem art201_prudent :
+    art201.has 597 (law!"public money shall be used in a prudent and responsible way").fold = true := by decide
+theorem art201_reporting :
+    art201.has 652 (law!"financial management shall be responsible, and fiscal reporting shall be clear").fold = true := by decide
+
+/-- Article 202: 211 folded characters. -/
+def art202 : Text := law!"revenueraisednationallyshallbesharedequitablyamongthenationalandcountygovernments(2)countygovernmentsmaybegivenadditionalallocationsfromthenationalgovernmentsshareoftherevenueeitherconditionallyorunconditionally"
+
+theorem art202_sharing :
+    art202.has 0 (law!"Revenue raised nationally shall be shared equitably among the national and county governments").fold = true := by decide
+theorem art202_conditional :
+    art202.has 175 (law!"either conditionally or unconditionally").fold = true := by decide
+
+/-- Article 205: 366 folded characters. -/
+def art205 : Text := law!"whenabillthatincludesprovisionsdealingwiththesharingofrevenueoranyfinancialmatterconcerningcountygovernmentsispublishedthecommissiononrevenueallocationshallconsiderthoseprovisionsandmaymakerecommendationstothenationalassemblyandthesenate(2)anyrecommendationsmadebythecommissionshallbetabledinparliamentandeachhouseshallconsidertherecommendationsbeforevotingonthebill"
+
+theorem art205_commission :
+    art205.has 119 (law!"the Commission on Revenue Allocation shall consider those provisions and may make recommendations").fold = true := by decide
+theorem art205_tabled :
+    art205.has 240 (law!"Any recommendations made by the Commission shall be tabled in Parliament").fold = true := by decide
+
+/-- Article 206: 823 folded characters. -/
+def art206 : Text := law!"thereisestablishedtheconsolidatedfundintowhichshallbepaidallmoneyraisedorreceivedbyoronbehalfofthenationalgovernmentexceptmoneythat(a)isreasonablyexcludedfromthefundbyanactofparliamentandpayableintoanotherpublicfundestablishedforaspecificpurposeor(b)mayunderanactofparliamentberetainedbythestateorganthatreceiveditforthepurposeofdefrayingtheexpensesofthestateorgan(2)moneymaybewithdrawnfromtheconsolidatedfundonly(a)inaccordancewithanappropriationbyanactofparliament(b)inaccordancewitharticle222or223or(c)asachargeagainstthefundasauthorisedbythisconstitutionoranactofparliament(3)moneyshallnotbewithdrawnfromanynationalpublicfundotherthantheconsolidatedfundunlessthewithdrawalofthemoneyhasbeenauthorisedbyanactofparliament(4)moneyshallnotbewithdrawnfromtheconsolidatedfundunlessthecontrollerofbudgethasapprovedthewithdrawal"
+
+theorem art206_excluded :
+    art206.has 134 (law!"is reasonably excluded from the Fund by an Act of Parliament").fold = true := by decide
+theorem art206_retained :
+    art206.has 275 (law!"be retained by the State organ that received it").fold = true := by decide
+theorem art206_appropriation :
+    art206.has 416 (law!"in accordance with an appropriation by an Act of Parliament").fold = true := by decide
+theorem art206_charge :
+    art206.has 505 (law!"as a charge against the Fund as authorised by this Constitution or an Act of Parliament").fold = true := by decide
+theorem art206_controller :
+    art206.has 772 (law!"unless the Controller of Budget has approved the withdrawal").fold = true := by decide
+
+/-- Article 207: 666 folded characters. -/
+def art207 : Text := law!"thereshallbeestablishedarevenuefundforeachcountygovernmentintowhichshallbepaidallmoneyraisedorreceivedbyoronbehalfofthecountygovernmentexceptmoneyreasonablyexcludedbyanactofparliament(2)moneymaybewithdrawnfromtherevenuefundofacountygovernmentonly(a)asachargeagainsttherevenuefundthatisprovidedforbyanactofparliamentorbylegislationofthecountyor(b)asauthorisedbyanappropriationbylegislationofthecounty(3)moneyshallnotbewithdrawnfromarevenuefundunlessthecontrollerofbudgethasapprovedthewithdrawal(4)anactofparliamentmay(a)makefurtherprovisionforthewithdrawaloffundsfromacountyrevenuefundand(b)providefortheestablishmentofotherfundsbycountiesandthemanagementofthosefunds"
+
+theorem art207_charge :
+    art207.has 249 (law!"as a charge against the Revenue Fund that is provided for by an Act of Parliament or by legislation of the county").fold = true := by decide
+theorem art207_appropriation :
+    art207.has 346 (law!"as authorised by an appropriation by legislation of the county").fold = true := by decide
+theorem art207_controller :
+    art207.has 442 (law!"unless the Controller of Budget has approved the withdrawal").fold = true := by decide
+theorem art207_further :
+    art207.has 519 (law!"make further provision for the withdrawal of funds from a county Revenue Fund").fold = true := by decide
+
+/-- Article 208: 296 folded characters. -/
+def art208 : Text := law!"thereisestablishedacontingenciesfundtheoperationofwhichshallbeinaccordancewithanactofparliament(2)anactofparliamentshallprovideforadvancesfromthecontingenciesfundifthecabinetsecretaryresponsibleforfinanceissatisfiedthatthereisanurgentandunforeseenneedforexpenditureforwhichthereisnootherauthority"
+
+theorem art208_fund :
+    art208.has 0 (law!"There is established a Contingencies Fund, the operation of which shall be in accordance with an Act of Parliament").fold = true := by decide
+theorem art208_urgent :
+    art208.has 228 (law!"urgent and unforeseen need for expenditure for which there is no other authority").fold = true := by decide
+
+/-- Article 209: 643 folded characters. -/
+def art209 : Text := law!"onlythenationalgovernmentmayimpose(a)incometax(b)valueaddedtax(c)customsdutiesandotherdutiesonimportandexportgoodsand(d)excisetax(2)anactofparliamentmayauthorisethenationalgovernmenttoimposeanyothertaxordutyexceptataxspecifiedinclause(3)(a)or(b)(3)acountymayimpose(a)propertyrates(b)entertainmenttaxesand(c)anyothertaxthatitisauthorisedtoimposebyanactofparliament(4)thenationalandcountygovernmentsmayimposechargesfortheservicestheyprovide(5)thetaxationandotherrevenueraisingpowersofacountyshallnotbeexercisedinawaythatprejudicesnationaleconomicpolicieseconomicactivitiesacrosscountyboundariesorthenationalmobilityofgoodsservicescapitalorlabour"
+
+theorem art209_income :
+    art209.has 37 (law!"income tax").fold = true := by decide
+theorem art209_value_added :
+    art209.has 49 (law!"value-added tax").fold = true := by decide
+theorem art209_customs :
+    art209.has 65 (law!"customs duties and other duties on import and export goods").fold = true := by decide
+theorem art209_excise :
+    art209.has 120 (law!"excise tax").fold = true := by decide
+theorem art209_property :
+    art209.has 267 (law!"property rates").fold = true := by decide
+theorem art209_entertainment :
+    art209.has 283 (law!"entertainment taxes").fold = true := by decide
+theorem art209_charges :
+    art209.has 397 (law!"may impose charges for the services they provide").fold = true := by decide
+
+/-- Article 210: 429 folded characters. -/
+def art210 : Text := law!"notaxorlicensingfeemaybeimposedwaivedorvariedexceptasprovidedbylegislation(2)iflegislationpermitsthewaiverofanytaxorlicensingfee(a)apublicrecordofeachwaivershallbemaintainedtogetherwiththereasonforthewaiverand(b)eachwaiverandthereasonforitshallbereportedtotheauditorgeneral(3)nolawmayexcludeorauthorisetheexclusionofastateofficerfrompaymentoftaxbyreasonof(a)theofficeheldbythatstateofficeror(b)thenatureoftheworkofthestateofficer"
+
+theorem art210_record :
+    art210.has 131 (law!"a public record of each waiver shall be maintained together with the reason for the waiver").fold = true := by decide
+theorem art210_auditor :
+    art210.has 212 (law!"each waiver, and the reason for it, shall be reported to the Auditor-General").fold = true := by decide
+theorem art210_office :
+    art210.has 358 (law!"the office held by that State officer").fold = true := by decide
+theorem art210_nature :
+    art210.has 394 (law!"the nature of the work of the State officer").fold = true := by decide
+
+/-- Article 212: 124 folded characters. -/
+def art212 : Text := law!"acountygovernmentmayborrowonly(a)ifthenationalgovernmentguaranteestheloanand(b)withtheapprovalofthecountygovernmentsassembly"
+
+theorem art212_guarantee :
+    art212.has 33 (law!"if the national government guarantees the loan").fold = true := by decide
+theorem art212_approval :
+    art212.has 79 (law!"with the approval of the county government’s assembly").fold = true := by decide
+
+/-- Article 214: 285 folded characters. -/
+def art214 : Text := law!"thepublicdebtisachargeontheconsolidatedfundbutanactofparliamentmayprovideforchargingallorpartofthepublicdebttootherpublicfunds(2)forthepurposesofthisarticlethepublicdebtmeansallfinancialobligationsattendanttoloansraisedorguaranteedandsecuritiesissuedorguaranteedbythenationalgovernment"
+
+theorem art214_charge :
+    art214.has 0 (law!"The public debt is a charge on the Consolidated Fund").fold = true := by decide
+theorem art214_definition :
+    art214.has 174 (law!"all financial obligations attendant to loans raised or guaranteed").fold = true := by decide
+
+/-- Article 216: 917 folded characters. -/
+def art216 : Text := law!"theprincipalfunctionofthecommissiononrevenueallocationistomakerecommendationsconcerningthebasisfortheequitablesharingofrevenueraisedbythenationalgovernment(a)betweenthenationalandcountygovernmentsand(b)amongthecountygovernments(2)thecommissionshallalsomakerecommendationsonothermattersconcerningthefinancingofandfinancialmanagementbycountygovernmentsasrequiredbythisconstitutionandnationallegislation(3)informulatingrecommendationsthecommissionshallseek(a)topromoteandgiveeffecttothecriteriasetoutinarticle203(1)(b)whenappropriatetodefineandenhancetherevenuesourcesofthenationalandcountygovernmentsand(c)toencouragefiscalresponsibility(4)thecommissionshalldeterminepublishandregularlyreviewapolicyinwhichitsetsoutthecriteriabywhichtoidentifythemarginalisedareasforpurposesofarticle204(2)(5)thecommissionshallsubmititsrecommendationstothesenatethenationalassemblythenationalexecutivecountyassembliesandcountyexecutives"
+
+theorem art216_between :
+    art216.has 158 (law!"between the national and county governments").fold = true := by decide
+theorem art216_among :
+    art216.has 202 (law!"among the county governments").fold = true := by decide
+theorem art216_criteria :
+    art216.has 456 (law!"to promote and give effect to the criteria set out in Article 203 (1)").fold = true := by decide
+theorem art216_sources :
+    art216.has 530 (law!"to define and enhance the revenue sources of the national and county governments").fold = true := by decide
+theorem art216_fiscal :
+    art216.has 604 (law!"to encourage fiscal responsibility").fold = true := by decide
+theorem art216_submit :
+    art216.has 790 (law!"The Commission shall submit its recommendations to the Senate, the National Assembly, the national executive").fold = true := by decide
+
 /-- Article 217: 1954 folded characters. -/
 def art217 : Text := law!"onceeveryfiveyearsthesenateshallbyresolutiondeterminethebasisforallocatingamongthecountiestheshareofnationalrevenuethatisannuallyallocatedtothecountylevelofgovernment(2)indeterminingthebasisofrevenuesharingunderclause(1)thesenateshall(a)takethecriteriainarticle203(1)intoaccount(b)requestandconsiderrecommendationsfromthecommissiononrevenueallocation(c)consultthecountygovernorsthecabinetsecretaryresponsibleforfinanceandanyorganisationofcountygovernmentsand(d)invitethepublicincludingprofessionalbodiestomakesubmissionstoitonthematter(3)withintendaysafterthesenateadoptsaresolutionunderclause(1)thespeakerofthesenateshallrefertheresolutiontothespeakerofthenationalassembly(4)withinsixtydaysafterthesenatesresolutionisreferredunderclause(3)thenationalassemblymayconsidertheresolutionandvotetoapproveitwithorwithoutamendmentsortorejectit(5)ifthenationalassembly(a)doesnotvoteontheresolutionwithinsixtydaystheresolutionshallberegardedashavingbeenapprovedbythenationalassemblywithoutamendmentor(b)votesontheresolutiontheresolutionshallhavebeen(i)amendedonlyifatleasttwothirdsofthemembersoftheassemblyvoteinsupportofanamendment(ii)rejectedonlyifatleasttwothirdsofthemembersoftheassemblyvoteagainstitirrespectivewhetherithasfirstbeenamendedbytheassemblyor(iii)approvedinanyothercase(6)ifthenationalassemblyapprovesanamendedversionoftheresolutionorrejectstheresolutionthesenateatitsoptionmayeither(a)adoptanewresolutionunderclause(1)inwhichcasetheprovisionsofthisclauseandclause(4)and(5)applyafreshor(b)requestthatthematterbereferredtoajointcommitteeofthetwohousesofparliamentformediationunderarticle113appliedwiththenecessarymodifications(7)aresolutionunderthisarticlethatisapprovedunderclause(5)shallbebindinguntilasubsequentresolutionhasbeenapproved(8)despiteclause(1)thesenatemaybyresolutionsupportedbyatleasttwothirdsofitsmembersamendaresolutionatanytimeafterithasbeenapproved(9)clauses(2)to(8)withthenecessarymodificationsapplytoaresolutionunderclause(8)"
 
@@ -1989,6 +2115,72 @@ def art218 : Text := law!"atleasttwomonthsbeforetheendofeachfinancialyeartheresh
 
 theorem art218_lead_months :
     art218.has 0 (law!"At least two months before the end of each financial year").fold = true := by decide
+
+/-- Article 219: 166 folded characters. -/
+def art219 : Text := law!"acountysshareofrevenueraisedbythenationalgovernmentshallbetransferredtothecountywithoutunduedelayandwithoutdeductionexceptwhenthetransferhasbeenstoppedunderarticle225"
+
+theorem art219_delay :
+    art219.has 58 (law!"transferred to the county without undue delay and without deduction").fold = true := by decide
+theorem art219_stop :
+    art219.has 116 (law!"except when the transfer has been stopped under Article 225").fold = true := by decide
+
+/-- Article 220: 327 folded characters. -/
+def art220 : Text := law!"budgetsofthenationalandcountygovernmentsshallcontain(a)estimatesofrevenueandexpendituredifferentiatingbetweenrecurrentanddevelopmentexpenditure(b)proposalsforfinancinganyanticipateddeficitfortheperiodtowhichtheyapplyand(c)proposalsregardingborrowingandotherformsofpublicliabilitythatwillincreasepublicdebtduringthefollowingyear"
+
+theorem art220_recurrent :
+    art220.has 87 (law!"differentiating between recurrent and development expenditure").fold = true := by decide
+theorem art220_deficit :
+    art220.has 146 (law!"proposals for financing any anticipated deficit for the period to which they apply").fold = true := by decide
+theorem art220_borrowing :
+    art220.has 222 (law!"proposals regarding borrowing and other forms of public liability that will increase public debt").fold = true := by decide
+
+/-- Article 224: 211 folded characters. -/
+def art224 : Text := law!"onthebasisofthedivisionofrevenuebillpassedbyparliamentunderarticle218eachcountygovernmentshallprepareandadoptitsownannualbudgetandappropriationbillintheformandaccordingtotheprocedureprescribedinanactofparliament"
+
+theorem art224_basis :
+    art224.has 0 (law!"On the basis of the Division of Revenue Bill passed by Parliament under Article 218").fold = true := by decide
+theorem art224_own :
+    art224.has 69 (law!"each county government shall prepare and adopt its own annual budget and appropriation Bill").fold = true := by decide
+
+/-- Article 226: 935 folded characters. -/
+def art226 : Text := law!"thekeepingoffinancialrecordsandtheauditingofaccountsofallgovernmentsandotherpublicentitiesandprescribeothermeasuresforsecuringefficientandtransparentfiscalmanagementand(b)thedesignationofanaccountingofficerineverypublicentityatthenationalandcountylevelofgovernment(2)theaccountingofficerofanationalpublicentityisaccountabletothenationalassemblyforitsfinancialmanagementandtheaccountingofficerofacountypublicentityisaccountabletothecountyassemblyforitsfinancialmanagement(3)subjecttoclause(4)theaccountsofallgovernmentsandstateorgansshallbeauditedbytheauditorgeneral(4)theaccountsoftheofficeoftheauditorgeneralshallbeauditedandreportedonbyaprofessionallyqualifiedaccountantappointedbythenationalassembly(5)iftheholderofapublicofficeincludingapoliticalofficedirectsorapprovestheuseofpublicfundscontrarytolaworinstructionsthepersonisliableforanylossarisingfromthatuseandshallmakegoodthelosswhetherthepersonremainstheholderoftheofficeornot"
+
+theorem art226_records :
+    art226.has 0 (law!"the keeping of financial records and the auditing of accounts of all governments and other public entities").fold = true := by decide
+theorem art226_officer :
+    art226.has 171 (law!"the designation of an accounting officer in every public entity").fold = true := by decide
+theorem art226_national :
+    art226.has 312 (law!"accountable to the National Assembly for its financial management").fold = true := by decide
+theorem art226_county :
+    art226.has 415 (law!"accountable to the county assembly for its financial management").fold = true := by decide
+theorem art226_liability :
+    art226.has 819 (law!"the person is liable for any loss arising from that use and shall make good the loss").fold = true := by decide
+
+/-- Article 227: 764 folded characters. -/
+def art227 : Text := law!"whenastateorganoranyotherpublicentitycontractsforgoodsorservicesitshalldosoinaccordancewithasystemthatisfairequitabletransparentcompetitiveandcosteffective(2)anactofparliamentshallprescribeaframeworkwithinwhichpoliciesrelatingtoprocurementandassetdisposalshallbeimplementedandmayprovideforalloranyofthefollowing(a)categoriesofpreferenceintheallocationofcontracts(b)theprotectionoradvancementofpersonscategoriesofpersonsorgroupspreviouslydisadvantagedbyunfaircompetitionordiscrimination(c)sanctionsagainstcontractorsthathavenotperformedaccordingtoprofessionallyregulatedprocedurescontractualagreementsorlegislationand(d)sanctionsagainstpersonswhohavedefaultedontheirtaxobligationsorhavebeenguiltyofcorruptpracticesorseriousviolationsoffairemploymentlawsandpractices"
+
+theorem art227_system :
+    art227.has 104 (law!"fair, equitable, transparent, competitive and cost-effective").fold = true := by decide
+theorem art227_preference :
+    art227.has 314 (law!"categories of preference in the allocation of contracts").fold = true := by decide
+theorem art227_disadvantaged :
+    art227.has 365 (law!"the protection or advancement of persons, categories of persons or groups previously disadvantaged").fold = true := by decide
+theorem art227_sanctions :
+    art227.has 488 (law!"sanctions against contractors that have not performed according to professionally regulated procedures").fold = true := by decide
+theorem art227_tax_default :
+    art227.has 619 (law!"sanctions against persons who have defaulted on their tax obligations").fold = true := by decide
+
+/-- Article 231: 586 folded characters. -/
+def art231 : Text := law!"thereisestablishedthecentralbankofkenya(2)thecentralbankofkenyashallberesponsibleforformulatingmonetarypolicypromotingpricestabilityissuingcurrencyandperformingotherfunctionsconferredonitbyanactofparliament(3)thecentralbankofkenyashallnotbeunderthedirectionorcontrolofanypersonorauthorityintheexerciseofitspowersorintheperformanceofitsfunctions(4)notesandcoinsissuedbythecentralbankofkenyamaybearimagesthatdepictorsymbolisekenyaoranaspectofkenyabutshallnotbeartheportraitofanyindividual(5)anactofparliamentshallprovideforthecompositionpowersfunctionsandoperationsofthecentralbankofkenya"
+
+theorem art231_policy :
+    art231.has 84 (law!"formulating monetary policy, promoting price stability, issuing currency").fold = true := by decide
+theorem art231_independent :
+    art231.has 230 (law!"shall not be under the direction or control of any person or authority").fold = true := by decide
+theorem art231_portrait :
+    art231.has 448 (law!"shall not bear the portrait of any individual").fold = true := by decide
+theorem art231_composition :
+    art231.has 521 (law!"the composition, powers, functions and operations of the Central Bank of Kenya").fold = true := by decide
 
 /-- Article 221(1): 1476 folded characters. -/
 def art221 : Text := law!"atleasttwomonthsbeforetheendofeachfinancialyearthecabinetsecretaryresponsibleforfinanceshallsubmittothenationalassemblyestimatesoftherevenueandexpenditureofthenationalgovernmentforthenextfinancialyeartobetabledinthenationalassembly(2)theestimatesreferredtoinclause(1)shall(a)includeestimatesforexpenditurefromtheequalisationfundand(b)beintheformandaccordingtotheprocedureprescribedbyanactofparliament(3)thenationalassemblyshallconsidertheestimatessubmittedunderclause(1)togetherwiththeestimatessubmittedbytheparliamentaryservicecommissionandthechiefregistrarofthejudiciaryunderarticles127and173respectively(4)beforethenationalassemblyconsiderstheestimatesofrevenueandexpenditureacommitteeoftheassemblyshalldiscussandreviewtheestimatesandmakerecommendationstotheassembly(5)indiscussingandreviewingtheestimatesthecommitteeshallseekrepresentationsfromthepublicandtherecommendationsshallbetakenintoaccountwhenthecommitteemakesitsrecommendationstothenationalassembly(6)whentheestimatesofnationalgovernmentexpenditureandtheestimatesofexpenditureforthejudiciaryandparliamenthavebeenapprovedbythenationalassemblytheyshallbeincludedinanappropriationbillwhichshallbeintroducedintothenationalassemblytoauthorisethewithdrawalfromtheconsolidatedfundofthemoneyneededfortheexpenditureandfortheappropriationofthatmoneyforthepurposesmentionedinthebill(7)theappropriationbillmentionedinclause(6)shallnotincludeexpendituresthatarechargedontheconsolidatedfundbythisconstitutionoranactofparliament"

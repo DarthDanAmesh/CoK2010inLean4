@@ -18,13 +18,25 @@ terms for the Controller and the Auditor-General, reports every four months,
 audits in six, debate in three. Article 233: a nine-member Public Service
 Commission with two five-year terms. Article 232: nine values and principles of
 public service, applied in two spheres, with three groups to be given equal
-opportunity. `Kenya.Source` proves each figure stands in
+opportunity. Article 201: five principles of public finance. Article 202: an
+additional allocation is made conditionally or unconditionally. Articles 206 and
+207: two exclusions from the Consolidated Fund, three ways money leaves it, and
+two ways it leaves a county Revenue Fund. Article 209: four national taxes and
+three county taxes; 210: two duties attach to a tax waiver. Article 212: two
+conditions on county borrowing. Article 216: the Commission recommends on two
+fronts and seeks three ends. Article 220: a budget contains three things; 226:
+two record-keeping duties. Article 227: five procurement principles and four
+framework items. `Kenya.Source` proves each figure stands in
 the text; this file checks the arithmetic.
 
 What is not modelled: the allocation formula itself (217(2)), the division of
 revenue between the two levels (218), the contents of the estimates and the
-Appropriation Bill, the fiscal responsibility principles of Article 201, and the
-procedure by which Parliament approves a stopped transfer.
+Appropriation Bill, the substance of each fiscal principle behind the five
+headings of Article 201, and the procedure by which Parliament approves a
+stopped transfer. Articles 205, 208, 214, 219, 224 and 231 state consultation,
+fund, debt, transfer, budget and central-bank rules with no closed list; 231's
+three named functions trail "and performing other functions", so they are quoted
+but not counted. All six are quotation coverage only.
 -/
 
 namespace Kenya
@@ -239,6 +251,119 @@ theorem two_public_service_spheres : publicServiceSpheres = 2 := by decide
 
 theorem three_equal_opportunity_groups : equalOpportunityGroups = 3 := by
   decide
+
+/-! ## Article 201: the principles of public finance -/
+
+/-- 201(1)(a)-(e): openness, an equitable society, fairness between
+generations, prudence, and clear fiscal reporting. -/
+def publicFinancePrinciples : Nat := 5
+
+theorem five_public_finance_principles : publicFinancePrinciples = 5 := by
+  decide
+
+/-! ## Article 202: equitable sharing and additional allocations -/
+
+/-- 202(2): an additional allocation is given conditionally or unconditionally. -/
+def additionalAllocationModes : Nat := 2
+
+theorem two_additional_allocation_modes : additionalAllocationModes = 2 := by
+  decide
+
+/-! ## Articles 206 and 207: the Consolidated Fund and the county funds -/
+
+/-- 206(1)(a)-(b): money excluded by an Act, or retained by the organ that
+received it. -/
+def consolidatedFundExceptions : Nat := 2
+
+/-- 206(2)(a)-(c): an appropriation, Articles 222 or 223, or a charge. -/
+def consolidatedFundWithdrawalModes : Nat := 3
+
+/-- 207(2)(a)-(b): a charge under legislation, or a county appropriation. -/
+def countyWithdrawalRoutes : Nat := 2
+
+theorem two_consolidated_fund_exceptions :
+    consolidatedFundExceptions = 2 := by decide
+
+theorem three_ways_out_of_the_fund :
+    consolidatedFundWithdrawalModes = 3 := by decide
+
+theorem two_county_withdrawal_routes : countyWithdrawalRoutes = 2 := by decide
+
+/-! ## Articles 209 and 210: taxing powers -/
+
+/-- 209(1)(a)-(d): income tax, value-added tax, customs, excise. -/
+def nationalTaxes : Nat := 4
+
+/-- 209(3)(a)-(c): property rates, entertainment taxes, and whatever an Act
+allows. -/
+def countyTaxes : Nat := 3
+
+/-- 210(2)(a)-(b): a public record of each waiver, and a report to the
+Auditor-General. -/
+def taxWaiverDuties : Nat := 2
+
+theorem four_national_taxes : nationalTaxes = 4 := by decide
+
+theorem three_county_taxes : countyTaxes = 3 := by decide
+
+theorem the_national_list_is_the_longer : countyTaxes < nationalTaxes := by
+  decide
+
+theorem two_tax_waiver_duties : taxWaiverDuties = 2 := by decide
+
+/-! ## Article 212: borrowing by a county -/
+
+/-- 212(a)-(b): a national guarantee, and the assembly's approval. -/
+def countyBorrowingConditions : Nat := 2
+
+theorem two_conditions_on_county_borrowing :
+    countyBorrowingConditions = 2 := by decide
+
+/-! ## Article 216: the Commission's recommendations -/
+
+/-- 216(1)(a)-(b): between the two levels, and among the counties. -/
+def craRecommendationRecipients : Nat := 2
+
+/-- 216(3)(a)-(c): the Article 203 criteria, wider revenue sources, and fiscal
+responsibility. -/
+def craRecommendationAims : Nat := 3
+
+theorem two_recommendation_recipients :
+    craRecommendationRecipients = 2 := by decide
+
+theorem three_recommendation_aims : craRecommendationAims = 3 := by decide
+
+/-! ## Articles 220 and 226: what a budget holds, who answers for it -/
+
+/-- 220(1)(a)-(c): revenue and expenditure, deficit financing, borrowing. -/
+def budgetContents : Nat := 3
+
+/-- 226(1)(a)-(b): financial records and audit, and an accounting officer in
+every entity. -/
+def accountingDuties : Nat := 2
+
+theorem three_budget_contents : budgetContents = 3 := by decide
+
+theorem two_accounting_duties : accountingDuties = 2 := by decide
+
+/-! ## Article 227: procurement -/
+
+/-- 227(1): fair, equitable, transparent, competitive and cost-effective. -/
+def procurementPrinciples : Nat := 5
+
+/-- 227(2)(a)-(d): preferences, advancement, and two sets of sanctions. -/
+def procurementFrameworkItems : Nat := 4
+
+theorem five_procurement_principles : procurementPrinciples = 5 := by decide
+
+theorem four_procurement_framework_items :
+    procurementFrameworkItems = 4 := by decide
+
+#eval s!"Article 201: {publicFinancePrinciples} principles of public finance; 202: {additionalAllocationModes} kinds of additional allocation"
+#eval s!"Article 206: {consolidatedFundExceptions} exclusions, {consolidatedFundWithdrawalModes} ways out; 207: {countyWithdrawalRoutes} county routes"
+#eval s!"Article 209: {nationalTaxes} national taxes, {countyTaxes} county taxes; 210: {taxWaiverDuties} waiver duties"
+#eval s!"Article 212: {countyBorrowingConditions} conditions on county borrowing; 216: {craRecommendationRecipients} recipients, {craRecommendationAims} aims"
+#eval s!"Article 220: {budgetContents} budget contents; 226: {accountingDuties} accounting duties; 227: {procurementPrinciples} principles, {procurementFrameworkItems} framework items"
 
 #eval s!"Article 217: referral within {referralDays} days, consider within {assemblyConsiderDays}, amend by {resolutionAmendmentVotes}"
 #eval s!"Article 225: stop at half the due funds, for {stopLifeDays} days, approved within {stopApprovalDays}"

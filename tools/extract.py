@@ -2762,6 +2762,173 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art201",
+        "label": "Article 201",
+        "start": "The following principles shall guide all aspects of public finance in the Republic",
+        "end": "fiscal reporting shall be clear.",
+        "quotes": [
+            ("openness",
+             "openness and accountability, including public participation in "
+             "financial matters"),
+            ("equitable_society",
+             "the public finance system shall promote an equitable society"),
+            ("generations",
+             "shared equitably between present and future generations"),
+            ("prudent",
+             "public money shall be used in a prudent and responsible way"),
+            ("reporting",
+             "financial management shall be responsible, and fiscal reporting "
+             "shall be clear"),
+        ],
+    },
+    {
+        "id": "art202",
+        "label": "Article 202",
+        "start": "Revenue raised nationally shall be shared equitably among the national and county governments",
+        "end": "either conditionally or unconditionally.",
+        "quotes": [
+            ("sharing",
+             "Revenue raised nationally shall be shared equitably among the "
+             "national and county governments"),
+            ("conditional", "either conditionally or unconditionally"),
+        ],
+    },
+    {
+        "id": "art205",
+        "label": "Article 205",
+        "start": "When a Bill that includes provisions dealing with the sharing of revenue",
+        "end": "each House shall consider the recommendations before voting on the Bill.",
+        "quotes": [
+            ("commission",
+             "the Commission on Revenue Allocation shall consider those "
+             "provisions and may make recommendations"),
+            ("tabled",
+             "Any recommendations made by the Commission shall be tabled in "
+             "Parliament"),
+        ],
+    },
+    {
+        "id": "art206",
+        "label": "Article 206",
+        "start": "There is established the Consolidated Fund into which shall be paid all money",
+        "end": "unless the Controller of Budget has approved the withdrawal.",
+        "quotes": [
+            ("excluded",
+             "is reasonably excluded from the Fund by an Act of Parliament"),
+            ("retained",
+             "be retained by the State organ that received it"),
+            ("appropriation", "in accordance with an appropriation by an Act of Parliament"),
+            ("charge",
+             "as a charge against the Fund as authorised by this Constitution or "
+             "an Act of Parliament"),
+            ("controller",
+             "unless the Controller of Budget has approved the withdrawal"),
+        ],
+    },
+    {
+        "id": "art207",
+        "label": "Article 207",
+        "start": "There shall be established a Revenue Fund for each county government",
+        "end": "the management of those funds.",
+        "quotes": [
+            ("charge",
+             "as a charge against the Revenue Fund that is provided for by an Act "
+             "of Parliament or by legislation of the county"),
+            ("appropriation",
+             "as authorised by an appropriation by legislation of the county"),
+            ("controller",
+             "unless the Controller of Budget has approved the withdrawal"),
+            ("further",
+             "make further provision for the withdrawal of funds from a county "
+             "Revenue Fund"),
+        ],
+    },
+    {
+        "id": "art208",
+        "label": "Article 208",
+        "start": "There is established a Contingencies Fund",
+        "end": "urgent and unforeseen need for expenditure for which there is no other authority.",
+        "quotes": [
+            ("fund",
+             "There is established a Contingencies Fund, the operation of which "
+             "shall be in accordance with an Act of Parliament"),
+            ("urgent",
+             "urgent and unforeseen need for expenditure for which there is no "
+             "other authority"),
+        ],
+    },
+    {
+        "id": "art209",
+        "label": "Article 209",
+        "start": "Only the national government may impose",
+        "end": "the national mobility of goods, services, capital or labour.",
+        "quotes": [
+            ("income", "income tax"),
+            ("value_added", "value-added tax"),
+            ("customs", "customs duties and other duties on import and export goods"),
+            ("excise", "excise tax"),
+            ("property", "property rates"),
+            ("entertainment", "entertainment taxes"),
+            ("charges", "may impose charges for the services they provide"),
+        ],
+    },
+    {
+        "id": "art210",
+        "label": "Article 210",
+        "start": "No tax or licensing fee may be imposed, waived or varied except as provided by legislation.",
+        "end": "the nature of the work of the State officer.",
+        "quotes": [
+            ("record",
+             "a public record of each waiver shall be maintained together with the "
+             "reason for the waiver"),
+            ("auditor",
+             "each waiver, and the reason for it, shall be reported to the "
+             "Auditor-General"),
+            ("office", "the office held by that State officer"),
+            ("nature", "the nature of the work of the State officer"),
+        ],
+    },
+    {
+        "id": "art212",
+        "label": "Article 212",
+        "start": "A county government may borrow only",
+        "end": "with the approval of the county government\u2019s assembly.",
+        "quotes": [
+            ("guarantee", "if the national government guarantees the loan"),
+            ("approval", "with the approval of the county government\u2019s assembly"),
+        ],
+    },
+    {
+        "id": "art214",
+        "label": "Article 214",
+        "start": "The public debt is a charge on the Consolidated Fund",
+        "end": "securities issued or guaranteed by the national government.",
+        "quotes": [
+            ("charge", "The public debt is a charge on the Consolidated Fund"),
+            ("definition",
+             "all financial obligations attendant to loans raised or guaranteed"),
+        ],
+    },
+    {
+        "id": "art216",
+        "label": "Article 216",
+        "start": "The principal function of the Commission on Revenue Allocation is to make recommendations",
+        "end": "county assemblies and county executives.",
+        "quotes": [
+            ("between", "between the national and county governments"),
+            ("among", "among the county governments"),
+            ("criteria",
+             "to promote and give effect to the criteria set out in Article 203 (1)"),
+            ("sources",
+             "to define and enhance the revenue sources of the national and county "
+             "governments"),
+            ("fiscal", "to encourage fiscal responsibility"),
+            ("submit",
+             "The Commission shall submit its recommendations to the Senate, the "
+             "National Assembly, the national executive"),
+        ],
+    },
+    {
         "id": "art217",
         "label": "Article 217",
         "start": "Once every five years, the Senate shall, by resolution, determine the basis",
@@ -2783,6 +2950,105 @@ ARTICLES = [
         "quotes": [
             ("lead_months",
              "At least two months before the end of each financial year"),
+        ],
+    },
+    {
+        "id": "art219",
+        "label": "Article 219",
+        "start": "A county\u2019s share of revenue raised by the national government shall be transferred",
+        "end": "except when the transfer has been stopped under Article 225.",
+        "quotes": [
+            ("delay",
+             "transferred to the county without undue delay and without deduction"),
+            ("stop", "except when the transfer has been stopped under Article 225"),
+        ],
+    },
+    {
+        "id": "art220",
+        "label": "Article 220",
+        "start": "Budgets of the national and county governments shall contain",
+        "end": "will increase public debt during the following year.",
+        "quotes": [
+            ("recurrent",
+             "differentiating between recurrent and development expenditure"),
+            ("deficit",
+             "proposals for financing any anticipated deficit for the period to "
+             "which they apply"),
+            ("borrowing",
+             "proposals regarding borrowing and other forms of public liability "
+             "that will increase public debt"),
+        ],
+    },
+    {
+        "id": "art224",
+        "label": "Article 224",
+        "start": "On the basis of the Division of Revenue Bill passed by Parliament under Article 218",
+        "end": "prescribed in an Act of Parliament.",
+        "quotes": [
+            ("basis",
+             "On the basis of the Division of Revenue Bill passed by Parliament "
+             "under Article 218"),
+            ("own",
+             "each county government shall prepare and adopt its own annual budget "
+             "and appropriation Bill"),
+        ],
+    },
+    {
+        "id": "art226",
+        "label": "Article 226",
+        "start": "the keeping of financial records and the auditing of accounts of all governments",
+        "end": "shall make good the loss, whether the person remains the holder of the office or not.",
+        "quotes": [
+            ("records",
+             "the keeping of financial records and the auditing of accounts of all "
+             "governments and other public entities"),
+            ("officer",
+             "the designation of an accounting officer in every public entity"),
+            ("national",
+             "accountable to the National Assembly for its financial management"),
+            ("county",
+             "accountable to the county assembly for its financial management"),
+            ("liability",
+             "the person is liable for any loss arising from that use and shall "
+             "make good the loss"),
+        ],
+    },
+    {
+        "id": "art227",
+        "label": "Article 227",
+        "start": "When a State organ or any other public entity contracts for goods or services",
+        "end": "serious violations of fair employment laws and practices.",
+        "quotes": [
+            ("system",
+             "fair, equitable, transparent, competitive and cost-effective"),
+            ("preference", "categories of preference in the allocation of contracts"),
+            ("disadvantaged",
+             "the protection or advancement of persons, categories of persons or "
+             "groups previously disadvantaged"),
+            ("sanctions",
+             "sanctions against contractors that have not performed according to "
+             "professionally regulated procedures"),
+            ("tax_default",
+             "sanctions against persons who have defaulted on their tax "
+             "obligations"),
+        ],
+    },
+    {
+        "id": "art231",
+        "label": "Article 231",
+        "start": "There is established the Central Bank of Kenya",
+        "end": "the composition, powers, functions and operations of the Central Bank of Kenya.",
+        "quotes": [
+            ("policy",
+             "formulating monetary policy, promoting price stability, issuing "
+             "currency"),
+            ("independent",
+             "shall not be under the direction or control of any person or "
+             "authority"),
+            ("portrait", "shall not bear the portrait of any individual"),
+            ("composition",
+             "the composition, powers, functions and operations of the Central "
+             "Bank of Kenya"),
         ],
     },
     {
