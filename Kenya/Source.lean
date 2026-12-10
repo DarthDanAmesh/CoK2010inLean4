@@ -1448,6 +1448,128 @@ theorem art158_others :
 theorem art158_half_pay :
     art158.has 1387 (law!"shall be entitled to half of their remuneration").fold = true := by decide
 
+/-- Article 129: 225 folded characters. -/
+def art129 : Text := law!"executiveauthorityderivesfromthepeopleofkenyaandshallbeexercisedinaccordancewiththisconstitution(2)executiveauthorityshallbeexercisedinamannercompatiblewiththeprincipleofservicetothepeopleofkenyaandfortheirwellbeingandbenefit"
+
+theorem art129_from_the_people :
+    art129.has 0 (law!"Executive authority derives from the people of Kenya").fold = true := by decide
+theorem art129_service :
+    art129.has 99 (law!"Executive authority shall be exercised in a manner compatible with the principle of service to the people of Kenya").fold = true := by decide
+
+/-- Article 130: 192 folded characters. -/
+def art130 : Text := law!"thenationalexecutiveoftherepubliccomprisesthepresidentthedeputypresidentandtherestofthecabinet(2)thecompositionofthenationalexecutiveshallreflecttheregionalandethnicdiversityofthepeopleofkenya"
+
+theorem art130_composition :
+    art130.has 33 (law!"comprises the President, the Deputy President and the rest of the Cabinet").fold = true := by decide
+theorem art130_diversity :
+    art130.has 133 (law!"shall reflect the regional and ethnic diversity of the people of Kenya").fold = true := by decide
+
+/-- Article 131: 592 folded characters. -/
+def art131 : Text := law!"istheheadofstateandgovernment(b)exercisestheexecutiveauthorityoftherepublicwiththeassistanceofthedeputypresidentandcabinetsecretaries(c)isthecommanderinchiefofthekenyadefenceforces(d)isthechairpersonofthenationalsecuritycounciland(e)isasymbolofnationalunity(2)thepresidentshall(a)respectupholdandsafeguardthisconstitution(b)safeguardthesovereigntyoftherepublic(c)promoteandenhancetheunityofthenation(d)promoterespectforthediversityofthepeopleandcommunitiesofkenyaand(e)ensuretheprotectionofhumanrightsandfundamentalfreedomsandtheruleoflaw(3)thepresidentshallnotholdanyotherstateorpublicoffice"
+
+theorem art131_head_of_state :
+    art131.has 0 (law!"is the Head of State and Government").fold = true := by decide
+theorem art131_executive_authority :
+    art131.has 32 (law!"exercises the executive authority of the Republic, with the assistance of the Deputy President and Cabinet Secretaries").fold = true := by decide
+theorem art131_commander_in_chief :
+    art131.has 136 (law!"is the Commander-in-Chief of the Kenya Defence Forces").fold = true := by decide
+theorem art131_security_chair :
+    art131.has 183 (law!"is the chairperson of the National Security Council").fold = true := by decide
+theorem art131_unity :
+    art131.has 233 (law!"is a symbol of national unity").fold = true := by decide
+theorem art131_safeguard :
+    art131.has 280 (law!"respect, uphold and safeguard this Constitution").fold = true := by decide
+theorem art131_human_rights :
+    art131.has 469 (law!"ensure the protection of human rights and fundamental freedoms and the rule of law").fold = true := by decide
+theorem art131_no_other_office :
+    art131.has 541 (law!"The President shall not hold any other State or public office").fold = true := by decide
+
+/-- Article 132: 1837 folded characters. -/
+def art132 : Text := law!"addresstheopeningofeachnewlyelectedparliament(b)addressaspecialsittingofparliamentonceeveryyearandmayaddressparliamentatanyothertimeand(c)onceeveryyear(i)reportinanaddresstothenationonallthemeasurestakenandtheprogressachievedintherealisationofthenationalvaluesreferredtoinarticle10(ii)publishinthegazettethedetailsofthemeasuresandprogressundersubparagraph(i)and(iii)submitareportfordebatetothenationalassemblyontheprogressmadeinfulfillingtheinternationalobligationsoftherepublic(2)thepresidentshallnominateandwiththeapprovalofthenationalassemblyappointandmaydismiss(a)thecabinetsecretariesinaccordancewitharticle152(b)theattorneygeneralinaccordancewitharticle156(c)thesecretarytothecabinetinaccordancewitharticle154(d)principalsecretariesinaccordancewitharticle155(e)highcommissionersambassadorsanddiplomaticandconsularrepresentativesand(f)inaccordancewiththisconstitutionanyotherstateorpublicofficerwhomthisconstitutionrequiresorempowersthepresidenttoappointordismiss(3)thepresidentshall(a)chaircabinetmeetings(b)directandcoordinatethefunctionsofministriesandgovernmentdepartmentsand(c)byadecisionpublishedinthegazetteassignresponsibilityfortheimplementationandadministrationofanyactofparliamenttoacabinetsecretarytotheextentnotinconsistentwithanyactofparliament(4)thepresidentmay(a)performanyotherexecutivefunctionprovidedforinthisconstitutionorinnationallegislationandexceptasotherwiseprovidedforinthisconstitutionmayestablishanofficeinthepublicserviceinaccordancewiththerecommendationofthepublicservicecommission(b)receiveforeigndiplomaticandconsularrepresentatives(c)conferhonoursinthenameofthepeopleandtherepublic(d)subjecttoarticle58declareastateofemergencyand(e)withtheapprovalofparliamentdeclarewar(5)thepresidentshallensurethattheinternationalobligationsoftherepublicarefulfilledthroughtheactionsoftherelevantcabinetsecretaries"
+
+theorem art132_opening :
+    art132.has 0 (law!"address the opening of each newly elected Parliament").fold = true := by decide
+theorem art132_annual_address :
+    art132.has 48 (law!"address a special sitting of Parliament once every year").fold = true := by decide
+theorem art132_national_values :
+    art132.has 154 (law!"report, in an address to the nation, on all the measures taken and the progress achieved in the realisation of the national values").fold = true := by decide
+theorem art132_gazette :
+    art132.has 285 (law!"publish in the Gazette the details of the measures and progress under sub-paragraph (i)").fold = true := by decide
+theorem art132_international_report :
+    art132.has 366 (law!"submit a report for debate to the National Assembly on the progress made in fulfilling the international obligations of the Republic").fold = true := by decide
+theorem art132_appointments :
+    art132.has 481 (law!"The President shall nominate and, with the approval of the National Assembly, appoint, and may dismiss").fold = true := by decide
+theorem art132_diplomats :
+    art132.has 767 (law!"high commissioners, ambassadors and diplomatic and consular representatives").fold = true := by decide
+theorem art132_chair_cabinet :
+    art132.has 991 (law!"chair Cabinet meetings").fold = true := by decide
+theorem art132_assign :
+    art132.has 1087 (law!"by a decision published in the Gazette, assign responsibility for the implementation and administration of any Act of Parliament to a Cabinet Secretary").fold = true := by decide
+theorem art132_declare_war :
+    art132.has 1670 (law!"with the approval of Parliament, declare war").fold = true := by decide
+theorem art132_fulfil :
+    art132.has 1710 (law!"The President shall ensure that the international obligations of the Republic are fulfilled through the actions of the relevant Cabinet Secretaries").fold = true := by decide
+
+/-- Article 135: 148 folded characters. -/
+def art135 : Text := law!"adecisionofthepresidentintheperformanceofanyfunctionofthepresidentunderthisconstitutionshallbeinwritingandshallbearthesealandsignatureofthepresident"
+
+theorem art135_in_writing :
+    art135.has 0 (law!"A decision of the President in the performance of any function of the President under this Constitution shall be in writing").fold = true := by decide
+theorem art135_seal :
+    art135.has 106 (law!"shall bear the seal and signature of the President").fold = true := by decide
+
+/-- Article 143: 795 folded characters. -/
+def art143 : Text := law!"criminalproceedingsshallnotbeinstitutedorcontinuedinanycourtagainstthepresidentorapersonperformingthefunctionsofthatofficeduringtheirtenureofoffice(2)civilproceedingsshallnotbeinstitutedinanycourtagainstthepresidentorthepersonperformingthefunctionsofthatofficeduringtheirtenureofofficeinrespectofanythingdoneornotdoneintheexerciseoftheirpowersunderthisconstitution(3)whereprovisionismadeinlawlimitingthetimewithinwhichproceedingsunderclause(1)or(2)maybebroughtagainstapersonaperiodoftimeduringwhichthepersonholdsorperformsthefunctionsoftheofficeofthepresidentshallnotbetakenintoaccountincalculatingtheperiodoftimeprescribedbythatlaw(4)theimmunityofthepresidentunderthisarticleshallnotextendtoacrimeforwhichthepresidentmaybeprosecutedunderanytreatytowhichkenyaispartyandwhichprohibitssuchimmunity"
+
+theorem art143_criminal :
+    art143.has 0 (law!"Criminal proceedings shall not be instituted or continued in any court against the President").fold = true := by decide
+theorem art143_civil :
+    art143.has 150 (law!"Civil proceedings shall not be instituted in any court against the President").fold = true := by decide
+theorem art143_tolling :
+    art143.has 559 (law!"shall not be taken into account in calculating the period of time prescribed by that law").fold = true := by decide
+theorem art143_treaty :
+    art143.has 676 (law!"shall not extend to a crime for which the President may be prosecuted under any treaty to which Kenya is party").fold = true := by decide
+
+/-- Article 150: 482 folded characters. -/
+def art150 : Text := law!"thedeputypresidentmayberemovedfromoffice(a)onthegroundofphysicalormentalincapacitytoperformthefunctionsoftheofficeor(b)onimpeachment(i)onthegroundofagrossviolationofaprovisionofthisconstitutionoranyotherlaw(ii)wherethereareseriousreasonstobelievethatthedeputypresidenthascommittedacrimeundernationalorinternationallawor(iii)forgrossmisconduct(2)theprovisionsofarticles144and145relatingtotheremovalofthepresidentshallapplywiththenecessarymodificationstotheremovalofthedeputypresident"
+
+theorem art150_incapacity :
+    art150.has 43 (law!"on the ground of physical or mental incapacity to perform the functions of the office").fold = true := by decide
+theorem art150_impeachment :
+    art150.has 119 (law!"on impeachment").fold = true := by decide
+theorem art150_gross_violation :
+    art150.has 135 (law!"on the ground of a gross violation of a provision of this Constitution or any other law").fold = true := by decide
+theorem art150_crime :
+    art150.has 210 (law!"where there are serious reasons to believe that the Deputy President has committed a crime under national or international law").fold = true := by decide
+theorem art150_misconduct :
+    art150.has 324 (law!"for gross misconduct").fold = true := by decide
+theorem art150_borrowed :
+    art150.has 345 (law!"The provisions of Articles 144 and 145 relating to the removal of the President shall apply").fold = true := by decide
+
+/-- Article 151: 403 folded characters. -/
+def art151 : Text := law!"theremunerationandbenefitspayabletothepresidentandthedeputypresidentshallbeachargeontheconsolidatedfund(2)theremunerationbenefitsandprivilegesofthepresidentanddeputypresidentshallnotbevariedtotheirdisadvantagewhileinoffice(3)theretirementbenefitspayabletoaformerpresidentandaformerdeputypresidentthefacilitiesavailabletoandtheprivilegesenjoyedbythemshallnotbevariedtotheirdisadvantageduringtheirlifetime"
+
+theorem art151_consolidated_fund :
+    art151.has 68 (law!"shall be a charge on the Consolidated Fund").fold = true := by decide
+theorem art151_in_office :
+    art151.has 174 (law!"shall not be varied to their disadvantage while in office").fold = true := by decide
+theorem art151_retirement :
+    art151.has 296 (law!"the facilities available to and the privileges enjoyed by them, shall not be varied to their disadvantage during their lifetime").fold = true := by decide
+
+/-- Article 153: 501 folded characters. -/
+def art153 : Text := law!"adecisionbythecabinetshallbeinwriting(2)cabinetsecretariesareaccountableindividuallyandcollectivelytothepresidentfortheexerciseoftheirpowersandtheperformanceoftheirfunctions(3)acabinetsecretaryshallattendbeforeacommitteeofthenationalassemblyorthesenatewhenrequiredbythecommitteeandansweranyquestionconcerningamatterforwhichthecabinetsecretaryisresponsible(4)cabinetsecretariesshall(a)actinaccordancewiththisconstitutionand(b)provideparliamentwithfullandregularreportsconcerningmattersundertheircontrol"
+
+theorem art153_in_writing :
+    art153.has 0 (law!"A decision by the Cabinet shall be in writing").fold = true := by decide
+theorem art153_accountable :
+    art153.has 40 (law!"Cabinet Secretaries are accountable individually, and collectively, to the President").fold = true := by decide
+theorem art153_attend :
+    art153.has 176 (law!"A Cabinet Secretary shall attend before a committee of the National Assembly, or the Senate, when required by the committee").fold = true := by decide
+theorem art153_act :
+    art153.has 384 (law!"act in accordance with this Constitution").fold = true := by decide
+theorem art153_reports :
+    art153.has 425 (law!"provide Parliament with full and regular reports concerning matters under their control").fold = true := by decide
+
 /-- Article 161: 407 folded characters. -/
 def art161 : Text := law!"thejudiciaryconsistsofthejudgesofthesuperiorcourtsmagistratesotherjudicialofficersandstaff(2)thereisestablishedtheofficeof(a)chiefjusticewhoshallbetheheadofthejudiciary(b)deputychiefjusticewhoshallbethedeputyheadofthejudiciaryand(c)chiefregistrarofthejudiciarywhoshallbethechiefadministratorandaccountingofficerofthejudiciary(3)thejudicialservicecommissionmayestablishotherofficesofregistrarasmaybenecessary"
 

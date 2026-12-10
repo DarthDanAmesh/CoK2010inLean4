@@ -1,18 +1,28 @@
 import Kenya.Election
 
 /-!
-# Chapter Eight: the executive
+# Chapter Nine: the executive
 
-Nominating a President (137), replacing one who dies (139) or resigns (146),
+The principles and shape of the executive (129, 130), the authority and
+functions of the President (131, 132), decisions and immunity (135, 143),
+nominating a President (137), replacing one who dies (139) or resigns (146),
 challenging an election (140), the swearing-in (141), the term limit (142), the
 powers withheld during a temporary incumbency (134), the Deputy President
-(147-149), the Cabinet and its dismissal (152), the Secretary to the Cabinet and
-the Principal Secretaries (154, 155), the Attorney-General (156), mercy (133),
-and the DPP's term, suspension and tribunal (157, 158).
+(147-151), the Cabinet and its dismissal (152, 153), the Secretary to the
+Cabinet and the Principal Secretaries (154, 155), the Attorney-General (156),
+mercy (133), and the DPP's term, suspension and tribunal (157, 158).
+
+Article 129's two principles are its two clauses and the marginal heading is
+plural. 130 names three office-holders; 131's two lists of five are lettered
+closed lists. 132 counts its four lettered lists and the annual-report triple
+nested in 132(1)(c). 143's two immunities are clauses (1) and (2); the time
+tolling and the treaty exception are quoted, not counted. 150's two grounds
+carry three impeachment particulars. 135 and 151 state duties and protections
+without a list and are quoted only.
 
 What is not modelled: 141's "first Tuesday" rule, which is calendar
-arithmetic; who the "majority of the counties" are; and the grounds courts
-read into "unable to perform".
+arithmetic; who the "majority of the counties" are; the grounds courts read
+into "unable to perform"; and whether a decision bears the President's seal.
 -/
 
 namespace Kenya
@@ -225,5 +235,114 @@ theorem three_attorney_general_functions : attorneyGeneralFunctions = 3 := by
 #eval s!"Article 156: {attorneyGeneralFunctions} statutory functions for the Attorney-General"
 #eval s!"Article 134: {withheldPowers} powers withheld across {temporaryIncumbencyPeriods} temporary periods"
 #eval s!"Article 147: {deputyFunctions} Deputy President functions, {deputyOtherOffices} other offices"
+
+/-! ## Articles 129, 130: the principles and shape of the executive -/
+
+/-- 129(1)-(2): authority derives from the people, and is exercised as service
+to them. The marginal heading reads "Principles", in the plural. -/
+def executivePrinciples : Nat := 2
+
+/-- 130(1): the President, the Deputy President and the rest of the Cabinet. -/
+def nationalExecutiveComponents : Nat := 3
+
+theorem two_executive_principles : executivePrinciples = 2 := by decide
+
+theorem three_executive_components : nationalExecutiveComponents = 3 := by decide
+
+/-! ## Article 131: the authority of the President -/
+
+/-- 131(1)(a)-(e): Head of State and Government, the executive authority, the
+Commander-in-Chief, the chair of the National Security Council, and a symbol of
+national unity. -/
+def presidentAttributes : Nat := 5
+
+/-- 131(2)(a)-(e): respect the Constitution, safeguard sovereignty, promote
+unity, respect diversity, and protect rights and the rule of law. -/
+def presidentDuties : Nat := 5
+
+/-- 131(3): no other State or public office. -/
+def presidentOtherOffices : Nat := 0
+
+theorem five_presidential_attributes : presidentAttributes = 5 := by decide
+
+theorem five_presidential_duties : presidentDuties = 5 := by decide
+
+theorem the_president_holds_no_other_office : presidentOtherOffices = 0 := by
+  decide
+
+/-! ## Article 132: the functions of the President -/
+
+/-- 132(1)(a)-(c): open a new Parliament, address Parliament annually, and
+report annually. -/
+def presidentFunctions : Nat := 3
+
+/-- 132(1)(c)(i)-(iii): the address to the nation, the Gazette publication, and
+the report to the National Assembly. -/
+def annualPresidentialReports : Nat := 3
+
+/-- 132(2)(a)-(f): Cabinet Secretaries, the Attorney-General, the Secretary to
+the Cabinet, Principal Secretaries, diplomats, and anyone else the Constitution
+lets the President appoint. -/
+def presidentAppointmentCategories : Nat := 6
+
+/-- 132(3)(a)-(c): chair Cabinet, direct ministries and departments, assign
+responsibility. -/
+def presidentDirectiveDuties : Nat := 3
+
+/-- 132(4)(a)-(e): other executive functions, foreign representatives, honours,
+the emergency, and war. -/
+def presidentDiscretionaryPowers : Nat := 5
+
+theorem three_presidential_functions : presidentFunctions = 3 := by decide
+
+theorem three_annual_presidential_reports : annualPresidentialReports = 3 := by
+  decide
+
+theorem six_appointment_categories : presidentAppointmentCategories = 6 := by
+  decide
+
+theorem three_directive_duties : presidentDirectiveDuties = 3 := by decide
+
+theorem five_discretionary_powers : presidentDiscretionaryPowers = 5 := by
+  decide
+
+/-! ## Article 143: protection from legal proceedings -/
+
+/-- 143(1)-(2): criminal and civil proceedings are both barred during tenure.
+The tolling in (3) and the treaty exception in (4) are quoted, not counted. -/
+def presidentialImmunities : Nat := 2
+
+theorem two_presidential_immunities : presidentialImmunities = 2 := by decide
+
+/-! ## Article 150: removing the Deputy President -/
+
+/-- 150(1)(a)-(b): incapacity, or impeachment. -/
+def deputyRemovalGrounds : Nat := 2
+
+/-- 150(1)(b)(i)-(iii): a gross violation, a crime, or gross misconduct. -/
+def deputyImpeachmentGrounds : Nat := 3
+
+theorem two_deputy_removal_grounds : deputyRemovalGrounds = 2 := by decide
+
+theorem three_deputy_impeachment_grounds : deputyImpeachmentGrounds = 3 := by
+  decide
+
+/-! ## Article 153: the Cabinet's decisions and answers -/
+
+/-- 153(2): accountable individually and collectively. -/
+def cabinetAccountabilities : Nat := 2
+
+/-- 153(4)(a)-(b): obey the Constitution, and report to Parliament. -/
+def cabinetSecretaryDuties : Nat := 2
+
+theorem two_cabinet_accountabilities : cabinetAccountabilities = 2 := by decide
+
+theorem two_cabinet_secretary_duties : cabinetSecretaryDuties = 2 := by decide
+
+#eval s!"Article 129: {executivePrinciples} principles of executive authority; 130: {nationalExecutiveComponents} components of the national executive"
+#eval s!"Article 131: {presidentAttributes} attributes and {presidentDuties} duties; {presidentOtherOffices} other offices"
+#eval s!"Article 132: {presidentFunctions} functions, {annualPresidentialReports} annual reports, {presidentAppointmentCategories} appointment categories, {presidentDirectiveDuties} directives, {presidentDiscretionaryPowers} discretionary powers"
+#eval s!"Article 143: {presidentialImmunities} immunities; 150: {deputyRemovalGrounds} removal grounds with {deputyImpeachmentGrounds} impeachment particulars"
+#eval s!"Article 153: {cabinetAccountabilities} Cabinet accountabilities, {cabinetSecretaryDuties} Secretary duties"
 
 end Kenya

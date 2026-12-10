@@ -9,7 +9,7 @@ The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
 text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
 The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
 it is not used here. `tools/articles.py` lists all 264 articles and marks the
-195 the model covers and the 69 it does not; it fails unless the table of
+204 the model covers and the 60 it does not; it fails unless the table of
 contents and the body headers both yield Articles 1 to 264. `tools/citemap.py`
 prints the reference edges among the unmodelled articles, any cycles, and a
 write order that puts dependencies first.
@@ -69,6 +69,7 @@ write order that puts dependencies first.
 | 133, 142, 148, 157, 158 | mercy committee of seven; two presidential terms; one eight-year DPP term, a seven-member removal tribunal | `mercyCommitteeMin` = 7, `presidentialTermLimit`, `dppTermYears` = 8, `dppTribunalSize` = 7 |
 | 137, 139–141, 146, 149, 152, 158 | nomination and succession, petitions, Cabinet, DPP | `nominatingVoters` = 2000, `hearingDays` = 14, `dismissalVotes` = 175 |
 | 134, 147 | six powers withheld across two temporary periods; three Deputy President functions and no other office | `withheldPowers` = 6, `temporaryIncumbencyPeriods` = 2, `deputyFunctions` = 3, `deputyOtherOffices` = 0 |
+| 129–132, 143, 150, 153 | two principles and three components of the executive; five presidential attributes and five duties; three functions with three annual reports, six appointment categories, three directives and five discretionary powers; two immunities; two removal grounds with three impeachment particulars; two Cabinet accountabilities and two Secretary duties | `executivePrinciples` = 2, `nationalExecutiveComponents` = 3, `presidentAttributes` = 5, `presidentDuties` = 5, `presidentOtherOffices` = 0, `presidentFunctions` = 3, `annualPresidentialReports` = 3, `presidentAppointmentCategories` = 6, `presidentDirectiveDuties` = 3, `presidentDiscretionaryPowers` = 5, `presidentialImmunities` = 2, `deputyRemovalGrounds` = 2, `deputyImpeachmentGrounds` = 3, `cabinetAccountabilities` = 2, `cabinetSecretaryDuties` = 2 |
 | 162–167, 169–171 | four superior courts, two with High Court status; four subordinate courts, three named; the courts, their panels and the eleven-seat Judicial Service Commission | `superiorCourtTypes` = 4, `highCourtStatusCourts` = 2, `subordinateCourtTypes` = 4, `supremeCourtSize` = 7, `highCourtPanelFloor` = 3, `jscMembers` = 11 |
 | 175, 179, 180, 182, 188, 192, 193, 194 | gender rule in counties, committee size, terms, suspension | `executiveCeiling`, `governorTermLimit`, `countyAbsenceSittings` = 8 |
 | 211, 213, 215, 217, 218, 221–223, 225, 228, 229, 230, 233 | allocation resolution, revenue bills, stopped transfers, finance officers | `resolutionAmendmentVotes` = 233, `craMembers` = 9, `srcMembers` = 14 |
@@ -142,6 +143,11 @@ Article 240: National Security Council of 9, 2 deployment approvals
 Article 108: 2 party leaders, ranked after the Speaker in 3 places
 Article 134: 6 powers withheld across 2 temporary periods
 Article 147: 3 Deputy President functions, 0 other offices
+Article 129: 2 principles of executive authority; 130: 3 components of the national executive
+Article 131: 5 attributes and 5 duties; 0 other offices
+Article 132: 3 functions, 3 annual reports, 6 appointment categories, 3 directives, 5 discretionary powers
+Article 143: 2 immunities; 150: 2 removal grounds with 3 impeachment particulars
+Article 153: 2 Cabinet accountabilities, 2 Secretary duties
 Article 162: 4 superior court kinds, 2 with High Court status
 Article 169: 3 named subordinate courts and 1 by Act, 4 in all
 Article 25: 4 rights may not be limited; Article 29: 6 guarantees; Article 31: 4 privacy items
@@ -213,7 +219,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-758 such theorems for the articles and 49 for the Fifth Schedule's rows: 807 in
+801 such theorems for the articles and 49 for the Fifth Schedule's rows: 850 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -370,16 +376,20 @@ verbatim.
   that is why chapter names appear in the word scans.
 - The word-list audits are curated lists, not proofs: they can miss a figure
   phrased in words not listed, and they read body slices rather than the
-  extractor's anchors. A supplemental vocabulary (quorum, limit, minimum and
-  maximum, quota, ratio, proportion, generations) produced one hit in one of
-  the 69 unmodelled articles: 201's "generations". The one threshold the wider
-  pass found, 68(2)'s delegated acreages, is now modelled; 90's "in
-  proportion" and 120's "Quorum" heading became modelled with their articles.
-  The tightened numeral-and-period scan returns 22 hits in 19 of the 69, and
-  none is a cardinal figure: they are chapter and Schedule headings caught at
-  slice ends (3, 6, 11, 18, 72, 74, 79, 173, 231, 237, 247, 254, 262, 264),
-  "any one or more" (234, 258), and annual recurrences (132's once-a-year
-  address, 220 and 224's budgets).
+  extractor's anchors. Over the 60 unmodelled articles the threshold vocabulary
+  (per cent, half, quarter, two-thirds, majority) returns no hit at all. The
+  supplemental vocabulary (quorum, limit, minimum and maximum, quota, ratio,
+  proportion, generations) returns two, both cross-references rather than
+  figures: 12's "the limits provided or permitted by this Constitution" and
+  201's "future generations". The numeral-and-period scan returns 18 hits in
+  18 of the 60, and none is a cardinal figure: chapter headings caught at
+  slice ends (3, 11, 18, 72, 173, 231, 237, 247, 254), Schedule references in
+  the text (6's First, 74's Third, 262's and 264's Sixth), a chapter reference
+  (79's "Chapter Fifteen"), "any one or more" (234, 258), and annual
+  recurrences (220 and 224's budgets). A digit-plus-unit scan of the same 60
+  returns nothing. The one threshold the wider pass found, 68(2)'s delegated
+  acreages, is now modelled; 90's "in proportion" and 120's "Quorum" heading
+  became modelled with their articles.
 - Articles 10, 24, 43 and 68 are modelled for their enumerations, not their
   content. 10 counts three binding occasions and four value clusters; 43 counts
   six economic and social rights; 24 counts five limitation factors, three
@@ -465,6 +475,17 @@ verbatim.
   like 108(1)'s two leaders: 93(1)'s two Houses, 94(6)'s four specifications and
   120(1)'s three languages. Articles 84, 104, 117, 119 and 128 state duties or
   procedures with no list and are quotation coverage only.
+- Chapter Nine's remaining articles are counted the same way. 131(1)(a)-(e) and
+  131(2)(a)-(e) are two closed lists of five; 132 counts its four lettered
+  lists and the annual-report triple nested in 132(1)(c); 143 counts the
+  criminal and civil immunities of clauses (1) and (2), leaving the tolling in
+  (3) and the treaty exception in (4) as quotation; 150(1)(a)-(b) are two
+  grounds with three particulars inside the impeachment limb; 153 counts 153(2)'s
+  individual and collective accountability and 153(4)(a)-(b). Article 129's two
+  principles are its two clauses, and the marginal heading is plural; 130(1)
+  names three office-holders. 135 (a written, sealed and signed decision) and
+  151 (a charge on the Consolidated Fund and two protections from reduction)
+  have no list and are quotation coverage only.
 - A figure the Constitution hands to legislation is a `Figure`, not a `Nat`
   (`Kenya/Structure.lean`): 68(2)(c)(i)'s acreages are `delegated`, and the
   theorem `the_acreages_are_delegated` says the value is `none`. A duty with no
@@ -497,7 +518,7 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             807 quotation theorems
+                             850 quotation theorems
   Kenya/Structure.lean       stated versus delegated figures; a delegated
                              figure carries no value, 2 theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
@@ -523,9 +544,11 @@ constitution/
   Kenya/Ethics.lean          Articles 75-80: conflicts of interest, financial
                              probity, citizenship, concurrent positions and the
                              leadership legislation, 6 theorems
-  Kenya/Executive.lean       Articles 133-158: succession, temporary incumbency,
+  Kenya/Executive.lean       Articles 129-158: the executive's principles and
+                             shape, the President's authority and functions,
+                             immunity, succession, temporary incumbency,
                              Cabinet, the Deputy President, secretaries, the
-                             Attorney-General, mercy, DPP, 26 theorems
+                             Attorney-General, mercy, DPP, 41 theorems
   Kenya/Finance.lean         Articles 211-233: allocations, revenue bills, stops,
                              finance officers, commissions, public-service
                              values, 27 theorems
@@ -564,7 +587,7 @@ constitution/
   tools/citemap.py           the reference edges, cycles and a write order
 ```
 
-## Where the remaining 69 live
+## Where the remaining 60 live
 
 The layout is thematic, not one file per chapter. A chapter is split only where
 its articles already belong to different themes (Chapter 4's rights sit in
@@ -578,7 +601,6 @@ articles it takes.
 | 1-3 | 1-8, 11-13, 16, 18 | `Constitution.lean` | Q |
 | 5 | 60, 61, 64, 66, 67, 71, 72 | `Land.lean` | E: 60, 61, 64, 67; Q: 66, 71, 72 |
 | 6 | 73, 74, 79 | `Ethics.lean` | Q |
-| 9 | 129-132, 135, 143, 150, 151, 153 | `Executive.lean` | Q |
 | 10 | 159, 160, 172, 173 | `Judiciary.lean` | Q |
 | 12 | 201, 202, 205-210, 212, 214, 216, 219, 220, 224, 226, 227, 231 | `Finance.lean` | Q |
 | 13 | 234-237 | `PublicService.lean` | Q |
@@ -591,12 +613,14 @@ articles it takes.
 only. `D` — a figure handed to an Act — does not occur in the remainder: every
 remaining "Parliament shall enact legislation" clause is a duty with no number,
 so `Figure.delegated` would misrepresent it. The kinds are a working
-classification from reading the clauses. Chapters Four, Seven, Eight and Eleven
-are now fully covered: the readings found three "in particular" lists (184(1),
-190(4), 200(2)) and one "including" list (189(4)) in Chapter Eleven, and
-"including" lists in 23(3), 32(2) and 21(3) of Chapter Four, all quoted without
-a count. Chapter Seven's 82-92 and Chapter Eight's 93-128 are counted where the
-clause enumerates and quoted elsewhere.
+classification from reading the clauses. Chapters Four, Seven, Eight, Nine and
+Eleven are now fully covered: the readings found three "in particular" lists
+(184(1), 190(4), 200(2)) and one "including" list (189(4)) in Chapter Eleven,
+and "including" lists in 23(3), 32(2) and 21(3) of Chapter Four, all quoted
+without a count. Chapter Seven's 82-92 and Chapter Eight's 93-128 are counted
+where the clause enumerates and quoted elsewhere. Chapter Nine's 129-132, 143
+and 150 are counted the same way, and 135 and 151 state duties with no list,
+so they are quotation coverage only.
 
 ## Design note
 

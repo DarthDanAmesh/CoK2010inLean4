@@ -2026,6 +2026,182 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art129",
+        "label": "Article 129",
+        "start": "Executive authority derives from the people of Kenya",
+        "end": "well- being and benefit.",
+        "quotes": [
+            ("from_the_people",
+             "Executive authority derives from the people of Kenya"),
+            ("service",
+             "Executive authority shall be exercised in a manner compatible "
+             "with the principle of service to the people of Kenya"),
+        ],
+    },
+    {
+        "id": "art130",
+        "label": "Article 130",
+        "start": "The national executive of the Republic comprises",
+        "end": "regional and ethnic diversity of the people of Kenya.",
+        "quotes": [
+            ("composition",
+             "comprises the President, the Deputy President and the rest of "
+             "the Cabinet"),
+            ("diversity",
+             "shall reflect the regional and ethnic diversity of the people of "
+             "Kenya"),
+        ],
+    },
+    {
+        "id": "art131",
+        "label": "Article 131",
+        "start": "is the Head of State and Government",
+        "end": "The President shall not hold any other State or public office.",
+        "quotes": [
+            ("head_of_state", "is the Head of State and Government"),
+            ("executive_authority",
+             "exercises the executive authority of the Republic, with the "
+             "assistance of the Deputy President and Cabinet Secretaries"),
+            ("commander_in_chief",
+             "is the Commander-in-Chief of the Kenya Defence Forces"),
+            ("security_chair",
+             "is the chairperson of the National Security Council"),
+            ("unity", "is a symbol of national unity"),
+            ("safeguard", "respect, uphold and safeguard this Constitution"),
+            ("human_rights",
+             "ensure the protection of human rights and fundamental freedoms "
+             "and the rule of law"),
+            ("no_other_office",
+             "The President shall not hold any other State or public office"),
+        ],
+    },
+    {
+        "id": "art132",
+        "label": "Article 132",
+        "start": "address the opening of each newly elected Parliament",
+        "end": "through the actions of the relevant Cabinet Secretaries.",
+        "quotes": [
+            ("opening", "address the opening of each newly elected Parliament"),
+            ("annual_address",
+             "address a special sitting of Parliament once every year"),
+            ("national_values",
+             "report, in an address to the nation, on all the measures taken "
+             "and the progress achieved in the realisation of the national "
+             "values"),
+            ("gazette",
+             "publish in the Gazette the details of the measures and progress "
+             "under sub-paragraph (i)"),
+            ("international_report",
+             "submit a report for debate to the National Assembly on the "
+             "progress made in fulfilling the international obligations of the "
+             "Republic"),
+            ("appointments",
+             "The President shall nominate and, with the approval of the "
+             "National Assembly, appoint, and may dismiss"),
+            ("diplomats",
+             "high commissioners, ambassadors and diplomatic and consular "
+             "representatives"),
+            ("chair_cabinet", "chair Cabinet meetings"),
+            ("assign",
+             "by a decision published in the Gazette, assign responsibility "
+             "for the implementation and administration of any Act of "
+             "Parliament to a Cabinet Secretary"),
+            ("declare_war", "with the approval of Parliament, declare war"),
+            ("fulfil",
+             "The President shall ensure that the international obligations of "
+             "the Republic are fulfilled through the actions of the relevant "
+             "Cabinet Secretaries"),
+        ],
+    },
+    {
+        "id": "art135",
+        "label": "Article 135",
+        "start": "A decision of the President in the performance of any function",
+        "end": "shall bear the seal and signature of the President.",
+        "quotes": [
+            ("in_writing",
+             "A decision of the President in the performance of any function "
+             "of the President under this Constitution shall be in writing"),
+            ("seal", "shall bear the seal and signature of the President"),
+        ],
+    },
+    {
+        "id": "art143",
+        "label": "Article 143",
+        "start": "Criminal proceedings shall not be instituted or continued in any court against the President",
+        "end": "which prohibits such immunity.",
+        "quotes": [
+            ("criminal",
+             "Criminal proceedings shall not be instituted or continued in any "
+             "court against the President"),
+            ("civil",
+             "Civil proceedings shall not be instituted in any court against "
+             "the President"),
+            ("tolling",
+             "shall not be taken into account in calculating the period of "
+             "time prescribed by that law"),
+            ("treaty",
+             "shall not extend to a crime for which the President may be "
+             "prosecuted under any treaty to which Kenya is party"),
+        ],
+    },
+    {
+        "id": "art150",
+        "label": "Article 150",
+        "start": "The Deputy President may be removed from office",
+        "end": "removal of the Deputy President.",
+        "quotes": [
+            ("incapacity",
+             "on the ground of physical or mental incapacity to perform the "
+             "functions of the office"),
+            ("impeachment", "on impeachment"),
+            ("gross_violation",
+             "on the ground of a gross violation of a provision of this "
+             "Constitution or any other law"),
+            ("crime",
+             "where there are serious reasons to believe that the Deputy "
+             "President has committed a crime under national or international "
+             "law"),
+            ("misconduct", "for gross misconduct"),
+            ("borrowed",
+             "The provisions of Articles 144 and 145 relating to the removal "
+             "of the President shall apply"),
+        ],
+    },
+    {
+        "id": "art151",
+        "label": "Article 151",
+        "start": "The remuneration and benefits payable to the President and the Deputy President shall be a charge on the Consolidated Fund",
+        "end": "shall not be varied to their disadvantage during their lifetime.",
+        "quotes": [
+            ("consolidated_fund", "shall be a charge on the Consolidated Fund"),
+            ("in_office",
+             "shall not be varied to their disadvantage while in office"),
+            ("retirement",
+             "the facilities available to and the privileges enjoyed by them, "
+             "shall not be varied to their disadvantage during their lifetime"),
+        ],
+    },
+    {
+        "id": "art153",
+        "label": "Article 153",
+        "start": "A decision by the Cabinet shall be in writing",
+        "end": "provide Parliament with full and regular reports concerning matters under their control.",
+        "quotes": [
+            ("in_writing", "A decision by the Cabinet shall be in writing"),
+            ("accountable",
+             "Cabinet Secretaries are accountable individually, and "
+             "collectively, to the President"),
+            ("attend",
+             "A Cabinet Secretary shall attend before a committee of the "
+             "National Assembly, or the Senate, when required by the committee"),
+            ("act", "act in accordance with this Constitution"),
+            ("reports",
+             "provide Parliament with full and regular reports concerning "
+             "matters under their control"),
+        ],
+    },
+    {
         "id": "art161",
         "label": "Article 161",
         "start": "The Judiciary consists of the judges of the superior courts",
