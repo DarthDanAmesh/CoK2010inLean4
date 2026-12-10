@@ -252,6 +252,13 @@ in all. The `Text` type stores the passage as one base-256 natural number, so th
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
 
+A second extractor checks the first. `tools/difftest.py` re-reads the same PDF
+with `pdftotext` (a different library, its own layout heuristics), folds the
+result the same way, and finds all 265 passages' anchors and all 1100 quotations
+present there too. It compares presence, not offsets: the First and Fifth
+Schedules are two-column tables whose columns reflow differently, so those are
+checked row by row.
+
 The schedule's rows are cut from the table the same way. Each theorem quotes the
 title and the printed period ("Five years", "18 months") exactly as they stand
 in the table, so "five years" becomes 60 months in the model but the quotation
@@ -267,6 +274,9 @@ verbatim.
 - The PDF-to-passage step runs in Python (`tools/extract.py`), not Lean. A
   defect in that script is not caught by the kernel; the digest pin catches a
   different PDF, and the anchor/quotation checks catch drift, nothing more.
+  `tools/difftest.py` re-extracts with `pdftotext` and finds every quotation
+  there too, so a defect would have to fool two independent text extractors;
+  it does not verify the offsets, which remain PyMuPDF's.
 - Legal meaning is not modelled. The file formalises the arithmetic and the
   statutory clocks, not the doctrines courts read into the words.
 - The `amended` route in `daysToForce` is a floor, not a bound: Parliament's
@@ -597,6 +607,12 @@ python tools/extract.py
 lake build
 ```
 
+Check the quotations against a second extractor (needs `pdftotext`):
+
+```
+python tools/difftest.py
+```
+
 ## Layout
 
 ```
@@ -686,6 +702,7 @@ constitution/
   tools/articles.py          all 264 articles, the 154 TOC fix, coverage
   tools/citemap.py           the reference edges, cycles and a write order
   tools/scans.py             the word-list audits and the header-doubling check
+  tools/difftest.py          every quotation present in a second extractor
 ```
 
 ## How the chapters map to files
