@@ -4,8 +4,8 @@ import Kenya.Election
 # Chapters Seven and Eight, Part 2: the mechanics of representation
 
 Eligibility (83, 85, 99), election petitions (87, 105), special county Bills
-(110-113), the Senate's votes (123), voting (122), the first sitting (126), and
-the Parliamentary Service Commission (127).
+(110-113), money Bills (114), the Senate's votes (123), voting (122), the first
+sitting (126), and the Parliamentary Service Commission (127).
 
 What is not modelled: registration itself, the code of conduct, the recall
 procedure in 104, and who counts as "present and voting" on a given day.
@@ -162,11 +162,19 @@ theorem the_speaker_is_not_reckoned : na.members + na.speaker = 350 := na_with_s
 theorem the_speaker_would_raise_the_bar :
     majorityThreshold (na.members + na.speaker) = 176 := by decide
 
+/-! ## Article 114: what a money Bill may contain -/
+
+/-- 114(3)(a)-(e): taxes, charges, appropriation, loans, and what is incidental. -/
+def moneyBillMatters : Nat := 5
+
+theorem five_money_bill_matters : moneyBillMatters = 5 := by decide
+
 #eval s!"Article 99: independents need {assemblyIndependentVoters} voters for the Assembly, {senateIndependentVoters} for the Senate"
 #eval s!"Article 122: 175 of 349 carries the Assembly, 34 of 67 the Senate"
 #eval s!"Articles 111/113: veto by {specialBillVetoVotes}, referral in {specialBillReferDays} days, mediation {mediationDays} days"
 #eval s!"Article 87: petitions within {electionPetitionDays} days"
 #eval s!"Article 123: {senateDelegationVotes} delegations, {majorityThreshold countyDelegations} carry a question"
+#eval s!"Article 114: a money Bill covers {moneyBillMatters} matters; a county's own tax is not one"
 #eval s!"Article 127: Parliamentary Service Commission {parliamentaryCommissionMembers} members, {parliamentaryGovernment}+{parliamentaryOpposition} by Parliament"
 
 end Kenya

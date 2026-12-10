@@ -78,6 +78,50 @@ theorem art24_article43 :
 theorem art24_article49 :
     art24.has 1890 (law!"Article 49 Rights of arrested persons").fold = true := by decide
 
+/-- Article 22: 1259 folded characters. -/
+def art22 : Text := law!"everypersonhastherighttoinstitutecourtproceedingsclaimingthatarightorfundamentalfreedominthebillofrightshasbeendeniedviolatedorinfringedoristhreatened(2)inadditiontoapersonactingintheirowninterestcourtproceedingsunderclause(1)maybeinstitutedby(a)apersonactingonbehalfofanotherpersonwhocannotactintheirownname(b)apersonactingasamemberoforintheinterestofagrouporclassofpersons(c)apersonactinginthepublicinterestor(d)anassociationactingintheinterestofoneormoreofitsmembers(3)thechiefjusticeshallmakerulesprovidingforthecourtproceedingsreferredtointhisarticlewhichshallsatisfythecriteriathat(a)therightsofstandingprovidedforinclause(2)arefullyfacilitated(b)formalitiesrelatingtotheproceedingsincludingcommencementoftheproceedingsarekepttotheminimumandinparticularthatthecourtshallifnecessaryentertainproceedingsonthebasisofinformaldocumentation(c)nofeemaybechargedforcommencingtheproceedings(d)thecourtwhileobservingtherulesofnaturaljusticeshallnotbeunreasonablyrestrictedbyproceduraltechnicalitiesand(e)anorganisationorindividualwithparticularexpertisemaywiththeleaveofthecourtappearasafriendofthecourt(4)theabsenceofrulescontemplatedinclause(3)doesnotlimittherightofanypersontocommencecourtproceedingsunderthisarticleandtohavethematterheardanddeterminedbyacourt"
+
+theorem art22_own_interest :
+    art22.has 153 (law!"In addition to a person acting in their own interest").fold = true := by decide
+theorem art22_another :
+    art22.has 246 (law!"a person acting on behalf of another person who cannot act in their own name").fold = true := by decide
+theorem art22_group :
+    art22.has 311 (law!"a person acting as a member of, or in the interest of, a group or class of persons").fold = true := by decide
+theorem art22_public_interest :
+    art22.has 377 (law!"a person acting in the public interest").fold = true := by decide
+theorem art22_association :
+    art22.has 414 (law!"an association acting in the interest of one or more of its members").fold = true := by decide
+theorem art22_facilitated :
+    art22.has 590 (law!"the rights of standing provided for in clause (2) are fully facilitated").fold = true := by decide
+theorem art22_informal :
+    art22.has 787 (law!"entertain proceedings on the basis of informal documentation").fold = true := by decide
+theorem art22_no_fee :
+    art22.has 843 (law!"no fee may be charged for commencing the proceedings").fold = true := by decide
+theorem art22_not_restricted :
+    art22.has 936 (law!"shall not be unreasonably restricted by procedural technicalities").fold = true := by decide
+theorem art22_friend :
+    art22.has 1049 (law!"may, with the leave of the court, appear as a friend of the court").fold = true := by decide
+
+/-- Article 33: 563 folded characters. -/
+def art33 : Text := law!"everypersonhastherighttofreedomofexpressionwhichincludes(a)freedomtoseekreceiveorimpartinformationorideas(b)freedomofartisticcreativityand(c)academicfreedomandfreedomofscientificresearch(2)therighttofreedomofexpressiondoesnotextendto(a)propagandaforwar(b)incitementtoviolence(c)hatespeechor(d)advocacyofhatredthat(i)constitutesethnicincitementvilificationofothersorincitementtocauseharmor(ii)isbasedonanygroundofdiscriminationspecifiedorcontemplatedinarticle27(4)(3)intheexerciseoftherighttofreedomofexpressioneverypersonshallrespecttherightsandreputationofothers"
+
+theorem art33_seek_receive :
+    art33.has 59 (law!"freedom to seek, receive or impart information or ideas").fold = true := by decide
+theorem art33_artistic :
+    art33.has 108 (law!"freedom of artistic creativity").fold = true := by decide
+theorem art33_academic :
+    art33.has 141 (law!"academic freedom and freedom of scientific research").fold = true := by decide
+theorem art33_war :
+    art33.has 236 (law!"propaganda for war").fold = true := by decide
+theorem art33_violence :
+    art33.has 255 (law!"incitement to violence").fold = true := by decide
+theorem art33_hate_speech :
+    art33.has 278 (law!"hate speech").fold = true := by decide
+theorem art33_hatred :
+    art33.has 293 (law!"advocacy of hatred").fold = true := by decide
+theorem art33_respect :
+    art33.has 510 (law!"every person shall respect the rights and reputation of others").fold = true := by decide
+
 /-- Article 81(b): 76 folded characters. -/
 def art81 : Text := law!"notmorethantwothirdsofthemembersofelectivepublicbodiesshallbeofthesamegender"
 
@@ -504,6 +548,24 @@ theorem art113_refer_days :
 theorem art113_mediation_days :
     art113.has 529 (law!"within thirty days").fold = true := by decide
 
+/-- Article 114: 805 folded characters. -/
+def art114 : Text := law!"amoneybillmaynotdealwithanymatterotherthanthoselistedinthedefinitionofamoneybillinclause(3)(2)ifintheopinionofthespeakerofthenationalassemblyamotionmakesprovisionforamatterlistedinthedefinitionofamoneybilltheassemblymayproceedonlyinaccordancewiththerecommendationoftherelevantcommitteeoftheassemblyaftertakingintoaccounttheviewsofthecabinetsecretaryresponsibleforfinance(3)inthisconstitutionamoneybillmeansabillotherthanabillspecifiedinarticle218thatcontainsprovisionsdealingwith(a)taxes(b)theimpositionofchargesonapublicfundorthevariationorrepealofanyofthosecharges(c)theappropriationreceiptcustodyinvestmentorissueofpublicmoney(d)theraisingorguaranteeingofanyloanoritsrepaymentor(e)mattersincidentaltoanyofthosematters(4)inclause(3)taxpublicmoneyandloandonotincludeanytaxpublicmoneyorloanraisedbyacounty"
+
+theorem art114_definition :
+    art114.has 391 (law!"a money Bill means a Bill, other than a Bill specified in Article 218").fold = true := by decide
+theorem art114_taxes :
+    art114.has 450 (law!"contains provisions dealing with (a) taxes").fold = true := by decide
+theorem art114_charges :
+    art114.has 490 (law!"the imposition of charges on a public fund or the variation or repeal of any of those charges").fold = true := by decide
+theorem art114_appropriation :
+    art114.has 569 (law!"the appropriation, receipt, custody, investment or issue of public money").fold = true := by decide
+theorem art114_loans :
+    art114.has 632 (law!"the raising or guaranteeing of any loan or its repayment").fold = true := by decide
+theorem art114_incidental :
+    art114.has 684 (law!"matters incidental to any of those matters").fold = true := by decide
+theorem art114_county_excluded :
+    art114.has 755 (law!"do not include any tax, public money or loan raised by a county").fold = true := by decide
+
 /-- Article 122: 474 folded characters. -/
 def art122 : Text := law!"exceptasotherwiseprovidedinthisconstitutionanyquestionproposedfordecisionineitherhouseofparliamentshallbedeterminedbyamajorityofthemembersinthathousepresentandvoting(2)onaquestionproposedfordecisionineitherhouse(a)thespeakerhasnovoteand(b)inthecaseofatiethequestionislost(3)amembershallnotvoteonanyquestioninwhichthememberhasapecuniaryinterest(4)inreckoningthenumberofmembersofahouseofparliamentforanypurposeofvotinginthathousethespeakerofthathouseshallnotbecountedasamember"
 
@@ -588,6 +650,54 @@ theorem art152_committee_report :
 theorem art152_dismissal_vote :
     art152.has 1873 (law!"supported by a majority of the members of the National Assembly").fold = true := by decide
 
+/-- Article 154: 591 folded characters. -/
+def art154 : Text := law!"thereisestablishedtheofficeofsecretarytothecabinetwhichisanofficeinthepublicservice(2)thesecretarytothecabinetshall(a)benominatedandwiththeapprovalofthenationalassemblyappointedbythepresidentand(b)maybedismissedbythepresident(3)thesecretarytothecabinetshall(a)havechargeofthecabinetoffice(b)beresponsiblesubjecttothedirectionsofthecabinetforarrangingthebusinessandkeepingtheminutesofthecabinet(c)conveythedecisionsofthecabinettotheappropriatepersonsorauthoritiesand(d)haveotherfunctionsasdirectedbythecabinet(4)thesecretarytothecabinetmayresignfromofficebygivingnoticeinwritingtothepresident"
+
+theorem art154_office :
+    art154.has 0 (law!"There is established the office of Secretary to the Cabinet, which is an office in the public service").fold = true := by decide
+theorem art154_appointment :
+    art154.has 118 (law!"be nominated and, with the approval of the National Assembly, appointed by the President").fold = true := by decide
+theorem art154_cabinet_office :
+    art154.has 260 (law!"have charge of the Cabinet office").fold = true := by decide
+theorem art154_minutes :
+    art154.has 341 (law!"arranging the business, and keeping the minutes, of the Cabinet").fold = true := by decide
+theorem art154_convey :
+    art154.has 396 (law!"convey the decisions of the Cabinet to the appropriate persons or authorities").fold = true := by decide
+theorem art154_other :
+    art154.has 468 (law!"have other functions as directed by the Cabinet").fold = true := by decide
+theorem art154_resign :
+    art154.has 535 (law!"may resign from office by giving notice, in writing, to the President").fold = true := by decide
+
+/-- Article 155: 471 folded characters. -/
+def art155 : Text := law!"thereisestablishedtheofficeofprincipalsecretarywhichisanofficeinthepublicservice(2)eachstatedepartmentshallbeundertheadministrationofaprincipalsecretary(3)thepresidentshall(a)nominateapersonforappointmentasprincipalsecretaryfromamongpersonsrecommendedbythepublicservicecommissionand(b)withtheapprovalofthenationalassemblyappointprincipalsecretaries(4)thepresidentmayreassignaprincipalsecretary(5)aprincipalsecretarymayresignfromofficebygivingnoticeinwritingtothepresident"
+
+theorem art155_department :
+    art155.has 83 (law!"Each State department shall be under the administration of a Principal Secretary").fold = true := by decide
+theorem art155_commission :
+    art155.has 224 (law!"from among persons recommended by the Public Service Commission").fold = true := by decide
+theorem art155_appointment :
+    art155.has 285 (law!"with the approval of the National Assembly, appoint Principal Secretaries").fold = true := by decide
+theorem art155_reassign :
+    art155.has 351 (law!"The President may re-assign a Principal Secretary").fold = true := by decide
+theorem art155_resign :
+    art155.has 415 (law!"may resign from office by giving notice, in writing, to the President").fold = true := by decide
+
+/-- Article 156: 905 folded characters. -/
+def art156 : Text := law!"thereisestablishedtheofficeofattorneygeneral(2)theattorneygeneralshallbenominatedbythepresidentandwiththeapprovalofthenationalassemblyappointedbythepresident(3)thequalificationsforappointmentasattorneygeneralarethesameasforappointmenttotheofficeofchiefjustice(4)theattorneygeneral(a)istheprincipallegaladvisertothegovernment(b)shallrepresentthenationalgovernmentincourtorinanyotherlegalproceedingstowhichthenationalgovernmentisapartyotherthancriminalproceedingsand(c)shallperformanyotherfunctionsconferredontheofficebyanactofparliamentorbythepresident(5)theattorneygeneralshallhaveauthoritywiththeleaveofthecourttoappearasafriendofthecourtinanycivilproceedingstowhichthegovernmentisnotaparty(6)theattorneygeneralshallpromoteprotectandupholdtheruleoflawanddefendthepublicinterest(7)thepowersoftheattorneygeneralmaybeexercisedinpersonorbysubordinateofficersactinginaccordancewithgeneralorspecialinstructions"
+
+theorem art156_adviser :
+    art156.has 283 (law!"is the principal legal adviser to the Government").fold = true := by decide
+theorem art156_represent :
+    art156.has 327 (law!"shall represent the national government in court or in any other legal proceedings").fold = true := by decide
+theorem art156_other :
+    art156.has 467 (law!"shall perform any other functions conferred on the office by an Act of Parliament or by the President").fold = true := by decide
+theorem art156_friend :
+    art156.has 614 (law!"appear as a friend of the court in any civil proceedings").fold = true := by decide
+theorem art156_rule_of_law :
+    art156.has 717 (law!"promote, protect and uphold the rule of law and defend the public interest").fold = true := by decide
+theorem art156_subordinate :
+    art156.has 810 (law!"may be exercised in person or by subordinate officers acting in accordance with general or special instructions").fold = true := by decide
+
 /-- Article 158: 1714 folded characters. -/
 def art158 : Text := law!"thedirectorofpublicprosecutionsmayberemovedfromofficeonlyonthegroundsof(a)inabilitytoperformthefunctionsofofficearisingfrommentalorphysicalincapacity(b)noncompliancewithchaptersix(c)bankruptcy(d)incompetenceor(e)grossmisconductormisbehaviour(2)apersondesiringtheremovalofthedirectorofpublicprosecutionsmaypresentapetitiontothepublicservicecommissionwhichshallbeinwritingsettingouttheallegedfactsconstitutingthegroundsfortheremovalofthedirector(3)thepublicservicecommissionshallconsiderthepetitionandifitissatisfiedthatitdisclosestheexistenceofagroundunderclause(1)itshallsendthepetitiontothepresident(4)onreceiptandexaminationofthepetitionthepresidentshallwithinfourteendayssuspendthedirectorofpublicprosecutionsfromofficependingactionbythepresidentinaccordancewithclause(5)andshallactinginaccordancewiththeadviceofthepublicservicecommissionappointatribunalconsistingof(a)fourmembersfromamongpersonswhoholdorhaveheldofficeasajudgeofasuperiorcourtorwhoarequalifiedtobeappointedassuch(b)oneadvocateofatleastfifteenyearsstandingnominatedbythestatutorybodyresponsiblefortheprofessionalregulationofadvocatesand(c)twootherpersonswithexperienceinpublicaffairs(5)thetribunalshallinquireintothematterexpeditiouslyandreportonthefactsandmakerecommendationstothepresidentwhoshallactinaccordancewiththerecommendationsofthetribunal(6)adirectorofpublicprosecutionswhoissuspendedfromofficeunderclause(4)shallbeentitledtohalfoftheirremunerationuntilremovedfromorreinstatedinoffice(7)atribunalappointedunderclause(4)shallelectachairpersonfromamongitsmembers(8)atribunalappointedunderclause(4)shallberesponsiblefortheregulationofitsproceedings(9)thedirectorofpublicprosecutionsmayresignfromofficebygivingnoticeinwritingtothepresident"
 
@@ -603,6 +713,18 @@ theorem art158_others :
     art158.has 1108 (law!"two other persons with experience in public affairs").fold = true := by decide
 theorem art158_half_pay :
     art158.has 1387 (law!"shall be entitled to half of their remuneration").fold = true := by decide
+
+/-- Article 161: 407 folded characters. -/
+def art161 : Text := law!"thejudiciaryconsistsofthejudgesofthesuperiorcourtsmagistratesotherjudicialofficersandstaff(2)thereisestablishedtheofficeof(a)chiefjusticewhoshallbetheheadofthejudiciary(b)deputychiefjusticewhoshallbethedeputyheadofthejudiciaryand(c)chiefregistrarofthejudiciarywhoshallbethechiefadministratorandaccountingofficerofthejudiciary(3)thejudicialservicecommissionmayestablishotherofficesofregistrarasmaybenecessary"
+
+theorem art161_chief_justice :
+    art161.has 125 (law!"Chief Justice, who shall be the Head of the Judiciary").fold = true := by decide
+theorem art161_deputy :
+    art161.has 171 (law!"Deputy Chief Justice, who shall be the Deputy Head of the Judiciary").fold = true := by decide
+theorem art161_registrar :
+    art161.has 232 (law!"Chief Registrar of the Judiciary, who shall be the chief administrator and accounting officer of the Judiciary").fold = true := by decide
+theorem art161_other_registrars :
+    art161.has 356 (law!"may establish other offices of registrar as may be necessary").fold = true := by decide
 
 /-- Article 163(1)-(2): 1388 folded characters. -/
 def art163 : Text := law!"thereisestablishedthesupremecourtwhichshallconsistsof(a)thechiefjusticewhoshallbethepresidentofthecourt(b)thedeputychiefjusticewhoshall(i)deputiseforthechiefjusticeand(ii)bethevicepresidentofthecourtand(c)fiveotherjudges(2)thesupremecourtshallbeproperlyconstitutedforthepurposesofitsproceedingsifitiscomposedoffivejudges(3)thesupremecourtshallhave(a)exclusiveoriginaljurisdictiontohearanddeterminedisputesrelatingtotheelectionstotheofficeofpresidentarisingunderarticle140and(b)subjecttoclause(4)and(5)appellatejurisdictiontohearanddetermineappealsfrom(i)thecourtofappealand(ii)anyothercourtortribunalasprescribedbynationallegislation(4)appealsshallliefromthecourtofappealtothesupremecourt(a)asofrightinanycaseinvolvingtheinterpretationorapplicationofthisconstitutionand(b)inanyothercaseinwhichthesupremecourtorthecourtofappealcertifiesthatamatterofgeneralpublicimportanceisinvolvedsubjecttoclause(5)(5)acertificationbythecourtofappealunderclause(4)(b)maybereviewedbythesupremecourtandeitheraffirmedvariedoroverturned(6)thesupremecourtmaygiveanadvisoryopinionattherequestofthenationalgovernmentanystateorganoranycountygovernmentwithrespecttoanymatterconcerningcountygovernment(7)allcourtsotherthanthesupremecourtareboundbythedecisionsofthesupremecourt(8)thesupremecourtshallmakerulesfortheexerciseofitsjurisdiction(9)anactofparliamentmaymakefurtherprovisionfortheoperationofthesupremecourt"
@@ -786,6 +908,38 @@ theorem art229_audit_months :
 theorem art229_debate_months :
     art229.has 1183 (law!"Within three months after receiving an audit report").fold = true := by decide
 
+/-- Article 232: 861 folded characters. -/
+def art232 : Text := law!"thevaluesandprinciplesofpublicserviceinclude(a)highstandardsofprofessionalethics(b)efficienteffectiveandeconomicuseofresources(c)responsiveprompteffectiveimpartialandequitableprovisionofservices(d)involvementofthepeopleintheprocessofpolicymaking(e)accountabilityforadministrativeacts(f)transparencyandprovisiontothepublicoftimelyaccurateinformation(g)subjecttoparagraphs(h)and(i)faircompetitionandmeritasthebasisofappointmentsandpromotions(h)representationofkenyasdiversecommunitiesand(i)affordingadequateandequalopportunitiesforappointmenttrainingandadvancementatalllevelsofthepublicserviceof(i)menandwomen(ii)themembersofallethnicgroupsand(iii)personswithdisabilities(2)thevaluesandprinciplesofpublicserviceapplytopublicservicein(a)allstateorgansinbothlevelsofgovernmentand(b)allstatecorporations(3)parliamentshallenactlegislationtogivefulleffecttothisarticle"
+
+theorem art232_ethics :
+    art232.has 47 (law!"high standards of professional ethics").fold = true := by decide
+theorem art232_resources :
+    art232.has 83 (law!"efficient, effective and economic use of resources").fold = true := by decide
+theorem art232_services :
+    art232.has 129 (law!"responsive, prompt, effective, impartial and equitable provision of services").fold = true := by decide
+theorem art232_policy :
+    art232.has 197 (law!"involvement of the people in the process of policy making").fold = true := by decide
+theorem art232_accountability :
+    art232.has 248 (law!"accountability for administrative acts").fold = true := by decide
+theorem art232_transparency :
+    art232.has 286 (law!"transparency and provision to the public of timely, accurate information").fold = true := by decide
+theorem art232_merit :
+    art232.has 379 (law!"fair competition and merit as the basis of appointments and promotions").fold = true := by decide
+theorem art232_communities :
+    art232.has 442 (law!"representation of Kenya").fold = true := by decide
+theorem art232_equal :
+    art232.has 488 (law!"affording adequate and equal opportunities for appointment, training and advancement").fold = true := by decide
+theorem art232_men_women :
+    art232.has 596 (law!"men and women").fold = true := by decide
+theorem art232_ethnic :
+    art232.has 611 (law!"the members of all ethnic groups").fold = true := by decide
+theorem art232_disabilities :
+    art232.has 646 (law!"persons with disabilities").fold = true := by decide
+theorem art232_state_organs :
+    art232.has 734 (law!"all State organs in both levels of government").fold = true := by decide
+theorem art232_corporations :
+    art232.has 778 (law!"all State corporations").fold = true := by decide
+
 /-- Article 233: 1078 folded characters. -/
 def art233 : Text := law!"thereisestablishedthepublicservicecommission(2)thepublicservicecommissionconsistsofachairpersonavicechairpersonandsevenothermembersappointedbythepresidentwiththeapprovalofthenationalassembly(3)subjecttoclause(4)apersonisnoteligibleforappointmentasamemberofthecommissioniftheperson(a)hasatanytimewithintheprecedingfiveyearsheldofficeorstoodforelectionas(i)amemberofparliamentorofacountyassemblyor(ii)amemberofthegoverningbodyofapoliticalpartyor(b)holdsanystateoffice(c)isorhasatanytimebeenacandidateforelectionasamemberofparliamentorofacountyassemblyor(d)isorhasatanytimebeentheholderofanofficeinanypoliticalorganisationthatsponsorsorotherwisesupportsorhasatanytimesponsoredorotherwisesupportedacandidateforelectionasamemberofparliamentorofacountyassembly(4)clause(3)(c)and(d)ceasetoapplytoapersonaftertwogeneralelectionsforparliamenthavebeenheldsincethepersonceasedtobesuchacandidateorofficeholder(5)thereshallbeasecretarytothecommission(6)thesecretary(a)isthechiefexecutiveofthecommissionand(b)shallbeappointedbythecommissionforatermoffiveyearsandiseligibleforreappointmentonce"
 
@@ -904,6 +1058,28 @@ def art77 : Text := law!"afulltimestateofficershallnotparticipateinanyothergainf
 theorem art77_two_positions :
     art77.has 189 (law!"shall not hold more than two concurrent remunerative positions").fold = true := by decide
 
+/-- Article 76: 347 folded characters. -/
+def art76 : Text := law!"agiftordonationtoastateofficeronapublicorofficialoccasionisagiftordonationtotherepublicandshallbedeliveredtothestateunlessexemptedunderanactofparliament(2)astateofficershallnot(a)maintainabankaccountoutsidekenyaexceptinaccordancewithanactofparliamentor(b)seekoracceptapersonalloanorbenefitincircumstancesthatcompromisetheintegrityofthestateofficer"
+
+theorem art76_gift :
+    art76.has 59 (law!"a gift or donation to the Republic").fold = true := by decide
+theorem art76_bank :
+    art76.has 179 (law!"maintain a bank account outside Kenya except in accordance with an Act of Parliament").fold = true := by decide
+theorem art76_loan :
+    art76.has 255 (law!"seek or accept a personal loan or benefit in circumstances that compromise the integrity of the State officer").fold = true := by decide
+
+/-- Article 78: 325 folded characters. -/
+def art78 : Text := law!"apersonisnoteligibleforelectionorappointmenttoastateofficeunlessthepersonisacitizenofkenya(2)astateofficeroramemberofthedefenceforcesshallnotholddualcitizenship(3)clauses(1)and(2)donotapplyto(a)judgesandmembersofcommissionsor(b)anypersonwhohasbeenmadeacitizenofanothercountrybyoperationofthatcountryslawwithoutabilitytooptout"
+
+theorem art78_citizen :
+    art78.has 58 (law!"unless the person is a citizen of Kenya").fold = true := by decide
+theorem art78_dual :
+    art78.has 93 (law!"A State officer or a member of the defence forces shall not hold dual citizenship").fold = true := by decide
+theorem art78_judges :
+    art78.has 194 (law!"judges and members of commissions").fold = true := by decide
+theorem art78_by_operation :
+    art78.has 247 (law!"made a citizen of another country by operation of that country").fold = true := by decide
+
 /-- Article 87(2): 354 folded characters. -/
 def art87 : Text := law!"parliamentshallenactlegislationtoestablishmechanismsfortimelysettlingofelectoraldisputes(2)petitionsconcerninganelectionotherthanapresidentialelectionshallbefiledwithintwentyeightdaysafterthedeclarationoftheelectionresultsbytheindependentelectoralandboundariescommission(3)serviceofapetitionmaybedirectorbyadvertisementinanewspaperwithnationalcirculation"
 
@@ -1015,6 +1191,20 @@ theorem art230_umbrella_unions :
     art230.has 527 (law!"an umbrella body representing trade unions").fold = true := by decide
 theorem art230_human_resources :
     art230.has 766 (law!"one person who has experience in the management of human resources in the public service").fold = true := by decide
+
+/-- Article 238: 735 folded characters. -/
+def art238 : Text := law!"nationalsecurityistheprotectionagainstinternalandexternalthreatstokenyasterritorialintegrityandsovereigntyitspeopletheirrightsfreedomspropertypeacestabilityandprosperityandothernationalinterests(2)thenationalsecurityofkenyashallbepromotedandguaranteedinaccordancewiththefollowingprinciples(a)nationalsecurityissubjecttotheauthorityofthisconstitutionandparliament(b)nationalsecurityshallbepursuedincompliancewiththelawandwiththeutmostrespectfortheruleoflawdemocracyhumanrightsandfundamentalfreedoms(c)inperformingtheirfunctionsandexercisingtheirpowersnationalsecurityorgansshallrespectthediversecultureofthecommunitieswithinkenyaand(d)recruitmentbythenationalsecurityorgansshallreflectthediversityofthekenyanpeopleinequitableproportions"
+
+theorem art238_protection :
+    art238.has 21 (law!"protection against internal and external threats to Kenya").fold = true := by decide
+theorem art238_constitution :
+    art238.has 292 (law!"national security is subject to the authority of this Constitution and Parliament").fold = true := by decide
+theorem art238_rule_of_law :
+    art238.has 397 (law!"compliance with the law and with the utmost respect for the rule of law, democracy, human rights and fundamental freedoms").fold = true := by decide
+theorem art238_culture :
+    art238.has 550 (law!"national security organs shall respect the diverse culture of the communities within Kenya").fold = true := by decide
+theorem art238_recruitment :
+    art238.has 634 (law!"recruitment by the national security organs shall reflect the diversity of the Kenyan people in equitable proportions").fold = true := by decide
 
 /-- Article 241: 948 folded characters. -/
 def art241 : Text := law!"thereareestablishedthekenyadefenceforces(2)thedefenceforcesconsistof(a)thekenyaarmy(b)thekenyaairforceand(c)thekenyanavy(3)thedefenceforces(a)areresponsibleforthedefenceandprotectionofthesovereigntyandterritorialintegrityoftherepublic(b)shallassistandcooperatewithotherauthoritiesinsituationsofemergencyordisasterandreporttothenationalassemblywheneverdeployedinsuchcircumstancesand(c)maybedeployedtorestorepeaceinanypartofkenyaaffectedbyunrestorinstabilityonlywiththeapprovalofthenationalassembly(4)thecompositionofthecommandofthedefenceforcesshallreflecttheregionalandethnicdiversityofthepeopleofkenya(5)thereisestablishedadefencecouncil(6)thecouncilconsistof(a)thecabinetsecretaryresponsiblefordefencewhoisthechairperson(b)thechiefofthekenyadefenceforces(c)thethreecommandersofthedefenceforcesand(d)theprincipalsecretaryintheministryresponsiblefordefence(7)thecouncil(a)isresponsiblefortheoverallpolicycontrolandsupervisionofthekenyadefenceforces"

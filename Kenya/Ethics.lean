@@ -3,9 +3,11 @@ import Kenya.Constitution
 /-!
 # Chapter Six: leadership and integrity
 
-Only Article 77(3) states a figure: a retired State officer on a public pension
-may hold at most two concurrent remunerative positions. The chapter's other
-articles are duties and codes, not arithmetic.
+77(3) states the only cardinal figure: a retired State officer on a public
+pension may hold at most two concurrent remunerative positions. 76(2) lists two
+financial prohibitions on a serving officer, and 78(3) two exemptions from the
+citizenship bar. The chapter's other articles are duties and codes, not
+arithmetic.
 
 What is not modelled: the code of conduct, the oath in the Third Schedule, and
 the legislation Articles 79 and 80 contemplate.
@@ -20,6 +22,22 @@ theorem two_positions_are_allowed : concurrentPositions = 2 := by decide
 
 theorem a_third_is_barred : ¬ (3 ≤ concurrentPositions) := by decide
 
+/-! ## Article 76: financial probity -/
+
+/-- 76(2)(a)-(b): an offshore account, and a compromising loan or benefit. -/
+def officerProhibitions : Nat := 2
+
+theorem two_financial_prohibitions : officerProhibitions = 2 := by decide
+
+/-! ## Article 78: citizenship and State office -/
+
+/-- 78(3)(a)-(b): judges and commissioners, and citizenship by operation of law. -/
+def citizenshipExemptions : Nat := 2
+
+theorem two_citizenship_exemptions : citizenshipExemptions = 2 := by decide
+
 #eval s!"Article 77: a retired State officer holds at most {concurrentPositions} concurrent remunerative positions"
+#eval s!"Article 76: {officerProhibitions} financial prohibitions on a State officer"
+#eval s!"Article 78: {citizenshipExemptions} exemptions from the citizenship bar"
 
 end Kenya

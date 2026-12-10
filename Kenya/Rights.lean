@@ -1,9 +1,12 @@
 import Kenya.Constitution
 
 /-!
-# Articles 24, 43, 49, 54 and 58: limitation, economic rights, arrest, disability and emergency
+# Articles 22, 24, 33, 43, 49, 54 and 58: enforcement, limitation, expression, economic rights, arrest, disability and emergency
 
-43(1) enumerates six economic and social entitlements. 24 counts five
+22 gives five routes to standing and five criteria the Chief Justice's rules
+must meet, one of which is that commencing proceedings costs nothing. 33 names
+three components of expression and four exclusions from its protection. 43(1)
+enumerates six economic and social entitlements. 24 counts five
 limitation factors, three conditions a limiting provision must meet, and the
 six rights that may be limited for the Defence Forces and the police. 49(1)(f)
 brings an arrested person before a court within twenty-four hours, or the end
@@ -139,7 +142,38 @@ theorem economic_rights_are_limitable : mayLimitInService 43 = true := by decide
 
 theorem culture_is_not_limitable : mayLimitInService 44 = false := by decide
 
+/-! ## Article 22: who may bring a Bill of Rights case -/
+
+/-- 22(1)-(2): the litigant, then four further routes to standing. -/
+def standingRoutes : Nat := 5
+
+/-- 22(3): the criteria the Chief Justice's rules must satisfy. -/
+def rulesCriteria : Nat := 5
+
+/-- 22(3)(c): nothing may be charged for commencing the proceedings. -/
+def commencingFee : Nat := 0
+
+theorem five_standing_routes : standingRoutes = 5 := by decide
+
+theorem five_rules_criteria : rulesCriteria = 5 := by decide
+
+theorem no_fee_to_commence : commencingFee = 0 := by decide
+
+/-! ## Article 33: expression and its exclusions -/
+
+/-- 33(1)(a)-(c): information and ideas, art, and research. -/
+def expressionComponents : Nat := 3
+
+/-- 33(2)(a)-(d): war propaganda, violence, hate speech, advocacy of hatred. -/
+def expressionExclusions : Nat := 4
+
+theorem three_expression_components : expressionComponents = 3 := by decide
+
+theorem four_expression_exclusions : expressionExclusions = 4 := by decide
+
 #eval s!"Article 43: {economicSocialRights} economic and social rights"
 #eval s!"Article 24: {limitationFactors} factors, {limitationConditions} conditions; {limitableInService.length} rights limitable in the services"
+#eval s!"Article 22: {standingRoutes} routes to standing; {rulesCriteria} rules criteria, commencing fee {commencingFee}"
+#eval s!"Article 33: {expressionComponents} components of expression, {expressionExclusions} excluded from its protection"
 
 end Kenya

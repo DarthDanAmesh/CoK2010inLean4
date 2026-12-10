@@ -16,4 +16,5 @@ import Kenya.Land
 import Kenya.Representation
 import Kenya.Rights
 import Kenya.Schedule
+import Kenya.Security
 import Kenya.Transition

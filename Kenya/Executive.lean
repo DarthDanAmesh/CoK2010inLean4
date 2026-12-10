@@ -5,8 +5,9 @@ import Kenya.Election
 
 Nominating a President (137), replacing one who dies (139) or resigns (146),
 challenging an election (140), the swearing-in (141), the term limit (142), the
-Deputy President (148, 149), the Cabinet and its dismissal (152), mercy (133),
-and the DPP's term, suspension and tribunal (157, 158).
+Deputy President (148, 149), the Cabinet and its dismissal (152), the Secretary
+to the Cabinet and the Principal Secretaries (154, 155), the Attorney-General
+(156), mercy (133), and the DPP's term, suspension and tribunal (157, 158).
 
 What is not modelled: 141's "first Tuesday" rule, which is calendar
 arithmetic; who the "majority of the counties" are; and the grounds courts
@@ -169,9 +170,31 @@ theorem the_five_are_a_floor : 5 ≤ mercyCommitteeOthers := by decide
 
 #eval s!"Article 137: {nominatingVoters} voters in each of {majorityOfCounties} counties"
 #eval s!"Article 141: sworn in on the first Tuesday after day {declarationToAssumption}, or the day after a {judgmentToAssumption}-day wait"
+/-! ## Articles 154, 155, 156: the Cabinet's officers -/
+
+/-- 154(3)(a)-(d): the Cabinet office, its business and minutes, its decisions,
+and whatever else the Cabinet directs. -/
+def secretaryToCabinetFunctions : Nat := 4
+
+/-- 155(2): one Principal Secretary administers each State department. -/
+def principalSecretariesPerDepartment : Nat := 1
+
+/-- 156(4)(a)-(c): legal adviser, representative in court, and other functions. -/
+def attorneyGeneralFunctions : Nat := 3
+
+theorem four_secretary_functions : secretaryToCabinetFunctions = 4 := by decide
+
+theorem one_principal_secretary_per_department :
+    principalSecretariesPerDepartment = 1 := by decide
+
+theorem three_attorney_general_functions : attorneyGeneralFunctions = 3 := by
+  decide
+
 #eval s!"Article 152: {cabinetMin}-{cabinetMax} Secretaries; mover {dismissalMoverVotes}, committee at {committeeTriggerVotes}, dismissal at {dismissalVotes}"
 #eval s!"Article 142: {presidentialTermLimit} presidential terms and {deputyTermLimit} deputy terms"
 #eval s!"Article 133: mercy committee at least {mercyCommitteeMin} members"
 #eval s!"Article 157: DPP one {dppTermYears}-year term, no re-appointment"
+#eval s!"Article 154: {secretaryToCabinetFunctions} functions for the Secretary to the Cabinet; 155: {principalSecretariesPerDepartment} Principal Secretary per department"
+#eval s!"Article 156: {attorneyGeneralFunctions} statutory functions for the Attorney-General"
 
 end Kenya

@@ -12,8 +12,9 @@ goes to an odd panel of at least three. Article 166: fifteen years' experience f
 the Supreme Court, ten for the Court of Appeal and the High Court. Article 167:
 retirement at seventy, election at sixty-five, a ten-year Chief Justiceship.
 Article 170: three Kadhis besides the Chief Kadhi. Article 171: fifteen-year
-advocates and two five-year terms on the Commission. `Kenya.Source` proves each
-figure stands in the text; this file checks the arithmetic.
+advocates and two five-year terms on the Commission. Article 161: three named
+offices, with further registrars at the Commission's discretion. `Kenya.Source`
+proves each figure stands in the text; this file checks the arithmetic.
 
 What is not modelled: the grounds in 168(1) and the petition route in
 168(2)-(4), and how the Supreme Court handles an appeal. The three-year
@@ -233,6 +234,15 @@ theorem jsc_term_is_five : jscTermYears = 5 := by decide
 
 /-- The longest continuous service is two five-year terms. -/
 theorem jsc_max_service : jscTermYears * jscTerms = 10 := by decide
+
+/-! ## Article 161: the offices of the Judiciary -/
+
+/-- 161(2)(a)-(c): Chief Justice, Deputy Chief Justice, Chief Registrar. -/
+def judiciaryOffices : Nat := 3
+
+theorem three_judiciary_offices : judiciaryOffices = 3 := by decide
+
+#eval s!"Article 161: {judiciaryOffices} named offices, plus any registrar the Commission establishes"
 
 #eval s!"Article 168: tribunal {chiefJusticeTribunal} members either way; suspend within {suspensionDays} days, appeal within {appealWindowDays}"
 #eval s!"Article 168: act on the later of the deadline and any appeal, never before day {appealWindowDays}; suspended pay is one half"

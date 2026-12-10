@@ -99,6 +99,55 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art22",
+        "label": "Article 22",
+        "start": "Every person has the right to institute court proceedings",
+        "end": "and to have the matter heard and determined by a court.",
+        "quotes": [
+            ("own_interest",
+             "In addition to a person acting in their own interest"),
+            ("another",
+             "a person acting on behalf of another person who cannot act in "
+             "their own name"),
+            ("group",
+             "a person acting as a member of, or in the interest of, a group "
+             "or class of persons"),
+            ("public_interest", "a person acting in the public interest"),
+            ("association",
+             "an association acting in the interest of one or more of its "
+             "members"),
+            ("facilitated",
+             "the rights of standing provided for in clause (2) are fully "
+             "facilitated"),
+            ("informal",
+             "entertain proceedings on the basis of informal documentation"),
+            ("no_fee", "no fee may be charged for commencing the proceedings"),
+            ("not_restricted",
+             "shall not be unreasonably restricted by procedural technicalities"),
+            ("friend",
+             "may, with the leave of the court, appear as a friend of the "
+             "court"),
+        ],
+    },
+    {
+        "id": "art33",
+        "label": "Article 33",
+        "start": "Every person has the right to freedom of expression",
+        "end": "every person shall respect the rights and reputation of others.",
+        "quotes": [
+            ("seek_receive",
+             "freedom to seek, receive or impart information or ideas"),
+            ("artistic", "freedom of artistic creativity"),
+            ("academic", "academic freedom and freedom of scientific research"),
+            ("war", "propaganda for war"),
+            ("violence", "incitement to violence"),
+            ("hate_speech", "hate speech"),
+            ("hatred", "advocacy of hatred"),
+            ("respect",
+             "every person shall respect the rights and reputation of others"),
+        ],
+    },
+    {
         "id": "art81",
         "label": "Article 81(b)",
         "start": "not more than two-thirds of the members of elective public bodies",
@@ -709,6 +758,28 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art114",
+        "label": "Article 114",
+        "start": "A money Bill may not deal with any matter other than",
+        "end": "do not include any tax, public money or loan raised by a county.",
+        "quotes": [
+            ("definition",
+             "a money Bill means a Bill, other than a Bill specified in "
+             "Article 218"),
+            ("taxes", "contains provisions dealing with (a) taxes"),
+            ("charges",
+             "the imposition of charges on a public fund or the variation or "
+             "repeal of any of those charges"),
+            ("appropriation",
+             "the appropriation, receipt, custody, investment or issue of public "
+             "money"),
+            ("loans", "the raising or guaranteeing of any loan or its repayment"),
+            ("incidental", "matters incidental to any of those matters"),
+            ("county_excluded",
+             "do not include any tax, public money or loan raised by a county"),
+        ],
+    },
+    {
         "id": "art122",
         "label": "Article 122",
         "start": "Except as otherwise provided in this Constitution, any question proposed for decision",
@@ -822,6 +893,73 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art154",
+        "label": "Article 154",
+        "start": "There is established the office of Secretary to the Cabinet",
+        "end": "may resign from office by giving notice, in writing, to the President.",
+        "quotes": [
+            ("office",
+             "There is established the office of Secretary to the Cabinet, which "
+             "is an office in the public service"),
+            ("appointment",
+             "be nominated and, with the approval of the National Assembly, "
+             "appointed by the President"),
+            ("cabinet_office", "have charge of the Cabinet office"),
+            ("minutes",
+             "arranging the business, and keeping the minutes, of the Cabinet"),
+            ("convey",
+             "convey the decisions of the Cabinet to the appropriate persons or "
+             "authorities"),
+            ("other", "have other functions as directed by the Cabinet"),
+            ("resign",
+             "may resign from office by giving notice, in writing, to the "
+             "President"),
+        ],
+    },
+    {
+        "id": "art155",
+        "label": "Article 155",
+        "start": "There is established the office of Principal Secretary",
+        "end": "may resign from office by giving notice, in writing, to the President.",
+        "quotes": [
+            ("department",
+             "Each State department shall be under the administration of a "
+             "Principal Secretary"),
+            ("commission",
+             "from among persons recommended by the Public Service Commission"),
+            ("appointment",
+             "with the approval of the National Assembly, appoint Principal "
+             "Secretaries"),
+            ("reassign", "The President may re-assign a Principal Secretary"),
+            ("resign",
+             "may resign from office by giving notice, in writing, to the "
+             "President"),
+        ],
+    },
+    {
+        "id": "art156",
+        "label": "Article 156",
+        "start": "There is established the office of Attorney-General",
+        "end": "may be exercised in person or by subordinate officers acting in "
+               "accordance with general or special instructions.",
+        "quotes": [
+            ("adviser", "is the principal legal adviser to the Government"),
+            ("represent",
+             "shall represent the national government in court or in any other "
+             "legal proceedings"),
+            ("other",
+             "shall perform any other functions conferred on the office by an Act "
+             "of Parliament or by the President"),
+            ("friend", "appear as a friend of the court in any civil proceedings"),
+            ("rule_of_law",
+             "promote, protect and uphold the rule of law and defend the public "
+             "interest"),
+            ("subordinate",
+             "may be exercised in person or by subordinate officers acting in "
+             "accordance with general or special instructions"),
+        ],
+    },
+    {
         "id": "art158",
         "label": "Article 158",
         "start": "The Director of Public Prosecutions may be removed from office only on the grounds",
@@ -836,6 +974,22 @@ ARTICLES = [
             ("tribunal_advocate", "one advocate of at least fifteen years"),
             ("others", "two other persons with experience in public affairs"),
             ("half_pay", "shall be entitled to half of their remuneration"),
+        ],
+    },
+    {
+        "id": "art161",
+        "label": "Article 161",
+        "start": "The Judiciary consists of the judges of the superior courts",
+        "end": "may establish other offices of registrar as may be necessary.",
+        "quotes": [
+            ("chief_justice", "Chief Justice, who shall be the Head of the Judiciary"),
+            ("deputy",
+             "Deputy Chief Justice, who shall be the Deputy Head of the Judiciary"),
+            ("registrar",
+             "Chief Registrar of the Judiciary, who shall be the chief "
+             "administrator and accounting officer of the Judiciary"),
+            ("other_registrars",
+             "may establish other offices of registrar as may be necessary"),
         ],
     },
     {
@@ -1064,6 +1218,38 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art232",
+        "label": "Article 232",
+        "start": "The values and principles of public service include",
+        "end": "Parliament shall enact legislation to give full effect to this Article.",
+        "quotes": [
+            ("ethics", "high standards of professional ethics"),
+            ("resources", "efficient, effective and economic use of resources"),
+            ("services",
+             "responsive, prompt, effective, impartial and equitable provision of "
+             "services"),
+            ("policy", "involvement of the people in the process of policy making"),
+            ("accountability", "accountability for administrative acts"),
+            ("transparency",
+             "transparency and provision to the public of timely, accurate "
+             "information"),
+            ("merit",
+             "fair competition and merit as the basis of appointments and "
+             "promotions"),
+            ("communities",
+             "representation of Kenya"),
+            ("equal",
+             "affording adequate and equal opportunities for appointment, "
+             "training and advancement"),
+            ("men_women", "men and women"),
+            ("ethnic", "the members of all ethnic groups"),
+            ("disabilities", "persons with disabilities"),
+            ("state_organs",
+             "all State organs in both levels of government"),
+            ("corporations", "all State corporations"),
+        ],
+    },
+    {
         "id": "art233",
         "label": "Article 233",
         "start": "There is established the Public Service Commission",
@@ -1206,6 +1392,37 @@ ARTICLES = [
         "quotes": [
             ("two_positions",
              "shall not hold more than two concurrent remunerative positions"),
+        ],
+    },
+    {
+        "id": "art76",
+        "label": "Article 76",
+        "start": "A gift or donation to a State officer on a public or official occasion",
+        "end": "seek or accept a personal loan or benefit in circumstances that "
+               "compromise the integrity of the State officer.",
+        "quotes": [
+            ("gift", "a gift or donation to the Republic"),
+            ("bank",
+             "maintain a bank account outside Kenya except in accordance with an "
+             "Act of Parliament"),
+            ("loan",
+             "seek or accept a personal loan or benefit in circumstances that "
+             "compromise the integrity of the State officer"),
+        ],
+    },
+    {
+        "id": "art78",
+        "label": "Article 78",
+        "start": "A person is not eligible for election or appointment to a State office",
+        "end": "without ability to opt out.",
+        "quotes": [
+            ("citizen", "unless the person is a citizen of Kenya"),
+            ("dual",
+             "A State officer or a member of the defence forces shall not hold "
+             "dual citizenship"),
+            ("judges", "judges and members of commissions"),
+            ("by_operation",
+             "made a citizen of another country by operation of that country"),
         ],
     },
     {
@@ -1366,6 +1583,29 @@ ARTICLES = [
             ("human_resources",
              "one person who has experience in the management of human resources "
              "in the public service"),
+        ],
+    },
+    {
+        "id": "art238",
+        "label": "Article 238",
+        "start": "National security is the protection against internal and external threats",
+        "end": "recruitment by the national security organs shall reflect the "
+               "diversity of the Kenyan people in equitable proportions.",
+        "quotes": [
+            ("protection",
+             "protection against internal and external threats to Kenya"),
+            ("constitution",
+             "national security is subject to the authority of this Constitution "
+             "and Parliament"),
+            ("rule_of_law",
+             "compliance with the law and with the utmost respect for the rule of "
+             "law, democracy, human rights and fundamental freedoms"),
+            ("culture",
+             "national security organs shall respect the diverse culture of the "
+             "communities within Kenya"),
+            ("recruitment",
+             "recruitment by the national security organs shall reflect the "
+             "diversity of the Kenyan people in equitable proportions"),
         ],
     },
     {

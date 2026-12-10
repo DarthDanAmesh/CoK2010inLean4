@@ -9,7 +9,7 @@ The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
 text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
 The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
 it is not used here. `tools/articles.py` lists all 264 articles and marks the
-101 the model covers and the 163 it does not; it fails unless the table of
+112 the model covers and the 152 it does not; it fails unless the table of
 contents and the body headers both yield Articles 1 to 264. `tools/citemap.py`
 prints the reference edges among the unmodelled articles, any cycles, and a
 write order that puts dependencies first.
@@ -46,6 +46,9 @@ write order that puts dependencies first.
 | 49, 54, 58 | court within 24 hours; six months bars remand; five per cent disability aim; emergency for 14 days | `appearanceDeadline`, `RemandBar`, `disabilityFloor`, `laterExtensionVotes` = 262 |
 | 65, 69 | non-citizen leases capped at 99 years; tree cover at ten per cent | `grantedLease`, `treeCoverFloor` |
 | 10, 24, 43, 68 | four value clusters and three binding occasions; six economic rights; five limitation factors, three conditions, six rights limitable in the services; seven land-law matters, with the acreages delegated | `valueClusters` = 4, `economicSocialRights` = 6, `limitationFactors` = 5, `mayLimitInService 43`, `landLegislationItems` = 7, `landHoldingAcreages` = `delegated` |
+| 22, 33, 76, 78, 114 | five routes to standing and five rules criteria, with no commencing fee; three components of expression and four exclusions; two financial prohibitions; two citizenship exemptions; five money-Bill matters | `standingRoutes` = 5, `rulesCriteria` = 5, `commencingFee` = 0, `expressionComponents` = 3, `expressionExclusions` = 4, `officerProhibitions` = 2, `citizenshipExemptions` = 2, `moneyBillMatters` = 5 |
+| 154–156, 161 | four Secretary-to-the-Cabinet functions, one Principal Secretary per department, three Attorney-General functions, three named judicial offices | `secretaryToCabinetFunctions` = 4, `principalSecretariesPerDepartment` = 1, `attorneyGeneralFunctions` = 3, `judiciaryOffices` = 3 |
+| 232, 238 | nine public-service values in two spheres, three equal-opportunity groups; four principles of national security | `publicServiceValues` = 9, `publicServiceSpheres` = 2, `equalOpportunityGroups` = 3, `securityPrinciples` = 4 |
 | 77(3) | at most two concurrent remunerative positions | `concurrentPositions` = 2 |
 | 83, 85, 88 | voter bars, independent candidates, Commission cooling | `voterBarYears`, `independentQuietMonths`, `commissionCoolingYears` |
 | 99, 102, 103, 105 | candidate bars, 6-month wartime extensions, absence, 6-month petition | `wartimeLimitMonths` = 12, `absenceSittings` = 8, `petitionMonths` = 6 |
@@ -107,6 +110,16 @@ Article 188: boundaries need 233 in the Assembly, 32 delegations in the Senate
 Article 180: governors and deputies serve 2 terms; elections every 5 years
 Article 194: 8 unexplained sittings vacate a county seat
 Article 77: a retired State officer holds at most 2 concurrent remunerative positions
+Article 76: 2 financial prohibitions on a State officer
+Article 78: 2 exemptions from the citizenship bar
+Article 22: 5 routes to standing; 5 rules criteria, commencing fee 0
+Article 33: 3 components of expression, 4 excluded from its protection
+Article 114: a money Bill covers 5 matters; a county's own tax is not one
+Article 154: 4 functions for the Secretary to the Cabinet; 155: 1 Principal Secretary per department
+Article 156: 3 statutory functions for the Attorney-General
+Article 161: 3 named offices, plus any registrar the Commission establishes
+Article 232: 9 values, 2 spheres, 3 groups to be given equal opportunity
+Article 238: national security is pursued under 4 principles
 Article 137: 2000 voters in each of 24 counties
 Article 141: sworn in on the first Tuesday after day 14, or the day after a 7-day wait
 Article 152: 14-22 Secretaries; mover 88, committee at 117, dismissal at 175
@@ -151,7 +164,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-332 such theorems for the articles and 49 for the Fifth Schedule's rows: 381 in
+405 such theorems for the articles and 49 for the Fifth Schedule's rows: 454 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -309,11 +322,15 @@ verbatim.
 - The word-list audits are curated lists, not proofs: they can miss a figure
   phrased in words not listed, and they read body slices rather than the
   extractor's anchors. A supplemental vocabulary (quorum, limit, minimum and
-  maximum, quota, ratio, proportion, generations) produced eight hits in seven
-  of the 163 unmodelled articles: 22's and 40's "limit", 42's and 201's
-  "generations", 76's title, 90's "in proportion", and 120's "Quorum", which is
-  the swallowed heading of modelled 121. The one threshold the wider pass found,
-  68(2)'s delegated acreages, is now modelled.
+  maximum, quota, ratio, proportion, generations) produced five hits in five of
+  the 152 unmodelled articles: 40's "limit", 42's and 201's "generations", 90's
+  "in proportion", and 120's "Quorum", which is the swallowed heading of
+  modelled 121. The one threshold the wider pass found, 68(2)'s delegated
+  acreages, is now modelled. The tightened numeral-and-period scan returns 47
+  hits in 34 of the 152, and none is a cardinal figure: they are chapter and
+  Schedule headings caught at slice ends, "one level of government" (186, 187,
+  191, 200, 234), and annual recurrences (132's address, 220 and 224's budgets,
+  240's report).
 - Articles 10, 24, 43 and 68 are modelled for their enumerations, not their
   content. 10 counts three binding occasions and four value clusters; 43 counts
   six economic and social rights; 24 counts five limitation factors, three
@@ -321,6 +338,21 @@ verbatim.
   land-law matters. The text never prints these numbers — they come from the
   letters (a)-(f) — so they are recorded as derived structure, and 10(2)'s
   "include" means its four clusters are an open list.
+- The later enumerations are derived the same way. 22's five routes are the
+  litigant in clause (1) plus 22(2)'s four; its five criteria are 22(3)(a)-(e),
+  with (c) fixing the fee at nothing. 33 counts 33(1)(a)-(c) and 33(2)(a)-(d).
+  76 counts 76(2)(a)-(b), not the gift rule in 76(1). 78 counts 78(3)(a)-(b);
+  the bar itself in 78(1)-(2) is not a figure. 114 counts 114(3)(a)-(e), where
+  (e) is "matters incidental" and 114(4) excludes a county's own taxes. 154
+  counts 154(3)(a)-(d); the appointment route in 154(2) is not counted. 155(2)
+  gives one Principal Secretary per department, so the model states no total.
+  156 counts 156(4)(a)-(c), not the friend-of-court role in 156(5) or the
+  rule-of-law duty in 156(6). 161 counts the three offices named in 161(2);
+  161(3) lets the Commission create further registrars, so three is a floor of
+  named offices, not of office-holders. 232 counts 232(1)(a)-(i) and the three
+  groups in 232(1)(i), and its "include" makes the list open like 10(2)'s.
+  238 counts 238(2)(a)-(d); the definition in 238(1) is a list of interests,
+  not a count.
 - A figure the Constitution hands to legislation is a `Figure`, not a `Nat`
   (`Kenya/Structure.lean`): 68(2)(c)(i)'s acreages are `delegated`, and the
   theorem `the_acreages_are_delegated` says the value is `none`. A duty with no
@@ -353,7 +385,7 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             381 quotation theorems
+                             454 quotation theorems
   Kenya/Structure.lean       stated versus delegated figures; a delegated
                              figure carries no value, 2 theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
@@ -374,27 +406,30 @@ constitution/
                              boundaries, terms, suspension, 23 theorems
   Kenya/Election.lean        the presidential vote, spread, runoff and clocks,
                              18 theorems
-  Kenya/Ethics.lean          Article 77: concurrent remunerative positions,
-                             2 theorems
-  Kenya/Executive.lean       Articles 133-158: succession, Cabinet, mercy, DPP,
-                             19 theorems
+  Kenya/Ethics.lean          Articles 76-78: financial probity, citizenship and
+                             concurrent positions, 4 theorems
+  Kenya/Executive.lean       Articles 133-158: succession, Cabinet, secretaries,
+                             Attorney-General, mercy, DPP, 22 theorems
   Kenya/Finance.lean         Articles 211-233: allocations, revenue bills, stops,
-                             finance officers, commissions, 24 theorems
+                             finance officers, commissions, public-service
+                             values, 27 theorems
   Kenya/Interpretation.lean  Articles 259 and 260: day counting, ages and the
                              financial year, 9 theorems
-  Kenya/Judiciary.lean       Articles 163-171: the courts, judge removal and the
-                             JSC, 32 theorems
+  Kenya/Judiciary.lean       Articles 161-171: the courts, their offices, judge
+                             removal and the JSC, 33 theorems
   Kenya/Land.lean            Articles 65, 68 and 69: the 99-year lease, the
                              delegated acreages and tree cover, 7 theorems
   Kenya/Removal.lean         Articles 144-145: thresholds, tribunal, clocks,
                              25 theorems
-  Kenya/Representation.lean  Articles 83-127: candidacy, majorities, clocks,
-                             19 theorems
-  Kenya/Rights.lean          Articles 24, 43, 49, 54 and 58: limitation,
+  Kenya/Representation.lean  Articles 83-127: candidacy, majorities, money Bills,
+                             clocks, 20 theorems
+  Kenya/Rights.lean          Articles 22-58: standing, limitation, expression,
                              economic rights, appearance, disability and
-                             emergency, 19 theorems
+                             emergency, 24 theorems
   Kenya/Schedule.lean        Fifth Schedule counts and the 261 clock,
                              21 theorems
+  Kenya/Security.lean        Article 238: national security and its four
+                             principles, 1 theorem
   Kenya/Transition.lean      Sixth Schedule: the transitional clocks and the
                              converted lease, 13 theorems
   tools/extract.py           PDF -> Source.lean, with the SHA-256 pin

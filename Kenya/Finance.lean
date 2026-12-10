@@ -16,7 +16,9 @@ nine-member Commission on Revenue Allocation. Article 230: a fourteen-member
 Salaries and Remuneration Commission. Articles 228 and 229: eight-year
 terms for the Controller and the Auditor-General, reports every four months,
 audits in six, debate in three. Article 233: a nine-member Public Service
-Commission with two five-year terms. `Kenya.Source` proves each figure stands in
+Commission with two five-year terms. Article 232: nine values and principles of
+public service, applied in two spheres, with three groups to be given equal
+opportunity. `Kenya.Source` proves each figure stands in
 the text; this file checks the arithmetic.
 
 What is not modelled: the allocation formula itself (217(2)), the division of
@@ -220,10 +222,29 @@ theorem the_salaries_commission_is_fourteen : srcMembers = 14 := by decide
 theorem salaries_outnumber_revenue_allocation : craMembers < srcMembers := by
   decide
 
+/-! ## Article 232: the values and principles of public service -/
+
+/-- 232(1)(a)-(i): the nine values and principles. -/
+def publicServiceValues : Nat := 9
+
+/-- 232(2)(a)-(b): both levels of government, and State corporations. -/
+def publicServiceSpheres : Nat := 2
+
+/-- 232(1)(i)(i)-(iii): women and men, ethnic groups, persons with disabilities. -/
+def equalOpportunityGroups : Nat := 3
+
+theorem nine_public_service_values : publicServiceValues = 9 := by decide
+
+theorem two_public_service_spheres : publicServiceSpheres = 2 := by decide
+
+theorem three_equal_opportunity_groups : equalOpportunityGroups = 3 := by
+  decide
+
 #eval s!"Article 217: referral within {referralDays} days, consider within {assemblyConsiderDays}, amend by {resolutionAmendmentVotes}"
 #eval s!"Article 225: stop at half the due funds, for {stopLifeDays} days, approved within {stopApprovalDays}"
 #eval s!"Article 233: Public Service Commission {pscMembers} members, {pscTermYears} years, eligible once more"
 #eval s!"Article 211: loan information within {loanInformationDays} days; guarantees reported within {guaranteeReportMonths} months"
 #eval s!"Article 215: Commission on Revenue Allocation {craMembers} members; Article 230: Salaries and Remuneration {srcMembers}"
+#eval s!"Article 232: {publicServiceValues} values, {publicServiceSpheres} spheres, {equalOpportunityGroups} groups to be given equal opportunity"
 
 end Kenya
