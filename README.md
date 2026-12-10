@@ -3,7 +3,7 @@
 ![The 264 articles as a citation graph: 130 references between them, coloured by chapter](viz/citation-graph.png)
 
 <sub>Each dot is an article, clockwise from 1; each thread is a citation,
-coloured by the citing chapter. [Open the interactive version](viz/citation-graph.html)
+coloured by the citing chapter. [Open the interactive version](index.html)
 to trace an article's references, pin it, filter by chapter, or jump to an
 article by number.</sub>
 
@@ -624,8 +624,8 @@ Check the quotations against a second extractor (needs `pdftotext`):
 python tools/difftest.py
 ```
 
-Render the citation graph (writes `viz/`; the README png is a screenshot of
-the interactive page, which needs no network access):
+Render the citation graph (writes `viz/` and `index.html`; the README png
+is a screenshot of the interactive page, which needs no network access):
 
 ```
 python tools/citegraph.py
@@ -723,8 +723,9 @@ CoK2010inLean4/
   tools/citemap.py           the reference edges, cycles and a write order
   tools/scans.py             the word-list audits and the header-doubling check
   tools/difftest.py          every quotation present in a second extractor
-  tools/citegraph.py         the article citation graph -> viz/ (JSON, SVG, HTML)
+  tools/citegraph.py         the article citation graph -> viz/ and index.html
   viz/citation-graph.*       the rendered graph; the png is the README image
+  index.html                 the interactive page, served by GitHub Pages
 ```
 
 ## How the chapters map to files
@@ -745,7 +746,8 @@ quoted only, as are the clauses elsewhere whose content enumerates nothing.
 
 ## Design note
 
-`Kenya/Text.lean` follows Leanvidhan's kernel: a passage is a natural number in
+`Kenya/Text.lean` follows Leanvidhan's kernel
+(https://github.com/Kuberwastaken/leanvidhan): a passage is a natural number in
 base 256, `law!"..."` elaborates the string to that number, and `fold` drops
 everything but letters, digits and parentheses. The reason is the same: a
 quotation check becomes arithmetic the kernel can do, however long the article.

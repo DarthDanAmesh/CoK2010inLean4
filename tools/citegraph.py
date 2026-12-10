@@ -9,16 +9,16 @@ chapter of each article comes from the CHAPTER heading that precedes it, read
 from the same text. The Fifth and Sixth Schedules cite articles too, but they
 are not articles, so their edges are out of this graph; the caption says so.
 
-Writes three files under viz/:
-  citation-graph.json   the nodes (id, chapter, title, in/out degree) and edges
-  citation-graph.svg    a self-contained chord diagram, 1840x1700
-  citation-graph.html   the same diagram in a page with a glass panel: hover to
-                        trace an article's references, click to pin it, filter
-                        by chapter, or jump to an article by number
+Writes two files under viz/ and the page GitHub Pages serves:
+  viz/citation-graph.json   the nodes (id, chapter, title, in/out degree) and edges
+  viz/citation-graph.svg    a self-contained chord diagram, 1840x1700
+  index.html                the same diagram in a page with a glass panel: hover
+                            to trace an article's references, click to pin it,
+                            filter by chapter, or jump to an article by number
 
 The SVG is deterministic: same PDF, same strings, so a screenshot of the HTML
 reproduces the committed image. Run `python tools/citegraph.py` after a change
-to the PDF or the parser, then screenshot viz/citation-graph.html.
+to the PDF or the parser, then screenshot index.html.
 
 Usage: python tools/citegraph.py
 """
@@ -38,7 +38,7 @@ HERE = Path(__file__).resolve().parents[1]
 VIZ = HERE / "viz"
 JSON_OUT = VIZ / "citation-graph.json"
 SVG_OUT = VIZ / "citation-graph.svg"
-HTML_OUT = VIZ / "citation-graph.html"
+HTML_OUT = ROOT / "index.html"
 
 HEADER = re.compile(r"Constitution\s+of\s+Kenya,\s*2010\s+\d+")
 BODY_HEADER = re.compile(r"^\s*(\d{1,3})\.\s")
@@ -687,7 +687,7 @@ def main():
     print(f"{len(nodes)} articles, {len(edges)} directed references, "
           f"{meta['sources']} citing, {meta['cited']} cited, "
           f"{meta['isolated']} isolated")
-    print(f"wrote {JSON_OUT.name}, {SVG_OUT.name}, {HTML_OUT.name} under viz/")
+    print(f"wrote viz/{JSON_OUT.name}, viz/{SVG_OUT.name} and {HTML_OUT.name}")
 
 
 if __name__ == "__main__":
