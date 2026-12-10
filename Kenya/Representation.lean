@@ -1,11 +1,11 @@
 import Kenya.Election
 
 /-!
-# Chapter Seven, Part 2: the mechanics of representation
+# Chapters Seven and Eight, Part 2: the mechanics of representation
 
-Eligibility (83, 85, 99), the electoral commission's cooling-off (88), the
-life of a Parliament (102, 103), election petitions (105), the Speaker (106),
-special county Bills (111-113), voting (122) and the first sitting (126).
+Eligibility (83, 85, 99), election petitions (87, 105), special county Bills
+(110-113), the Senate's votes (123), voting (122), the first sitting (126), and
+the Parliamentary Service Commission (127).
 
 What is not modelled: registration itself, the code of conduct, the recall
 procedure in 104, and who counts as "present and voting" on a given day.
@@ -94,6 +94,59 @@ theorem mediation_outlasts_the_referral :
 theorem both_referral_clocks_agree : specialBillReferDays = reconsiderReferDays := by
   decide
 
+/-- 110(5): a Bill passed by both Houses is referred to the President in the
+same seven days as the special-Bill route. -/
+def countyBillReferDays : Nat := 7
+
+theorem the_county_clock_matches_the_special_bill :
+    countyBillReferDays = specialBillReferDays := by decide
+
+/-! ## Article 87: election petitions -/
+
+/-- 87(2): twenty-eight days after the result is declared. -/
+def electionPetitionDays : Nat := 28
+
+theorem a_petition_window_is_four_weeks :
+    electionPetitionDays = 4 * 7 := by decide
+
+/-! ## Article 123: the Senate's votes -/
+
+/-- 123(4)(a): one vote per county delegation. -/
+def senateDelegationVotes : Nat := countyDelegations
+
+theorem one_vote_per_delegation : senateDelegationVotes = 47 := by decide
+
+/-- 123(4)(c): carried by a majority of the delegations. -/
+theorem delegations_majority_is_24 :
+    majorityThreshold countyDelegations = 24 := by decide
+
+/-! ## Article 127: the Parliamentary Service Commission -/
+
+/-- 127(2)(c): seven members appointed by Parliament. -/
+def parliamentarySeats : Nat := 7
+
+/-- 127(2)(c)(i): four from the governing parties. -/
+def parliamentaryGovernment : Nat := 4
+
+/-- 127(2)(c)(ii): three from the others. -/
+def parliamentaryOpposition : Nat := 3
+
+/-- 127(2)(d): one man and one woman from outside Parliament. -/
+def parliamentaryOutside : Nat := 2
+
+/-- Chair, the seven, and the two outside members. The vice-chair sits among
+the seven. -/
+def parliamentaryCommissionMembers : Nat := 1 + parliamentarySeats + parliamentaryOutside
+
+theorem the_seven_split_four_three :
+    parliamentaryGovernment + parliamentaryOpposition = parliamentarySeats := by
+  decide
+
+theorem the_commission_is_ten : parliamentaryCommissionMembers = 10 := by decide
+
+/-- At least two of the four governing-party members must be women. -/
+theorem two_women_fit_the_four : 2 ≤ parliamentaryGovernment := by decide
+
 /-! ## Voting: 122 -/
 
 /-- 122(1): a majority of the members present and voting, with `majorityThreshold`
@@ -112,5 +165,8 @@ theorem the_speaker_would_raise_the_bar :
 #eval s!"Article 99: independents need {assemblyIndependentVoters} voters for the Assembly, {senateIndependentVoters} for the Senate"
 #eval s!"Article 122: 175 of 349 carries the Assembly, 34 of 67 the Senate"
 #eval s!"Articles 111/113: veto by {specialBillVetoVotes}, referral in {specialBillReferDays} days, mediation {mediationDays} days"
+#eval s!"Article 87: petitions within {electionPetitionDays} days"
+#eval s!"Article 123: {senateDelegationVotes} delegations, {majorityThreshold countyDelegations} carry a question"
+#eval s!"Article 127: Parliamentary Service Commission {parliamentaryCommissionMembers} members, {parliamentaryGovernment}+{parliamentaryOpposition} by Parliament"
 
 end Kenya

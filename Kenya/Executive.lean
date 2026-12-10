@@ -4,8 +4,9 @@ import Kenya.Election
 # Chapter Eight: the executive
 
 Nominating a President (137), replacing one who dies (139) or resigns (146),
-challenging an election (140), the swearing-in (141), the Deputy President
-(149), the Cabinet and its dismissal (152), and suspending the DPP (158).
+challenging an election (140), the swearing-in (141), the term limit (142), the
+Deputy President (148, 149), the Cabinet and its dismissal (152), mercy (133),
+and the DPP's term and suspension (157, 158).
 
 What is not modelled: 141's "first Tuesday" rule, which is calendar
 arithmetic; who the "majority of the counties" are; and the grounds courts
@@ -101,8 +102,49 @@ def dppSuspensionDays : Nat := 14
 
 def dppAdvocateYears : Nat := 15
 
+/-- 157(5): a single eight-year term. -/
+def dppTermYears : Nat := 8
+
+/-- 157(5): no re-appointment. -/
+def dppTermLimit : Nat := 1
+
+theorem the_dpp_serves_eight_years : dppTermYears = 8 := by decide
+
+theorem the_dpp_serves_once : dppTermYears * dppTermLimit = 8 := by decide
+
+/-! ## Article 142: the presidential term -/
+
+/-- 142(2): no more than two terms. -/
+def presidentialTermLimit : Nat := 2
+
+theorem the_president_serves_two_terms : presidentialTermLimit = 2 := by decide
+
+/-! ## Article 148(8): the Deputy President's term -/
+
+/-- 148: the same two-term limit. -/
+def deputyTermLimit : Nat := 2
+
+theorem the_two_term_limits_agree : presidentialTermLimit = deputyTermLimit := by
+  decide
+
+/-! ## Article 133(2)(c): the Advisory Committee on Mercy -/
+
+/-- 133(2)(c): at least five other members besides the two office-holders. -/
+def mercyCommitteeOthers : Nat := 5
+
+/-- The Attorney-General, the correctional-services Secretary, and the five. -/
+def mercyCommitteeMin : Nat := 2 + mercyCommitteeOthers
+
+theorem the_committee_has_seven : mercyCommitteeMin = 7 := by decide
+
+/-- 133(2)(c): "at least", so more than five is allowed. -/
+theorem the_five_are_a_floor : 5 ≤ mercyCommitteeOthers := by decide
+
 #eval s!"Article 137: {nominatingVoters} voters in each of {majorityOfCounties} counties"
 #eval s!"Article 141: sworn in on the first Tuesday after day {declarationToAssumption}, or the day after a {judgmentToAssumption}-day wait"
 #eval s!"Article 152: {cabinetMin}-{cabinetMax} Secretaries; mover {dismissalMoverVotes}, committee at {committeeTriggerVotes}, dismissal at {dismissalVotes}"
+#eval s!"Article 142: {presidentialTermLimit} presidential terms and {deputyTermLimit} deputy terms"
+#eval s!"Article 133: mercy committee at least {mercyCommitteeMin} members"
+#eval s!"Article 157: DPP one {dppTermYears}-year term, no re-appointment"
 
 end Kenya

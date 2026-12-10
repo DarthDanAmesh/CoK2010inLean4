@@ -1,11 +1,12 @@
 import Kenya.Constitution
 
 /-!
-# Articles 49 and 58: arrest and emergency
+# Articles 49, 54 and 58: arrest, disability and emergency
 
 49(1)(f) brings an arrested person before a court within twenty-four hours,
 or the end of the next court day if the twenty-four hours run out of hours.
-58 states the emergency clocks and the two votes that extend one.
+54(2) aims at five per cent of elective and appointive bodies. 58 states the
+emergency clocks and the two votes that extend one.
 
 What is not modelled: what an "ordinary court day" is (49(1)(f)(ii)), the
 speedy-trial guarantees in 50, and the rights that survive an emergency.
@@ -47,6 +48,23 @@ theorem out_of_hours_rounds_up :
 sentence; six months is the line. -/
 def remandMonths : Nat := 6
 
+/-! ## Article 54(2): the five per cent aim -/
+
+/-- 54(2): the share of elective and appointive bodies aimed at. -/
+def disabilitySharePercent : Nat := 5
+
+/-- The least whole number of members that meets the aim. -/
+def disabilityFloor (members : Nat) : Nat := ceilDiv (5 * members) 100
+
+theorem the_disability_floor_meets_the_aim (members : Nat) :
+    5 * members ≤ 100 * disabilityFloor members := by
+  unfold disabilityFloor
+  exact ceilDiv_spec (5 * members) 100 (by decide)
+
+theorem a_hundred_members_need_five : disabilityFloor 100 = 5 := by decide
+
+theorem forty_members_need_two : disabilityFloor 40 = 2 := by decide
+
 /-! ## Article 58: the emergency clocks -/
 
 def emergencyDays : Nat := 14
@@ -70,6 +88,7 @@ theorem three_quarters_of_349 :
   decide
 
 #eval s!"Article 49: appear within {appearanceHours} hours, or the end of the next court day"
+#eval s!"Article 54: {disabilitySharePercent} per cent aim; {disabilityFloor 100} of 100 members, {disabilityFloor 40} of 40"
 #eval s!"Article 58: {emergencyDays} days, extendable {extensionMonths} months at a time; first extension {ceilTwoThirds na.members} votes, later ones {laterExtensionVotes}"
 
 end Kenya

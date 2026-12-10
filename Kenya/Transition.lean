@@ -30,7 +30,7 @@ def cicMembers : Nat := 1 + 8
 /-- Paragraph 5: the commission stands dissolved after five years. -/
 def cicLifeYears : Nat := 5
 
-theorem the_commission_is_nine : cicMembers = 9 := by decide
+theorem the_implementation_commission_is_nine : cicMembers = 9 := by decide
 
 theorem the_commission_lasts_five_years : cicLifeYears = 5 := by decide
 
@@ -113,8 +113,19 @@ theorem the_commissions_precede_their_secretaries :
 theorem every_outstanding_office_waits_a_year :
     appointmentsMonths = 12 ∧ agAuditorMonths = 12 := by decide
 
+/-! ## Paragraph 8: existing land holdings -/
+
+/-- 8(1)-(2): freehold, and any interest longer than this, becomes a lease of
+this length. -/
+def convertedLeaseYears : Nat := 99
+
+/-- The same cap as Article 65(1), reached by the transitional route. -/
+theorem conversion_uses_the_ninety_nine_year_cap :
+    convertedLeaseYears = 99 := by decide
+
 #eval s!"Sixth Schedule: implementation commission {cicMembers} members for {cicLifeYears} years"
 #eval s!"Sixth Schedule: first election within {firstElectionDays} days, transfer phased over {transferYears} years"
 #eval s!"Sixth Schedule: Supreme Court within {supremeCourtMonths} months, Chief Justice within {chiefJusticeMonths}"
+#eval s!"Sixth Schedule: non-citizen freehold becomes a {convertedLeaseYears}-year lease at a peppercorn rent"
 
 end Kenya

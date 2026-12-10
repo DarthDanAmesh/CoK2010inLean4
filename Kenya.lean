@@ -7,6 +7,7 @@ import Kenya.Counties
 import Kenya.County
 import Kenya.Devolution
 import Kenya.Election
+import Kenya.Ethics
 import Kenya.Executive
 import Kenya.Finance
 import Kenya.Interpretation

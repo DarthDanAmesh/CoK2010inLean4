@@ -38,21 +38,26 @@ it is not used here.
 | Fifth Schedule | 49 rows at 1, 1.5, 2, 3, 4 and 5 years | `countWith`, `longest` = 60 |
 | 263 | in force on promulgation or 14 days after the Gazette | `effectiveDate` |
 | 15 | citizenship by marriage or residence: seven years | `marriageYears`, `monthsFor` = 84 |
-| 49, 58 | court within 24 hours; emergency for 14 days, 2-month extensions | `appearanceDeadline`, `laterExtensionVotes` = 262 |
-| 65 | non-citizen leases capped at 99 years | `grantedLease` |
+| 14, 17 | a found child under eight; revocation in five years, three-year sentence, seven-year penalty | `FoundChild`, `treason_outlasts_the_window` |
+| 49, 54, 58 | court within 24 hours; five per cent disability aim; emergency for 14 days | `appearanceDeadline`, `disabilityFloor`, `laterExtensionVotes` = 262 |
+| 65, 69 | non-citizen leases capped at 99 years; tree cover at ten per cent | `grantedLease`, `treeCoverFloor` |
+| 77(3) | at most two concurrent remunerative positions | `concurrentPositions` = 2 |
 | 83, 85, 88 | voter bars, independent candidates, Commission cooling | `voterBarYears`, `independentQuietMonths`, `commissionCoolingYears` |
 | 99, 102, 103, 105 | candidate bars, 6-month wartime extensions, absence, 6-month petition | `wartimeLimitMonths` = 12, `absenceSittings` = 8, `petitionMonths` = 6 |
 | 106, 111, 112, 113 | Speaker removal, special Bills, referral and mediation clocks | `speakerRemovalVotes` = 233, `mediationDays` = 30 |
+| 87, 110, 123, 127 | petitions in 28 days, county Bills in 7, one vote per delegation, a ten-member commission | `electionPetitionDays` = 28, `the_commission_is_ten` |
 | 122, 126 | majority of members present; first sitting within 30 days | `majorityThreshold`, `firstSittingDays` = 30 |
+| 133, 142, 148, 157 | mercy committee of seven; two presidential terms; one eight-year DPP term | `mercyCommitteeMin` = 7, `presidentialTermLimit`, `dppTermYears` = 8 |
 | 137, 139–141, 146, 149, 152, 158 | nomination and succession, petitions, Cabinet, DPP | `nominatingVoters` = 2000, `hearingDays` = 14, `dismissalVotes` = 175 |
-| 163, 164, 166, 167, 170, 171 | the courts and the Judicial Service Commission | `supremeCourtSize` = 7, `retirementAge` = 70, `jsc_max_service` = 10 |
-| 175, 179, 182, 188, 192, 193 | gender rule in counties, committee size, boundaries, suspension | `executiveCeiling`, `boundarySenateDelegations` = 32, `suspensionCapDays` = 90 |
-| 217, 218, 221–223, 225, 228, 229, 233 | allocation resolution, revenue bills, stopped transfers, finance officers | `resolutionAmendmentVotes` = 233, `stopShareCap`, `pscMembers` = 9 |
-| 245, 250, 251 | the Inspector-General, commission sizes and terms, removal | `igTermYears` = 4, `commissionMax` = 9, `removalActionDays` = 30 |
+| 163, 164, 165, 166, 167, 170, 171 | the courts and the Judicial Service Commission | `supremeCourtSize` = 7, `highCourtPanelFloor` = 3, `retirementAge` = 70 |
+| 175, 179, 180, 182, 188, 192, 193, 194 | gender rule in counties, committee size, terms, suspension | `executiveCeiling`, `governorTermLimit`, `countyAbsenceSittings` = 8 |
+| 211, 213, 215, 217, 218, 221–223, 225, 228, 229, 230, 233 | allocation resolution, revenue bills, stopped transfers, finance officers | `resolutionAmendmentVotes` = 233, `craMembers` = 9, `srcMembers` = 14 |
+| 241, 245, 246, 250, 251 | the Defence Council, the Inspector-General, the police commission | `defenceCommanders` = 3, `igTermYears` = 4, `npscMembers` = 9 |
 | 255–257 | referendum, parliamentary and popular amendment | `countiesInHalf` = 24, `amendmentVotes` = 233, `initiativeVoters` = 1000000 |
-| 260 | adult, child, older member, youth, financial year | `adultAge` = 18, `youthCeiling` = 35 |
+| 259, 260 | the last day counts, short periods skip Sundays; adult, child, youth, financial year | `countsSundays`, `adultAge` = 18, `youthCeiling` = 35 |
 | First Schedule | the forty-seven counties, name for name | `forty_seven_counties`, `no_county_is_listed_twice` |
 | Sixth Schedule | the transitional clocks and the implementation commission | `cicMembers` = 9, `transferYears` = 3 |
+| Sixth Schedule ¶8 | a converted non-citizen freehold becomes a 99-year lease | `convertedLeaseYears` = 99 |
 
 `lake build` prints the model's own report:
 
@@ -63,49 +68,65 @@ Quorum: 50 of 349 (14%), 15 of 67 (22%)
 Receipt to law: assent 35 days, override 49 days
 Two-thirds: 233 in the Assembly, 32 Senate delegations
 Counties at 1,000,000,000,000: 150000000000, Equalisation Fund: 5000000000
-Article 89: 290 constituencies; review gap 96-144 months
-Article 89: margins 40% cities, 30% elsewhere; file within 30 days, decide within 3 months
 Article 138: a majority of 1000 votes is 501; a spread is 24 of 47 counties
 Windows: runoff 30 days, cancelled election 60 days, result declared 7 days
-Article 168: tribunal 7 members either way; suspend within 14 days, appeal within 10
-Article 168: act on the later of the deadline and any appeal, never before day 10; suspended pay is one half
-Removal: incapacity mover 88 of 349, support 175; impeachment mover 117, Assembly 233, Senate 45
-Removal clocks: incapacity 30 days, impeachment 19 days; tribunal 5, committee 11
-Article 177: 23 ward members with no women need 12 special seats; 15 men and 8 women need 0
-Article 197: a 30-member committee caps each gender at 20; a 7-member one at 4
-Fifth Schedule: 49 items, longest 60 months; 12m x16, 18m x5, 24m x9,
-  36m x4, 48m x8, 60m x7
-Latest deadline after the once-only year: 72 months
-Article 15: registration after 7 years of marriage or 7 of residence, i.e. 84 months
-Article 49: appear within 24 hours, or the end of the next court day
-Article 58: 14 days, extendable 2 months at a time; first extension 233 votes, later ones 262
-Article 65: non-citizen leases capped at 99 years; a 150-year grant becomes 99
 Article 99: independents need 1000 voters for the Assembly, 2000 for the Senate
 Article 122: 175 of 349 carries the Assembly, 34 of 67 the Senate
 Articles 111/113: veto by 233, referral in 7 days, mediation 30 days
-Article 137: 2000 voters in each of 24 counties
-Article 141: sworn in on the first Tuesday after day 14, or the day after a 7-day wait
-Article 152: 14-22 Secretaries; mover 88, committee at 117, dismissal at 175
-Article 163: Supreme Court 7 judges, quorum 5; Court of Appeal at least 12
-Article 167: retire at 70, elect at 65; Chief Justice at most 10 years
-Article 175: a representative body keeps either gender at or below two-thirds
-Article 179: executive committee capped at 9 of 29, 10 of 47
-Article 188: boundaries need 233 in the Assembly, 32 delegations in the Senate
-Article 217: referral within 10 days, consider within 60, amend by 233
-Article 225: stop at half the due funds, for 60 days, approved within 30
-Article 233: Public Service Commission 9 members, 5 years, eligible once more
-Article 245: Inspector-General one 4-year term, no re-appointment
-Article 250: commissions from 3 to 9 members, a single 6-year term
-Article 251: act within 30 days; a suspended member keeps half the pay
+Article 87: petitions within 28 days
+Article 123: 47 delegations, 24 carry a question
+Article 127: Parliamentary Service Commission 10 members, 4+3 by Parliament
 Article 255: 20 per cent in 24 counties, a simple majority of those voting
 Article 256: wait 90 days, pass by 233, assent within 30
 Article 257: 1000000 signatures, 3 months per county, majorities of 175 and 34
+Article 89: 290 constituencies; review gap 96-144 months
+Article 89: margins 40% cities, 30% elsewhere; file within 30 days, decide within 3 months
+Article 14: a found child under 8 is presumed a citizen by birth
+Article 17: revoke within 5 years; 3-year sentence, 7-year penalty
+Article 15: registration after 7 years of marriage or 7 of residence, i.e. 84 months
+Article 217: referral within 10 days, consider within 60, amend by 233
+Article 225: stop at half the due funds, for 60 days, approved within 30
+Article 233: Public Service Commission 9 members, 5 years, eligible once more
+Article 211: loan information within 7 days; guarantees reported within 2 months
+Article 215: Commission on Revenue Allocation 9 members; Article 230: Salaries and Remuneration 14
+Article 245: Inspector-General one 4-year term, no re-appointment
+Article 250: commissions from 3 to 9 members, a single 6-year term
+Article 251: act within 30 days; a suspended member keeps half the pay
+Article 241: Defence Council with 3 service commanders; Article 246: police commission 9
+First Schedule: 47 counties, from (some Mombasa) to (some (Nairobi City))
+Article 177: 23 ward members with no women need 12 special seats; 15 men and 8 women need 0
+Article 197: a 30-member committee caps each gender at 20; a 7-member one at 4
+Article 175: a representative body keeps either gender at or below two-thirds
+Article 179: executive committee capped at 9 of 29, 10 of 47
+Article 188: boundaries need 233 in the Assembly, 32 delegations in the Senate
+Article 180: governors and deputies serve 2 terms; elections every 5 years
+Article 194: 8 unexplained sittings vacate a county seat
+Article 77: a retired State officer holds at most 2 concurrent remunerative positions
+Article 137: 2000 voters in each of 24 counties
+Article 141: sworn in on the first Tuesday after day 14, or the day after a 7-day wait
+Article 152: 14-22 Secretaries; mover 88, committee at 117, dismissal at 175
+Article 142: 2 presidential terms and 2 deputy terms
+Article 133: mercy committee at least 7 members
+Article 157: DPP one 8-year term, no re-appointment
+Article 259: first day excluded, last included; 6 days or fewer skip Sundays and public holidays
 Article 260: adult 18, child under 18, older member 60, youth 18 to 35
 Article 260: financial year of 12 months
-First Schedule: 47 counties, from (some Mombasa) to (some (Nairobi City))
+Article 168: tribunal 7 members either way; suspend within 14 days, appeal within 10
+Article 168: act on the later of the deadline and any appeal, never before day 10; suspended pay is one half
+Article 163: Supreme Court 7 judges, quorum 5; Court of Appeal at least 12
+Article 167: retire at 70, elect at 65; Chief Justice at most 10 years
+Article 165: a substantial question of law goes to 3 or more judges, always an odd number
+Article 65: non-citizen leases capped at 99 years; a 150-year grant becomes 99
+Article 69: tree cover at 10 per cent; 10000 of 100,000 square kilometres
+Article 49: appear within 24 hours, or the end of the next court day
+Article 54: 5 per cent aim; 5 of 100 members, 2 of 40
+Article 58: 14 days, extendable 2 months at a time; first extension 233 votes, later ones 262
+Fifth Schedule: 49 items, longest 60 months; 12m x16, 18m x5, 24m x9, 36m x4, 48m x8, 60m x7
+Latest deadline after the once-only year: 72 months
 Sixth Schedule: implementation commission 9 members for 5 years
 Sixth Schedule: first election within 60 days, transfer phased over 3 years
 Sixth Schedule: Supreme Court within 12 months, Chief Justice within 6
+Sixth Schedule: non-citizen freehold becomes a 99-year lease at a peppercorn rent
 ```
 
 ## How the source is pinned
@@ -122,7 +143,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-233 such theorems for the articles and 49 for the Fifth Schedule's rows: 282 in
+278 such theorems for the articles and 49 for the Fifth Schedule's rows: 327 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -220,6 +241,33 @@ verbatim.
 - "After two general elections", "at three year intervals" and the Sixth
   Schedule's "one year" are recorded as two elections, three years and twelve
   months. Whether a particular set of events counts is outside the model.
+- Article 54's five per cent is a floor with no dated progression; the text's
+  "progressive realisation" is not modelled, and `disabilityFloor` rounds up so
+  the aim is never undershot.
+- Article 69(b) is a percentage of "the land area". The model takes the area in
+  the units the user supplies and does not convert; `treeCoverFloor 100000 =
+  10000` is one instance, not a national map.
+- Article 77(3)'s two positions are the model's reading of "full time". Part-time
+  or unpaid roles a retired State officer may hold are outside it.
+- Article 127's vice-chair sits within the seven elected members: the ten are the
+  Speaker, the vice-chair, the two leaders and five others, so the "4+3" split
+  counts inside the seven, not on top of it.
+- Articles 215 and 230 count seats: nine for the revenue commission and fourteen
+  for salaries. Whether a particular nominee also sits in the House is not
+  decided.
+- Article 246's nine assumes the Inspector-General and both deputies sit; a
+  vacancy would lower the count. Article 241(6)'s three are the service
+  commanders, not the whole Council.
+- Article 259 is whole-day arithmetic. `countsSundays` records whether a period
+  of six days or fewer counts Sundays and public holidays; it does not produce
+  calendar dates.
+- Sixth Schedule ¶8 fixes the converted lease at 99 years but leaves the
+  peppercorn rent unquantified; only the term is modelled.
+- Article 100 is the one quantity-bearing article left unmodelled: it refers
+  forward to an Act of Parliament for the promote-and-represent duty.
+- The PDF's table of contents prints Article 154 as "153", so 154 is absent from
+  the TOC even though the article is in the body. The chapter map comes from the
+  TOC (263 rows); the misprint is recorded, not corrected in the PDF.
 
 ## Build
 
@@ -247,37 +295,47 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             282 quotation theorems
+                             327 quotation theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
                              29 theorems
+  Kenya/Amendment.lean       Articles 255-257: referendum, parliamentary and
+                             popular amendment, 13 theorems
   Kenya/Boundaries.lean      Article 89: 290 seats, review gaps, margins, quota,
                              16 theorems
-  Kenya/Citizenship.lean     Article 15: seven years on either route, 3 theorems
+  Kenya/Citizenship.lean     Articles 14, 15 and 17: found children, seven years,
+                             revocation, 9 theorems
   Kenya/Counties.lean        First Schedule: the 47 counties, 4 theorems
+  Kenya/Commissions.lean     Articles 241, 246, 250 and 251: the Defence Council,
+                             the police commission, commission terms, removal,
+                             11 theorems
   Kenya/County.lean          Articles 177 and 197: special seats and the county
                              two-thirds rule, 18 theorems
-  Kenya/Devolution.lean      Articles 175-193: gender rule, committee size,
-                             boundaries, suspension, 18 theorems
+  Kenya/Devolution.lean      Articles 175-194: gender rule, committee size,
+                             boundaries, terms, suspension, 22 theorems
   Kenya/Election.lean        the presidential vote, spread, runoff and clocks,
                              18 theorems
-  Kenya/Executive.lean       Articles 137-158: succession, Cabinet, DPP,
-                             10 theorems
-  Kenya/Finance.lean         Articles 217-233: allocations, revenue bills, stops,
-                             finance officers, 18 theorems
-  Kenya/Interpretation.lean  Article 260: ages and the financial year, 5 theorems
+  Kenya/Ethics.lean          Article 77: concurrent remunerative positions,
+                             2 theorems
+  Kenya/Executive.lean       Articles 133-158: succession, Cabinet, mercy, DPP,
+                             16 theorems
+  Kenya/Finance.lean         Articles 211-233: allocations, revenue bills, stops,
+                             finance officers, commissions, 24 theorems
+  Kenya/Interpretation.lean  Articles 259 and 260: day counting, ages and the
+                             financial year, 9 theorems
   Kenya/Judiciary.lean       Articles 163-171: the courts, judge removal and the
-                             JSC, 26 theorems
-  Kenya/Land.lean            Article 65: the 99-year lease, 3 theorems
+                             JSC, 28 theorems
+  Kenya/Land.lean            Articles 65 and 69: the 99-year lease and tree
+                             cover, 5 theorems
   Kenya/Removal.lean         Articles 144-145: thresholds, tribunal, clocks,
                              25 theorems
-  Kenya/Representation.lean  Articles 83-126: candidacy, majorities, clocks,
-                             12 theorems
-  Kenya/Rights.lean          Articles 49 and 58: appearance and emergency,
-                             8 theorems
+  Kenya/Representation.lean  Articles 83-127: candidacy, majorities, clocks,
+                             19 theorems
+  Kenya/Rights.lean          Articles 49, 54 and 58: appearance, disability and
+                             emergency, 11 theorems
   Kenya/Schedule.lean        Fifth Schedule counts and the 261 clock,
                              21 theorems
-  Kenya/Transition.lean      Sixth Schedule: the transitional clocks,
-                             12 theorems
+  Kenya/Transition.lean      Sixth Schedule: the transitional clocks and the
+                             converted lease, 13 theorems
   tools/extract.py           PDF -> Source.lean, with the SHA-256 pin
 ```
 

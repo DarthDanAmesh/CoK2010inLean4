@@ -127,8 +127,37 @@ theorem county_citizenship_is_ten_years :
 theorem county_cooling_is_five_years :
     countyAssemblyCoolingYears = 5 := by decide
 
+/-! ## Article 180: electing a county governor -/
+
+/-- 180(1): the general election is in the second Tuesday of August, every fifth
+year; the model keeps the cycle length. -/
+def countyElectionCycleYears : Nat := 5
+
+/-- 180(7)(a): no more than two terms as governor. -/
+def governorTermLimit : Nat := 2
+
+/-- 180(7)(b): and no more than two as deputy. -/
+def deputyGovernorTermLimit : Nat := 2
+
+theorem a_governor_serves_two_terms : governorTermLimit = 2 := by decide
+
+theorem governor_and_deputy_share_the_limit :
+    governorTermLimit = deputyGovernorTermLimit := by decide
+
+theorem the_cycle_is_five_years : countyElectionCycleYears = 5 := by decide
+
+/-! ## Article 194(1)(b): absence from the county assembly -/
+
+/-- 194(1)(b): eight unexplained sittings vacate the seat, as in 103(1)(b). -/
+def countyAbsenceSittings : Nat := 8
+
+theorem the_county_line_matches_the_assembly : countyAbsenceSittings = 8 := by
+  decide
+
 #eval s!"Article 175: a representative body keeps either gender at or below two-thirds"
 #eval s!"Article 179: executive committee capped at {executiveCeiling 29} of 29, {executiveCeiling 47} of 47"
 #eval s!"Article 188: boundaries need {boundaryAssemblyVotes} in the Assembly, {boundarySenateDelegations} delegations in the Senate"
+#eval s!"Article 180: governors and deputies serve {governorTermLimit} terms; elections every {countyElectionCycleYears} years"
+#eval s!"Article 194: {countyAbsenceSittings} unexplained sittings vacate a county seat"
 
 end Kenya

@@ -1004,6 +1004,254 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art14",
+        "label": "Article 14(2)-(4)",
+        "start": "A person is a citizen by birth if on the day of the person",
+        "end": "is presumed to be a citizen by birth.",
+        "quotes": [
+            ("found_child", "less than eight years of age"),
+            ("presumed", "is presumed to be a citizen by birth"),
+        ],
+    },
+    {
+        "id": "art17",
+        "label": "Article 17",
+        "start": "If a person acquired citizenship by registration, the citizenship may be revoked",
+        "end": "older than eight years when found in Kenya.",
+        "quotes": [
+            ("revocation_window", "within five years after registration"),
+            ("sentence", "imprisonment for a term of three years or longer"),
+            ("penalty", "a penalty of at least seven years imprisonment"),
+            ("found_child", "older than eight years when found in Kenya"),
+        ],
+    },
+    {
+        "id": "art54",
+        "label": "Article 54(2)",
+        "start": "A person with any disability is entitled",
+        "end": "are persons with disabilities.",
+        "quotes": [
+            ("five_percent",
+             "at least five percent of the members of the public in elective and "
+             "appointive bodies"),
+        ],
+    },
+    {
+        "id": "art69",
+        "label": "Article 69(1)-(2)",
+        "start": "ensure sustainable exploitation, utilisation, management and conservation of the environment",
+        "end": "ecologically sustainable development and use of natural resources.",
+        "quotes": [
+            ("ten_percent", "at least ten per cent of the land area of Kenya"),
+        ],
+    },
+    {
+        "id": "art77",
+        "label": "Article 77(3)",
+        "start": "A full-time State officer shall not participate in any other gainful employment",
+        "end": "other than as contemplated in clause (3).",
+        "quotes": [
+            ("two_positions",
+             "shall not hold more than two concurrent remunerative positions"),
+        ],
+    },
+    {
+        "id": "art87",
+        "label": "Article 87(2)",
+        "start": "Parliament shall enact legislation to establish mechanisms for timely settling of electoral disputes",
+        "end": "advertisement in a newspaper with national circulation.",
+        "quotes": [
+            ("petition_days",
+             "within twenty-eight days after the declaration of the election results"),
+        ],
+    },
+    {
+        "id": "art110",
+        "label": "Article 110(5)",
+        "start": "When any Bill concerning county government has been passed by one House",
+        "end": "refer the Bill to the President for assent.",
+        "quotes": [
+            ("refer_days", "within seven days, refer the Bill to the President for assent"),
+        ],
+    },
+    {
+        "id": "art123",
+        "label": "Article 123(4)",
+        "start": "On election, all the members of the Senate who were registered as voters in a particular county",
+        "end": "supported by a majority of all the delegations.",
+        "quotes": [
+            ("senator_vote", "each senator has one vote"),
+            ("delegation_vote", "each county delegation shall have one vote"),
+            ("majority_of_delegations", "supported by a majority of all the delegations"),
+        ],
+    },
+    {
+        "id": "art127",
+        "label": "Article 127(2)",
+        "start": "There is established the Parliamentary Service Commission",
+        "end": "necessary for the well-being of the members and staff of Parliament",
+        "quotes": [
+            ("seven_members", "seven members appointed by Parliament"),
+            ("four_government", "four shall be nominated equally from both Houses"),
+            ("two_women", "at least two shall be women"),
+            ("three_opposition",
+             "three shall be nominated by the parties not forming the national government"),
+            ("one_man_one_woman", "one man and one woman appointed by Parliament"),
+        ],
+    },
+    {
+        "id": "art133",
+        "label": "Article 133",
+        "start": "On the petition of any person, the President may exercise a power of mercy",
+        "end": "the views of the victims of the offence",
+        "quotes": [
+            ("five_others",
+             "at least five other members as prescribed by an Act of Parliament"),
+        ],
+    },
+    {
+        "id": "art142",
+        "label": "Article 142(2)",
+        "start": "The President shall hold office for a term beginning on the date on which the President was sworn in",
+        "end": "as President for more than two terms.",
+        "quotes": [
+            ("two_terms", "shall not hold office as President for more than two terms"),
+        ],
+    },
+    {
+        "id": "art148",
+        "label": "Article 148(8)",
+        "start": "Each candidate in a presidential election shall nominate a person who is qualified for nomination for election as President",
+        "end": "as Deputy President for more than two terms.",
+        "quotes": [
+            ("two_terms",
+             "shall not hold office as Deputy President for more than two terms"),
+        ],
+    },
+    {
+        "id": "art157",
+        "label": "Article 157",
+        "start": "There is established the office of Director of Public Prosecutions",
+        "end": "authorities other than the Director of Public Prosecutions.",
+        "quotes": [
+            ("eight_years",
+             "shall hold office for a term of eight years and shall not be eligible "
+             "for re-appointment"),
+        ],
+    },
+    {
+        "id": "art165",
+        "label": "Article 165(4)",
+        "start": "There is established the High Court, which",
+        "end": "ensure the fair administration of justice.",
+        "quotes": [
+            ("three_judges", "being not less than three, assigned by the Chief Justice"),
+        ],
+    },
+    {
+        "id": "art180",
+        "label": "Article 180",
+        "start": "The county governor shall be directly elected by the voters registered in the county",
+        "end": "subject only to Article 182 (3) (b).",
+        "quotes": [
+            ("fifth_year", "the second Tuesday in August, in every fifth year"),
+            ("governor_two_terms", "as a county governor for more than two terms"),
+            ("deputy_two_terms", "as a deputy county governor for more than two terms"),
+        ],
+    },
+    {
+        "id": "art194",
+        "label": "Article 194(1)(b)",
+        "start": "The office of a member of a county assembly becomes vacant",
+        "end": "to have resigned from the party.",
+        "quotes": [
+            ("eight_sittings", "absent from eight sittings of the assembly"),
+        ],
+    },
+    {
+        "id": "art211",
+        "label": "Article 211(2)",
+        "start": "prescribe the terms on which the national government may borrow",
+        "end": "the progress made in the repayment of the loan.",
+        "quotes": [
+            ("seven_days",
+             "Within seven days after either House of Parliament so requests by "
+             "resolution"),
+        ],
+    },
+    {
+        "id": "art213",
+        "label": "Article 213(2)",
+        "start": "An Act of Parliament shall prescribe terms and conditions under which the national government may guarantee loans",
+        "end": "the guarantees that it gave during that year.",
+        "quotes": [
+            ("two_months", "Within two months after the end of each financial year"),
+        ],
+    },
+    {
+        "id": "art215",
+        "label": "Article 215(2)",
+        "start": "There is established the Commission on Revenue Allocation",
+        "end": "extensive professional experience in financial and economic matters.",
+        "quotes": [
+            ("assembly_two",
+             "two persons nominated by the political parties represented in the "
+             "National Assembly"),
+            ("senate_five",
+             "five persons nominated by the political parties represented in the "
+             "Senate"),
+        ],
+    },
+    {
+        "id": "art230",
+        "label": "Article 230(2)",
+        "start": "There is established the Salaries and Remuneration Commission",
+        "end": "transparency and fairness.",
+        "quotes": [
+            ("bodies", "one person each nominated by the following bodies"),
+            ("umbrella_unions", "an umbrella body representing trade unions"),
+            ("human_resources",
+             "one person who has experience in the management of human resources "
+             "in the public service"),
+        ],
+    },
+    {
+        "id": "art241",
+        "label": "Article 241",
+        "start": "There are established the Kenya Defence Forces",
+        "end": "supervision of the Kenya Defence Forces",
+        "quotes": [
+            ("three_commanders", "the three commanders of the defence forces"),
+        ],
+    },
+    {
+        "id": "art246",
+        "label": "Article 246(2)",
+        "start": "There is established the National Police Service Commission",
+        "end": "reflect the regional and ethnic diversity of the people of Kenya.",
+        "quotes": [
+            ("two_retired", "two retired senior police officers"),
+            ("three_integrity",
+             "three persons of integrity who have served the public with distinction"),
+            ("deputies",
+             "both Deputy Inspectors-General of the National Police Service"),
+        ],
+    },
+    {
+        "id": "art259",
+        "label": "Article 259(5)-(6)",
+        "start": "This Constitution shall be interpreted in a manner that",
+        "end": "except to the extent that this Constitution provides otherwise.",
+        "quotes": [
+            ("counting_days", "In calculating time between two events"),
+            ("first_day_excluded",
+             "the day on which the first event occurs shall be excluded"),
+            ("last_day_included",
+             "the day by which the last event may occur shall be included"),
+            ("six_days", "six days or less, Sundays and public holidays shall not count"),
+        ],
+    },
+    {
         "id": "first_schedule",
         "label": "First Schedule",
         "start": "FIRST SCHEDULE (Article 6 (1)) COUNTIES",
@@ -1047,6 +1295,8 @@ ARTICLES = [
             ("src_months", "within nine months after the effective date"),
             ("appointments", "finalised within one year"),
             ("ag_auditor", "no more than twelve months after the effective date"),
+            ("land_conversion", "a ninety-nine year lease at a peppercorn rent"),
+            ("land_read_down", "converted to a ninety-nine year lease"),
         ],
     },
 ]

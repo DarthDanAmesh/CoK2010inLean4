@@ -10,7 +10,10 @@ two months. Article 222: spending before the Appropriation Act is capped at
 half the estimates. Article 223: emergency spending needs approval within two
 months, or two weeks after the House next sits, and is capped at ten per cent.
 Article 225: a stopped transfer is capped at half a county's due funds, lasts
-sixty days, and must be approved within thirty. Articles 228 and 229: eight-year
+sixty days, and must be approved within thirty. Article 211: loan information
+within seven days; 213: guarantees reported within two months. Article 215: a
+nine-member Commission on Revenue Allocation. Article 230: a fourteen-member
+Salaries and Remuneration Commission. Articles 228 and 229: eight-year
 terms for the Controller and the Auditor-General, reports every four months,
 audits in six, debate in three. Article 233: a nine-member Public Service
 Commission with two five-year terms. `Kenya.Source` proves each figure stands in
@@ -165,8 +168,62 @@ theorem psc_max_service : pscTermYears * pscTermLimit = 10 := by decide
 theorem the_cooling_matches_the_term :
     pscCoolingYears = pscTermYears := by decide
 
+/-! ## Article 211(2): borrowing information -/
+
+/-- 211(2): seven days after either House asks by resolution. -/
+def loanInformationDays : Nat := 7
+
+theorem the_loan_clock_is_a_week : loanInformationDays = 7 := by decide
+
+/-! ## Article 213(2): loan guarantees -/
+
+/-- 213(2): a report within two months of the financial year. -/
+def guaranteeReportMonths : Nat := 2
+
+theorem the_guarantee_report_is_two_months : guaranteeReportMonths = 2 := by
+  decide
+
+/-! ## Article 215: the Commission on Revenue Allocation -/
+
+/-- 215(2)(b): two nominees of the Assembly parties. -/
+def craAssemblyNominees : Nat := 2
+
+/-- 215(2)(c): five nominees of the Senate parties. -/
+def craSenateNominees : Nat := 5
+
+/-- 215(2): the chairperson, the seven nominees, and the finance Principal
+Secretary. -/
+def craMembers : Nat := 1 + craAssemblyNominees + craSenateNominees + 1
+
+theorem the_commission_is_nine : craMembers = 9 := by decide
+
+theorem the_senate_nominates_more :
+    craAssemblyNominees < craSenateNominees := by decide
+
+/-! ## Article 230: the Salaries and Remuneration Commission -/
+
+/-- 230(2)(b): one person from each of seven bodies. -/
+def srcInstitutionalNominees : Nat := 7
+
+/-- 230(2)(c): three umbrella bodies. -/
+def srcUmbrellaNominees : Nat := 3
+
+/-- 230(2)(d): finance and the Attorney-General. -/
+def srcCabinetNominees : Nat := 2
+
+/-- 230(2): the chairperson, the nominees, and the human-resources member. -/
+def srcMembers : Nat := 1 + srcInstitutionalNominees + srcUmbrellaNominees
+  + srcCabinetNominees + 1
+
+theorem the_salaries_commission_is_fourteen : srcMembers = 14 := by decide
+
+theorem salaries_outnumber_revenue_allocation : craMembers < srcMembers := by
+  decide
+
 #eval s!"Article 217: referral within {referralDays} days, consider within {assemblyConsiderDays}, amend by {resolutionAmendmentVotes}"
 #eval s!"Article 225: stop at half the due funds, for {stopLifeDays} days, approved within {stopApprovalDays}"
 #eval s!"Article 233: Public Service Commission {pscMembers} members, {pscTermYears} years, eligible once more"
+#eval s!"Article 211: loan information within {loanInformationDays} days; guarantees reported within {guaranteeReportMonths} months"
+#eval s!"Article 215: Commission on Revenue Allocation {craMembers} members; Article 230: Salaries and Remuneration {srcMembers}"
 
 end Kenya

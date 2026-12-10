@@ -7,7 +7,8 @@ Article 168: a fourteen-day suspension, a seven-member tribunal in either of its
 two shapes, an appeal lodged within ten days, and the President acting on the
 later of the appeal deadline and the end of any appeal actually taken.
 Article 163: a seven-judge Supreme Court with a five-judge quorum. Article 164: a
-Court of Appeal of at least twelve. Article 166: fifteen years' experience for
+Court of Appeal of at least twelve. Article 165: a substantial question of law
+goes to an odd panel of at least three. Article 166: fifteen years' experience for
 the Supreme Court, ten for the Court of Appeal and the High Court. Article 167:
 retirement at seventy, election at sixty-five, a ten-year Chief Justiceship.
 Article 170: three Kadhis besides the Chief Kadhi. Article 171: fifteen-year
@@ -164,6 +165,15 @@ def kadhiFloor : Nat := 3
 
 theorem kadhi_floor : kadhiFloor = 3 := by decide
 
+/-! ## Article 165(4): a substantial question of law -/
+
+/-- 165(4)(b): an uneven panel of at least three judges. -/
+def highCourtPanelFloor : Nat := 3
+
+theorem the_panel_is_odd : highCourtPanelFloor % 2 = 1 := by decide
+
+theorem a_panel_beats_a_single_judge : 1 < highCourtPanelFloor := by decide
+
 /-! ## Article 171: the Judicial Service Commission -/
 
 /-- 171(2)(f): each elected advocate has fifteen years' experience. -/
@@ -184,5 +194,6 @@ theorem jsc_max_service : jscTermYears * jscTerms = 10 := by decide
 #eval s!"Article 168: act on the later of the deadline and any appeal, never before day {appealWindowDays}; suspended pay is one half"
 #eval s!"Article 163: Supreme Court {supremeCourtSize} judges, quorum {supremeQuorum}; Court of Appeal at least {appealJudgesFloor}"
 #eval s!"Article 167: retire at {retirementAge}, elect at {earlyRetirementAge}; Chief Justice at most {chiefJusticeTermYears} years"
+#eval s!"Article 165: a substantial question of law goes to {highCourtPanelFloor} or more judges, always an odd number"
 
 end Kenya
