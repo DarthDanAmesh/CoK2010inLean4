@@ -6,7 +6,7 @@ import Kenya.Election
 Nominating a President (137), replacing one who dies (139) or resigns (146),
 challenging an election (140), the swearing-in (141), the term limit (142), the
 Deputy President (148, 149), the Cabinet and its dismissal (152), mercy (133),
-and the DPP's term and suspension (157, 158).
+and the DPP's term, suspension and tribunal (157, 158).
 
 What is not modelled: 141's "first Tuesday" rule, which is calendar
 arithmetic; who the "majority of the counties" are; and the grounds courts
@@ -52,7 +52,9 @@ def deputyNominationDays : Nat := 14
 
 def deputyVoteDays : Nat := 60
 
-/-- Two and a half years, in months. -/
+/-- Two and a half years, in months. Article 149(2)(a) lets it decide the
+Deputy President's term, and 146(4) applies the same line to a President who
+succeeds. -/
 def halfTermMonths : Nat := 30
 
 /-- 149(2)(a): more than half a term left counts as a full term served. -/
@@ -101,6 +103,31 @@ theorem mover_below_trigger_below_vote :
 def dppSuspensionDays : Nat := 14
 
 def dppAdvocateYears : Nat := 15
+
+/-- 158(4)(a): four members who hold or have held office as a superior-court
+judge. -/
+def dppTribunalJudges : Nat := 4
+
+/-- 158(4)(b): one advocate of fifteen years' standing. -/
+def dppTribunalAdvocates : Nat := 1
+
+/-- 158(4)(c): two others with experience in public affairs. -/
+def dppTribunalOthers : Nat := 2
+
+/-- 158(4): the tribunal the President appoints. -/
+def dppTribunalSize : Nat :=
+  dppTribunalJudges + dppTribunalAdvocates + dppTribunalOthers
+
+/-- 158(6): a suspended Director keeps half of the remuneration. -/
+def dppSuspendedPay (pay : Nat) : Nat := pay / 2
+
+theorem the_dpp_tribunal_is_seven : dppTribunalSize = 7 := by decide
+
+theorem the_dpp_tribunal_cannot_split_evenly : dppTribunalSize % 2 = 1 := by
+  decide
+
+theorem the_dpps_pay_is_halved (pay : Nat) : 2 * dppSuspendedPay pay ≤ pay :=
+  Nat.mul_div_le pay 2
 
 /-- 157(5): a single eight-year term. -/
 def dppTermYears : Nat := 8

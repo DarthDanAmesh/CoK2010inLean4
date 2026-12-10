@@ -16,8 +16,9 @@ advocates and two five-year terms on the Commission. `Kenya.Source` proves each
 figure stands in the text; this file checks the arithmetic.
 
 What is not modelled: the grounds in 168(1) and the petition route in
-168(2)-(4), the three-year cooling-off period for tribunal members in
-168(5)(b), and how the Supreme Court handles an appeal. `suspendedPay` is
+168(2)-(4), and how the Supreme Court handles an appeal. The three-year
+cooling-off in 168(5)(b)(i) is recorded as a constant, not as a check on when a
+person last sat on the Commission. `suspendedPay` is
 integer division, so half of an odd shilling is floored rather than split.
 -/
 
@@ -48,6 +49,12 @@ theorem tribunal_cannot_split_evenly (yes no : Nat)
 def advocateStandingYears : Nat := 15
 
 theorem advocate_standing_years : advocateStandingYears = 15 := by decide
+
+/-- 168(5)(b)(i): a tribunal member has been off the Commission for three years. -/
+def tribunalCoolingYears : Nat := 3
+
+theorem the_tribunal_cools_for_three_years : tribunalCoolingYears = 3 := by
+  decide
 
 /-! ## The clocks and the pay -/
 
@@ -175,6 +182,43 @@ theorem the_panel_is_odd : highCourtPanelFloor % 2 = 1 := by decide
 theorem a_panel_beats_a_single_judge : 1 < highCourtPanelFloor := by decide
 
 /-! ## Article 171: the Judicial Service Commission -/
+
+/-- 171(2)(a): the Chief Justice chairs. -/
+def jscChiefJustice : Nat := 1
+
+/-- 171(2)(b): one Supreme Court judge. -/
+def jscSupremeJudge : Nat := 1
+
+/-- 171(2)(c): one Court of Appeal judge. -/
+def jscAppealJudge : Nat := 1
+
+/-- 171(2)(d): one High Court judge and one magistrate. -/
+def jscSuperiorAndMagistrate : Nat := 2
+
+/-- 171(2)(e): the Attorney-General. -/
+def jscAttorneyGeneral : Nat := 1
+
+/-- 171(2)(f): two advocates. -/
+def jscAdvocates : Nat := 2
+
+/-- 171(2)(g): one nominee of the Public Service Commission. -/
+def jscPublicServiceNominee : Nat := 1
+
+/-- 171(2)(h): one woman and one man from the public. -/
+def jscPublic : Nat := 2
+
+/-- The seats listed in 171(2), from the Chief Justice to the public pair. -/
+def jscMembers : Nat :=
+  jscChiefJustice + jscSupremeJudge + jscAppealJudge + jscSuperiorAndMagistrate
+    + jscAttorneyGeneral + jscAdvocates + jscPublicServiceNominee + jscPublic
+
+theorem the_commission_is_eleven : jscMembers = 11 := by decide
+
+theorem the_advocates_are_two : jscAdvocates = 2 := by decide
+
+/-- The High Court and the public each send a pair. -/
+theorem two_pairs_on_the_commission :
+    jscSuperiorAndMagistrate = 2 ∧ jscPublic = 2 := by decide
 
 /-- 171(2)(f): each elected advocate has fifteen years' experience. -/
 def jscAdvocateExperienceYears : Nat := 15

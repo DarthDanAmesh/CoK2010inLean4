@@ -27,11 +27,10 @@ it is not used here.
 | 138(5)-(10) | runoff in 30 days, top two unless tied; new election in 60; result in 7 | `Contests`, `RunoffWinner`, `RunoffDeadline`, `CancellationDeadline` |
 | 144(1)-(10) | quarter moves, majority supports, five-member tribunal, 14+7 days | `incapacity_mover` = 88, `incapacitySupport` = 175, `tribunalSize` = 5 |
 | 145(1)-(7) | third moves, two-thirds support, eleven-member committee, 10 days | `impeachment_mover` = 117, `committeeSize` = 11, `senate_uphold` = 45 |
-| 168(5)-(9) | 14-day suspension, a seven-member tribunal either way, 10-day appeal, later-of | `chiefJusticeTribunal` = 7, `actDay`, `suspendedPay` |
+| 168(5)-(9) | 14-day suspension, a seven-member tribunal either way, three years off the JSC, 10-day appeal, later-of | `chiefJusticeTribunal` = 7, `tribunalCoolingYears` = 3, `actDay`, `suspendedPay` |
 | 177(1)(b), (4) | special seats to reach two-thirds; five-year term | `specialSeats`, `special_seats_are_least`, `special_seats_restore_balance` |
 | 197(1) | the same two-thirds rule for county assemblies and committees | `Balanced 30 20`, `¬ Balanced 30 21` |
-| 203(2) | counties receive not less than 15% | `countyShareFloor` |
-| 204(1) | one half per cent to the Equalisation Fund | `equalisationFloor` |
+| 203(2), 204 | counties receive not less than 15%; one half per cent to a fund that lapses after twenty years | `countyShareFloor`, `equalisationFloor`, `equalisationLapseYears` = 20 |
 | 261(1) | required laws within the Fifth Schedule's periods | `schedule`, `count` = 49 |
 | 261(2), (3) | one extension, of at most a year, once, on two-thirds | `Clock`, `extend_gives_a_year` |
 | 261(8), (9) | a new Parliament runs the periods again | `Clock.restart`, `restart_rearms` |
@@ -39,7 +38,7 @@ it is not used here.
 | 263 | in force on promulgation or 14 days after the Gazette | `effectiveDate` |
 | 15 | citizenship by marriage or residence: seven years | `marriageYears`, `monthsFor` = 84 |
 | 14, 17 | a found child under eight; revocation in five years, three-year sentence, seven-year penalty | `FoundChild`, `treason_outlasts_the_window` |
-| 49, 54, 58 | court within 24 hours; five per cent disability aim; emergency for 14 days | `appearanceDeadline`, `disabilityFloor`, `laterExtensionVotes` = 262 |
+| 49, 54, 58 | court within 24 hours; six months bars remand; five per cent disability aim; emergency for 14 days | `appearanceDeadline`, `RemandBar`, `disabilityFloor`, `laterExtensionVotes` = 262 |
 | 65, 69 | non-citizen leases capped at 99 years; tree cover at ten per cent | `grantedLease`, `treeCoverFloor` |
 | 77(3) | at most two concurrent remunerative positions | `concurrentPositions` = 2 |
 | 83, 85, 88 | voter bars, independent candidates, Commission cooling | `voterBarYears`, `independentQuietMonths`, `commissionCoolingYears` |
@@ -47,9 +46,9 @@ it is not used here.
 | 106, 111, 112, 113 | Speaker removal, special Bills, referral and mediation clocks | `speakerRemovalVotes` = 233, `mediationDays` = 30 |
 | 87, 110, 123, 127 | petitions in 28 days, county Bills in 7, one vote per delegation, a ten-member commission | `electionPetitionDays` = 28, `the_commission_is_ten` |
 | 122, 126 | majority of members present; first sitting within 30 days | `majorityThreshold`, `firstSittingDays` = 30 |
-| 133, 142, 148, 157 | mercy committee of seven; two presidential terms; one eight-year DPP term | `mercyCommitteeMin` = 7, `presidentialTermLimit`, `dppTermYears` = 8 |
+| 133, 142, 148, 157, 158 | mercy committee of seven; two presidential terms; one eight-year DPP term, a seven-member removal tribunal | `mercyCommitteeMin` = 7, `presidentialTermLimit`, `dppTermYears` = 8, `dppTribunalSize` = 7 |
 | 137, 139–141, 146, 149, 152, 158 | nomination and succession, petitions, Cabinet, DPP | `nominatingVoters` = 2000, `hearingDays` = 14, `dismissalVotes` = 175 |
-| 163, 164, 165, 166, 167, 170, 171 | the courts and the Judicial Service Commission | `supremeCourtSize` = 7, `highCourtPanelFloor` = 3, `retirementAge` = 70 |
+| 163, 164, 165, 166, 167, 170, 171 | the courts, their panels and the eleven-seat Judicial Service Commission | `supremeCourtSize` = 7, `highCourtPanelFloor` = 3, `jscMembers` = 11 |
 | 175, 179, 180, 182, 188, 192, 193, 194 | gender rule in counties, committee size, terms, suspension | `executiveCeiling`, `governorTermLimit`, `countyAbsenceSittings` = 8 |
 | 211, 213, 215, 217, 218, 221–223, 225, 228, 229, 230, 233 | allocation resolution, revenue bills, stopped transfers, finance officers | `resolutionAmendmentVotes` = 233, `craMembers` = 9, `srcMembers` = 14 |
 | 241, 245, 246, 250, 251 | the Defence Council, the Inspector-General, the police commission | `defenceCommanders` = 3, `igTermYears` = 4, `npscMembers` = 9 |
@@ -143,7 +142,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-278 such theorems for the articles and 49 for the Fifth Schedule's rows: 327 in
+289 such theorems for the articles and 49 for the Fifth Schedule's rows: 338 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -180,7 +179,8 @@ verbatim.
   `Classical.choice`. The `omega` proofs use `propext` and `Quot.sound`, and
   some also `Classical.choice` (`cap_iff`, `ceilDiv_is_least`, the two mover
   lemmas, `special_seats_are_least`, `special_seats_restore_balance`,
-  `thirty_per_cent_is_within_forty`).
+  `thirty_per_cent_is_within_forty`), and `the_dpps_pay_is_halved` reaches
+  `propext` through `Nat.mul_div_le`.
   No Mathlib, no `sorry`.
 - The schedule's months are the extractor's reading of the printed period
   ("Five years" becomes 60). The kernel checks the words, not the multiplication.
@@ -263,8 +263,22 @@ verbatim.
   calendar dates.
 - Sixth Schedule ¶8 fixes the converted lease at 99 years but leaves the
   peppercorn rent unquantified; only the term is modelled.
-- Article 100 is the one quantity-bearing article left unmodelled: it refers
-  forward to an Act of Parliament for the promote-and-represent duty.
+- Article 49(2)'s six months resolves "imprisonment for not more than six
+  months"; `RemandBar` reads only the sentence length, so a fine-only offence is
+  outside it.
+- Article 158(4)'s tribunal adds to seven — four judges, one advocate, two
+  others — and 158(6) halves the Director's pay; the model does not track the
+  President's choice of members or the inquiry in 158(5).
+- Article 168(5)(b)(i)'s three years is recorded as a constant, not as a check
+  on when the tribunal member last sat on the Commission.
+- Article 171's eleven is the sum of the seats enumerated in 171(2); the article
+  never prints the word "eleven".
+- Article 204(6)'s twenty years is the fund's statutory life; the model does not
+  decide when the effective date falls.
+- Article 146(4) applies 149(2)(a)'s two-and-a-half-year line to a President who
+  succeeds; both use the same `DeemedFullTerm`.
+- Article 100 states no figure and is left unmodelled: it refers forward to an
+  Act of Parliament for the promote-and-represent duty.
 - The PDF's table of contents prints Article 154 as "153", so 154 is absent from
   the TOC even though the article is in the body. The chapter map comes from the
   TOC (263 rows); the misprint is recorded, not corrected in the PDF.
@@ -295,9 +309,9 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             327 quotation theorems
+                             338 quotation theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
-                             29 theorems
+                             31 theorems
   Kenya/Amendment.lean       Articles 255-257: referendum, parliamentary and
                              popular amendment, 13 theorems
   Kenya/Boundaries.lean      Article 89: 290 seats, review gaps, margins, quota,
@@ -317,13 +331,13 @@ constitution/
   Kenya/Ethics.lean          Article 77: concurrent remunerative positions,
                              2 theorems
   Kenya/Executive.lean       Articles 133-158: succession, Cabinet, mercy, DPP,
-                             16 theorems
+                             19 theorems
   Kenya/Finance.lean         Articles 211-233: allocations, revenue bills, stops,
                              finance officers, commissions, 24 theorems
   Kenya/Interpretation.lean  Articles 259 and 260: day counting, ages and the
                              financial year, 9 theorems
   Kenya/Judiciary.lean       Articles 163-171: the courts, judge removal and the
-                             JSC, 28 theorems
+                             JSC, 32 theorems
   Kenya/Land.lean            Articles 65 and 69: the 99-year lease and tree
                              cover, 5 theorems
   Kenya/Removal.lean         Articles 144-145: thresholds, tribunal, clocks,
@@ -331,7 +345,7 @@ constitution/
   Kenya/Representation.lean  Articles 83-127: candidacy, majorities, clocks,
                              19 theorems
   Kenya/Rights.lean          Articles 49, 54 and 58: appearance, disability and
-                             emergency, 11 theorems
+                             emergency, 13 theorems
   Kenya/Schedule.lean        Fifth Schedule counts and the 261 clock,
                              21 theorems
   Kenya/Transition.lean      Sixth Schedule: the transitional clocks and the

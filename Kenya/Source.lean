@@ -94,11 +94,13 @@ theorem art203_fifteen_per_cent :
 theorem art203_audited_accounts :
     art203.has 238 (law!"the most recent audited accounts of revenue received, as approved by the National Assembly").fold = true := by decide
 
-/-- Article 204(1): 223 folded characters. -/
-def art204 : Text := law!"thereisestablishedanequalisationfundintowhichshallbepaidonehalfpercentofalltherevenuecollectedbythenationalgovernmenteachyearcalculatedonthebasisofthemostrecentauditedaccountsofrevenuereceivedasapprovedbythenationalassembly"
+/-- Article 204: 1118 folded characters. -/
+def art204 : Text := law!"thereisestablishedanequalisationfundintowhichshallbepaidonehalfpercentofalltherevenuecollectedbythenationalgovernmenteachyearcalculatedonthebasisofthemostrecentauditedaccountsofrevenuereceivedasapprovedbythenationalassembly(2)thenationalgovernmentshallusetheequalisationfundonlytoprovidebasicservicesincludingwaterroadshealthfacilitiesandelectricitytomarginalisedareastotheextentnecessarytobringthequalityofthoseservicesinthoseareastothelevelgenerallyenjoyedbytherestofthenationsofaraspossible(3)thenationalgovernmentmayusetheequalisationfund(a)onlytotheextentthattheexpenditureofthosefundshasbeenapprovedinanappropriationbillenactedbyparliamentand(b)eitherdirectlyorindirectlythroughconditionalgrantstocountiesinwhichmarginalisedcommunitiesexist(4)thecommissiononrevenueallocationshallbeconsultedanditsrecommendationsconsideredbeforeparliamentpassesanybillappropriatingmoneyoutoftheequalisationfund(5)anyunexpendedmoneyintheequalisationfundattheendofaparticularfinancialyearshallremaininthatfundforuseinaccordancewithclauses(2)and(3)duringanysubsequentfinancialyear(6)thisarticlelapsestwentyyearsaftertheeffectivedate"
 
 theorem art204_half_per_cent :
     art204.has 56 (law!"one half per cent of all the revenue collected by the national government").fold = true := by decide
+theorem art204_lapse :
+    art204.has 1080 (law!"lapses twenty years after the effective date").fold = true := by decide
 
 /-- Article 101(4)-(5): 481 folded characters. -/
 def art101 : Text := law!"wheneveravacancyoccursintheofficeofamemberofthenationalassemblyelectedunderarticle97(1)(a)or(b)orofthesenateelectedunderarticle98(1)(a)(a)therespectivespeakershallwithintwentyonedaysaftertheoccurrenceofthevacancygivenoticeinwritingofthevacancytotheindependentelectoralandboundariescommissionand(b)abyelectionshallbeheldwithinninetydaysoftheoccurrenceofthevacancysubjecttoclause(5)(5)avacancyreferredtoinclause(4)shallnotbefilledwithinthethreemonthsimmediatelybeforeageneralelection"
@@ -217,6 +219,8 @@ theorem art168_others :
     art168.has 1097 (law!"two other persons with experience in public affairs").fold = true := by decide
 theorem art168_other_tribunal :
     art168.has 1218 (law!"a chairperson and three other members").fold = true := by decide
+theorem art168_tribunal_cooling :
+    art168.has 1367 (law!"have not been members of the Judicial Service Commission at any time within the immediately preceding three years").fold = true := by decide
 theorem art168_half_pay :
     art168.has 1654 (law!"shall be adjusted to one half").fold = true := by decide
 theorem art168_appeal :
@@ -479,8 +483,16 @@ def art158 : Text := law!"thedirectorofpublicprosecutionsmayberemovedfromofficeo
 
 theorem art158_suspension :
     art158.has 656 (law!"within fourteen days, suspend the Director of Public Prosecutions").fold = true := by decide
+theorem art158_judges :
+    art158.has 872 (law!"four members from among persons who hold or have held office as a judge of a superior court").fold = true := by decide
 theorem art158_advocate :
     art158.has 998 (law!"at least fifteen years' standing").fold = true := by decide
+theorem art158_tribunal_advocate :
+    art158.has 985 (law!"one advocate of at least fifteen years").fold = true := by decide
+theorem art158_others :
+    art158.has 1108 (law!"two other persons with experience in public affairs").fold = true := by decide
+theorem art158_half_pay :
+    art158.has 1387 (law!"shall be entitled to half of their remuneration").fold = true := by decide
 
 /-- Article 163(1)-(2): 1388 folded characters. -/
 def art163 : Text := law!"thereisestablishedthesupremecourtwhichshallconsistsof(a)thechiefjusticewhoshallbethepresidentofthecourt(b)thedeputychiefjusticewhoshall(i)deputiseforthechiefjusticeand(ii)bethevicepresidentofthecourtand(c)fiveotherjudges(2)thesupremecourtshallbeproperlyconstitutedforthepurposesofitsproceedingsifitiscomposedoffivejudges(3)thesupremecourtshallhave(a)exclusiveoriginaljurisdictiontohearanddeterminedisputesrelatingtotheelectionstotheofficeofpresidentarisingunderarticle140and(b)subjecttoclause(4)and(5)appellatejurisdictiontohearanddetermineappealsfrom(i)thecourtofappealand(ii)anyothercourtortribunalasprescribedbynationallegislation(4)appealsshallliefromthecourtofappealtothesupremecourt(a)asofrightinanycaseinvolvingtheinterpretationorapplicationofthisconstitutionand(b)inanyothercaseinwhichthesupremecourtorthecourtofappealcertifiesthatamatterofgeneralpublicimportanceisinvolvedsubjecttoclause(5)(5)acertificationbythecourtofappealunderclause(4)(b)maybereviewedbythesupremecourtandeitheraffirmedvariedoroverturned(6)thesupremecourtmaygiveanadvisoryopinionattherequestofthenationalgovernmentanystateorganoranycountygovernmentwithrespecttoanymatterconcerningcountygovernment(7)allcourtsotherthanthesupremecourtareboundbythedecisionsofthesupremecourt(8)thesupremecourtshallmakerulesfortheexerciseofitsjurisdiction(9)anactofparliamentmaymakefurtherprovisionfortheoperationofthesupremecourt"
@@ -525,6 +537,16 @@ def art171 : Text := law!"thereisestablishedthejudicialservicecommission(2)theco
 
 theorem art171_advocate_experience :
     art171.has 431 (law!"at least fifteen years' experience").fold = true := by decide
+theorem art171_supreme_judge :
+    art171.has 136 (law!"one Supreme Court judge elected by the judges of the Supreme Court").fold = true := by decide
+theorem art171_appeal_judge :
+    art171.has 194 (law!"one Court of Appeal judge elected by the judges of the Court of Appeal").fold = true := by decide
+theorem art171_high_court_and_magistrate :
+    art171.has 254 (law!"one High Court judge and one magistrate").fold = true := by decide
+theorem art171_advocates :
+    art171.has 387 (law!"two advocates, one a woman and one a man").fold = true := by decide
+theorem art171_public :
+    art171.has 602 (law!"one woman and one man to represent the public").fold = true := by decide
 theorem art171_term :
     art171.has 900 (law!"a term of five years and shall be eligible to be nominated for one further term of five years").fold = true := by decide
 

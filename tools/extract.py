@@ -146,12 +146,13 @@ ARTICLES = [
     },
     {
         "id": "art204",
-        "label": "Article 204(1)",
+        "label": "Article 204",
         "start": "There is established an Equalisation Fund",
-        "end": "as approved by the National Assembly.",
+        "end": "This Article lapses twenty years after the effective date",
         "quotes": [
             ("half_per_cent",
              "one half per cent of all the revenue collected by the national government"),
+            ("lapse", "lapses twenty years after the effective date"),
         ],
     },
     {
@@ -328,6 +329,9 @@ ARTICLES = [
              "two other persons with experience in public affairs"),
             ("other_tribunal",
              "a chairperson and three other members"),
+            ("tribunal_cooling",
+             "have not been members of the Judicial Service Commission at any time "
+             "within the immediately preceding three years"),
             ("half_pay",
              "shall be adjusted to one half"),
             ("appeal",
@@ -689,7 +693,13 @@ ARTICLES = [
         "quotes": [
             ("suspension",
              "within fourteen days, suspend the Director of Public Prosecutions"),
+            ("judges",
+             "four members from among persons who hold or have held office as a "
+             "judge of a superior court"),
             ("advocate", "at least fifteen years' standing"),
+            ("tribunal_advocate", "one advocate of at least fifteen years"),
+            ("others", "two other persons with experience in public affairs"),
+            ("half_pay", "shall be entitled to half of their remuneration"),
         ],
     },
     {
@@ -748,6 +758,13 @@ ARTICLES = [
         "end": "one further term of five years.",
         "quotes": [
             ("advocate_experience", "at least fifteen years' experience"),
+            ("supreme_judge",
+             "one Supreme Court judge elected by the judges of the Supreme Court"),
+            ("appeal_judge",
+             "one Court of Appeal judge elected by the judges of the Court of Appeal"),
+            ("high_court_and_magistrate", "one High Court judge and one magistrate"),
+            ("advocates", "two advocates, one a woman and one a man"),
+            ("public", "one woman and one man to represent the public"),
             ("term",
              "a term of five years and shall be eligible to be nominated for one further term of five years"),
         ],

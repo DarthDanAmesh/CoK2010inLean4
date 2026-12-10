@@ -231,6 +231,15 @@ theorem equalisation_at_least_half_pc (r : Nat) :
   unfold equalisationFloor
   exact ceilDiv_spec r 200 (by decide)
 
+/-- 204(6): the fund lapses twenty years after the effective date. -/
+def equalisationLapseYears : Nat := 20
+
+theorem the_equalisation_fund_lapses_after_twenty_years :
+    equalisationLapseYears = 20 := by decide
+
+theorem the_lapse_is_four_five_year_periods :
+    equalisationLapseYears = 4 * 5 := by decide
+
 /-! ## A report a person can read -/
 
 #eval s!"National Assembly: {na.members} members, one gender at most {cap na.members}, at least {na.members - cap na.members}"

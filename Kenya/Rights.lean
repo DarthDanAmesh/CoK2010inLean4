@@ -48,6 +48,17 @@ theorem out_of_hours_rounds_up :
 sentence; six months is the line. -/
 def remandMonths : Nat := 6
 
+/-- 49(2): an offence with a sentence of six months or less cannot ground a
+remand. -/
+def RemandBar (sentenceMonths : Nat) : Prop := sentenceMonths ≤ remandMonths
+
+instance (n : Nat) : Decidable (RemandBar n) :=
+  inferInstanceAs (Decidable (n ≤ remandMonths))
+
+theorem a_six_month_offence_bars_remand : RemandBar 6 := by decide
+
+theorem a_seven_month_offence_allows_remand : ¬ RemandBar 7 := by decide
+
 /-! ## Article 54(2): the five per cent aim -/
 
 /-- 54(2): the share of elective and appointive bodies aimed at. -/
