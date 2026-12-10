@@ -850,6 +850,375 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art19",
+        "label": "Article 19",
+        "start": "The Bill of Rights is an integral part of Kenya",
+        "end": "subject only to the limitations contemplated in this Constitution.",
+        "quotes": [
+            ("not_granted",
+             "belong to each individual and are not granted by the State"),
+            ("other_rights",
+             "do not exclude other rights and fundamental freedoms not in the "
+             "Bill of Rights"),
+            ("limited", "subject only to the limitations contemplated in this "
+                        "Constitution"),
+        ],
+    },
+    {
+        "id": "art20",
+        "label": "Article 20",
+        "start": "The Bill of Rights applies to all law and binds all State organs",
+        "end": "solely on the basis that it would have reached a different "
+               "conclusion.",
+        "quotes": [
+            ("develop", "develop the law to the extent that it does not give "
+                        "effect to a right"),
+            ("favours", "adopt the interpretation that most favours the "
+                        "enforcement of a right"),
+            ("resources_claim",
+             "it is the responsibility of the State to show that the resources "
+             "are not available"),
+            ("no_interference",
+             "may not interfere with a decision by a State organ concerning "
+             "the allocation of available resources"),
+        ],
+    },
+    {
+        "id": "art21",
+        "label": "Article 21",
+        "start": "It is a fundamental duty of the State and every State organ",
+        "end": "in respect of human rights and fundamental freedoms.",
+        "quotes": [
+            ("five_duties",
+             "to observe, respect, protect, promote and fulfil the rights and "
+             "fundamental freedoms"),
+            ("progressive",
+             "progressive realisation of the rights guaranteed under Article 43"),
+            ("vulnerable",
+             "the duty to address the needs of vulnerable groups within society"),
+            ("international",
+             "enact and implement legislation to fulfil its international "
+             "obligations"),
+        ],
+    },
+    {
+        "id": "art23",
+        "label": "Article 23",
+        "start": "The High Court has jurisdiction, in accordance with Article 165, "
+                 "to hear",
+        "end": "an order of judicial review.",
+        "quotes": [
+            ("jurisdiction",
+             "to hear and determine applications for redress of a denial, "
+             "violation or infringement"),
+            ("invalidity",
+             "a declaration of invalidity of any law that denies, violates, "
+             "infringes, or threatens a right"),
+            ("compensation", "an order for compensation"),
+            ("review", "an order of judicial review"),
+        ],
+    },
+    {
+        "id": "art26",
+        "label": "Article 26",
+        "start": "Every person has the right to life",
+        "end": "or if permitted by any other written law.",
+        "quotes": [
+            ("life", "Every person has the right to life"),
+            ("conception", "The life of a person begins at conception"),
+            ("intentional",
+             "A person shall not be deprived of life intentionally"),
+            ("abortion",
+             "there is need for emergency treatment, or the life or health of "
+             "the mother is in danger"),
+        ],
+    },
+    {
+        "id": "art28",
+        "label": "Article 28",
+        "start": "Every person has inherent dignity",
+        "end": "the right to have that dignity respected and protected.",
+        "quotes": [
+            ("inherent", "Every person has inherent dignity"),
+            ("respected",
+             "the right to have that dignity respected and protected"),
+        ],
+    },
+    {
+        "id": "art30",
+        "label": "Article 30",
+        "start": "A person shall not be held in slavery or servitude",
+        "end": "A person shall not be required to perform forced labour.",
+        "quotes": [
+            ("slavery", "A person shall not be held in slavery or servitude"),
+            ("forced_labour",
+             "A person shall not be required to perform forced labour"),
+        ],
+    },
+    {
+        "id": "art32",
+        "label": "Article 32",
+        "start": "Every person has the right to freedom of conscience",
+        "end": "contrary to the person’s belief or religion.",
+        "quotes": [
+            ("conscience",
+             "freedom of conscience, religion, thought, belief and opinion"),
+            ("manifest", "through worship, practice, teaching or observance"),
+            ("no_denial",
+             "A person may not be denied access to any institution, employment "
+             "or facility"),
+            ("no_compulsion",
+             "shall not be compelled to act, or engage in any act, that is "
+             "contrary to the person's belief or religion"),
+        ],
+    },
+    {
+        "id": "art34",
+        "label": "Article 34",
+        "start": "Freedom and independence of electronic, print and all other "
+                 "types of media",
+        "end": "compliance with those standards.",
+        "quotes": [
+            ("not_absolute",
+             "does not extend to any expression specified in Article 33 (2)"),
+            ("no_penalty",
+             "penalise any person for any opinion or view or the content of any "
+             "broadcast"),
+            ("editorial",
+             "be free to determine independently the editorial content of their "
+             "broadcasts"),
+            ("divergent",
+             "afford fair opportunity for the presentation of divergent views"),
+        ],
+    },
+    {
+        "id": "art35",
+        "label": "Article 35",
+        "start": "Every citizen has the right of access to",
+        "end": "important information affecting the nation.",
+        "quotes": [
+            ("state_information", "information held by the State"),
+            ("other_information",
+             "information held by another person and required for the exercise "
+             "or protection of any right"),
+            ("correction",
+             "the right to the correction or deletion of untrue or misleading "
+             "information"),
+            ("publish",
+             "publish and publicise any important information affecting the "
+             "nation"),
+        ],
+    },
+    {
+        "id": "art36",
+        "label": "Article 36",
+        "start": "Every person has the right to freedom of association",
+        "end": "before a registration is cancelled.",
+        "quotes": [
+            ("form_join",
+             "the right to form, join or participate in the activities of an "
+             "association of any kind"),
+            ("not_compelled",
+             "A person shall not be compelled to join an association of any kind"),
+            ("withheld",
+             "registration may not be withheld or withdrawn unreasonably"),
+            ("fair_hearing",
+             "a right to have a fair hearing before a registration is cancelled"),
+        ],
+    },
+    {
+        "id": "art37",
+        "label": "Article 37",
+        "start": "Every person has the right, peaceably and unarmed, to assemble",
+        "end": "to present petitions to public authorities.",
+        "quotes": [
+            ("assemble",
+             "peaceably and unarmed, to assemble, to demonstrate, to picket"),
+            ("petitions", "to present petitions to public authorities"),
+        ],
+    },
+    {
+        "id": "art39",
+        "label": "Article 39",
+        "start": "Every person has the right to freedom of movement",
+        "end": "reside anywhere in Kenya.",
+        "quotes": [
+            ("movement", "the right to freedom of movement"),
+            ("leave", "the right to leave Kenya"),
+            ("enter", "the right to enter, remain in and reside anywhere in Kenya"),
+        ],
+    },
+    {
+        "id": "art40",
+        "label": "Article 40",
+        "start": "Subject to Article 65, every person has the right",
+        "end": "found to have been unlawfully acquired.",
+        "quotes": [
+            ("acquire", "to acquire and own property"),
+            ("arbitrary_deprivation",
+             "to arbitrarily deprive a person of property of any description"),
+            ("just_compensation",
+             "requires prompt payment in full, of just compensation to the person"),
+            ("access_to_court", "a right of access to a court of law"),
+            ("intellectual",
+             "support, promote and protect the intellectual property rights of "
+             "the people of Kenya"),
+            ("unlawful",
+             "do not extend to any property that has been found to have been "
+             "unlawfully acquired"),
+        ],
+    },
+    {
+        "id": "art41",
+        "label": "Article 41",
+        "start": "Every person has the right to fair labour practices",
+        "end": "the right to engage in collective bargaining.",
+        "quotes": [
+            ("remuneration", "to fair remuneration"),
+            ("working_conditions", "reasonable working conditions"),
+            ("strike", "to go on strike"),
+            ("employers_organisation",
+             "to form and join an employers organisation"),
+            ("administration",
+             "to determine its own administration, programmes and activities"),
+            ("collective_bargaining",
+             "the right to engage in collective bargaining"),
+        ],
+    },
+    {
+        "id": "art44",
+        "label": "Article 44",
+        "start": "Every person has the right to use the language",
+        "end": "perform, observe or undergo any cultural practice or rite.",
+        "quotes": [
+            ("cultural_life",
+             "to use the language, and to participate in the cultural life, of "
+             "the person's choice"),
+            ("enjoy_culture",
+             "to enjoy the person's culture and use the person's language"),
+            ("associations",
+             "to form, join and maintain cultural and linguistic associations"),
+            ("no_compulsion",
+             "A person shall not compel another person to perform, observe or "
+             "undergo any cultural practice or rite"),
+        ],
+    },
+    {
+        "id": "art45",
+        "label": "Article 45",
+        "start": "The family is the natural and fundamental unit of society",
+        "end": "are consistent with this Constitution.",
+        "quotes": [
+            ("recognition",
+             "shall enjoy the recognition and protection of the State"),
+            ("marry",
+             "the right to marry a person of the opposite sex, based on the "
+             "free consent of the parties"),
+            ("equal_rights",
+             "entitled to equal rights at the time of the marriage, during the "
+             "marriage and at the dissolution of the marriage"),
+            ("tradition",
+             "marriages concluded under any tradition, or system of religious, "
+             "personal or family law"),
+        ],
+    },
+    {
+        "id": "art48",
+        "label": "Article 48",
+        "start": "The State shall ensure access to justice for all persons",
+        "end": "shall not impede access to justice.",
+        "quotes": [
+            ("access", "The State shall ensure access to justice for all persons"),
+            ("reasonable_fee",
+             "if any fee is required, it shall be reasonable and shall not "
+             "impede access to justice"),
+        ],
+    },
+    {
+        "id": "art52",
+        "label": "Article 52",
+        "start": "This Part elaborates certain rights to ensure greater certainty",
+        "end": "shall not be construed as limiting or qualifying any right.",
+        "quotes": [
+            ("elaborates",
+             "This Part elaborates certain rights to ensure greater certainty"),
+            ("not_limiting",
+             "shall not be construed as limiting or qualifying any right"),
+        ],
+    },
+    {
+        "id": "art55",
+        "label": "Article 55",
+        "start": "The State shall take measures, including affirmative action "
+                 "programmes, to ensure that the youth",
+        "end": "harmful cultural practices and exploitation.",
+        "quotes": [
+            ("affirmative_action", "including affirmative action programmes"),
+            ("education", "access relevant education and training"),
+            ("employment", "access employment"),
+            ("protected",
+             "are protected from harmful cultural practices and exploitation"),
+        ],
+    },
+    {
+        "id": "art56",
+        "label": "Article 56",
+        "start": "The State shall put in place affirmative action programmes "
+                 "designed",
+        "end": "water, health services and infrastructure.",
+        "quotes": [
+            ("representation",
+             "participate and are represented in governance and other spheres "
+             "of life"),
+            ("opportunities",
+             "provided special opportunities in educational and economic fields"),
+            ("culture", "develop their cultural values, languages and practices"),
+            ("services",
+             "have reasonable access to water, health services and infrastructure"),
+        ],
+    },
+    {
+        "id": "art57",
+        "label": "Article 57",
+        "start": "The State shall take measures to ensure the rights of older "
+                 "persons",
+        "end": "reasonable care and assistance from their family and the State.",
+        "quotes": [
+            ("participation", "to fully participate in the affairs of society"),
+            ("development", "to pursue their personal development"),
+            ("dignity", "to live in dignity and respect and be free from abuse"),
+            ("care",
+             "to receive reasonable care and assistance from their family and "
+             "the State"),
+        ],
+    },
+    {
+        "id": "art59",
+        "label": "Article 59",
+        "start": "There is established the Kenya National Human Rights and "
+                 "Equality Commission",
+        "end": "the status and powers of a commission under that Chapter.",
+        "quotes": [
+            ("promote",
+             "to promote respect for human rights and develop a culture of "
+             "human rights"),
+            ("gender", "to promote gender equality and equity generally"),
+            ("monitor",
+             "to monitor, investigate and report on the observance of human "
+             "rights"),
+            ("complaints",
+             "to receive and investigate complaints about alleged abuses of "
+             "human rights"),
+            ("complain", "Every person has the right to complain to the Commission"),
+            ("two_or_more",
+             "may restructure the Commission into two or more separate "
+             "commissions"),
+            ("assign",
+             "assign each function of the Commission specified in this Article "
+             "to one or the other"),
+        ],
+    },
+    {
         "id": "art62",
         "label": "Article 62",
         "start": "land which at the effective date was unalienated government land",

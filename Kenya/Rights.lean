@@ -1,7 +1,7 @@
 import Kenya.Constitution
 
 /-!
-# Articles 22, 24, 25, 29, 31, 33, 38, 42, 43, 46, 47, 49, 50, 51, 53, 54, 58 and 70: enforcement, limitation, the protected core, privacy, expression, political and consumer rights, the environment, economic rights, arrest, trial and detention, children, disability and emergency
+# Articles 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59 and 70: the Bill of Rights from its status to its commission, with enforcement, limitation and the environment
 
 22 gives five routes to standing and five criteria the Chief Justice's rules
 must meet, one of which is that commencing proceedings costs nothing. 25 lists
@@ -26,12 +26,34 @@ two conditions on detention. 54(2) aims at
 five per cent of elective and appointive bodies. 58 states the emergency clocks
 and the two votes that extend one.
 
+The rest of the chapter is covered for its enumerations. 19(3) gives the Bill of
+Rights three properties; 20(3), 20(4) and 20(5) give a court two duties of
+application, two objects of interpretation and three principles for a resources
+claim. 34(2)-(5) give the media two State prohibitions, two licensing
+conditions, three duties of State-owned media and three duties of the body
+legislation must establish. 35(1) names two objects of access, 36(3) two
+registration safeguards and 40(1), 40(3) and 40(3)(b) two dimensions of the
+property right, two bases of deprivation and two compensation requirements;
+40(6) denies protection to unlawfully acquired property. 41 gives workers four
+rights, employers two and unions three — the employer's letters (e) and (f)
+continue the worker's list rather than restarting it. 44(2) names two community
+cultural rights, 45(4) two items legislation must recognise, 55 four measures
+for the youth, 56 five for minorities and 57 four for older persons. 59(2) lists
+eleven Commission functions, its last letter residual; 59(4) would split the
+Commission into two or more successors, and 59(5) sets three rules for the
+split.
+
 What is not modelled: what an "ordinary court day" is (49(1)(f)(ii)), whether a
 trial is fair or a limitation reasonable, whether evidence would render a trial
 unfair (50(4)), the meaning of a child's best interests (53(2)), the content of
-the economic rights, and the rights that survive an emergency. Articles 25, 29,
-31, 38, 46, 47, 50, 51 and 53 are counted for their enumerations only; their
-legal content is not interpreted.
+the economic rights, and the rights that survive an emergency. Lists introduced
+by "including" are quoted without a count — 23(3)'s six reliefs, 32(2)'s
+manifestations and 21(3)'s vulnerable groups — and so are the verbs of 21(1),
+the four acts of 37 and the three numbered rights of 39, which are prose rather
+than a lettered list; 26(4)'s abortion grounds end in any other written law, so
+they are not a closed list either. Articles 19, 20, 25, 29, 31, 34-36, 38,
+40-41, 44-47, 50-51, 53, 55-57 and 59 are counted for their enumerations only;
+their legal content is not interpreted.
 -/
 
 namespace Kenya
@@ -301,6 +323,174 @@ theorem three_environmental_remedies : environmentalRemedies = 3 := by decide
 
 theorem loss_need_not_be_shown : lossNeedNotBeShown = false := by decide
 
+/-! ## Article 19: the status of the Bill of Rights -/
+
+/-- 19(3)(a)-(c): not granted, not exhaustive, and limited only by this
+Constitution. -/
+def billOfRightsProperties : Nat := 3
+
+theorem three_bill_of_rights_properties : billOfRightsProperties = 3 := by
+  decide
+
+/-! ## Article 20: applying and interpreting the Bill of Rights -/
+
+/-- 20(3)(a)-(b): develop the law, and prefer the enforcing interpretation. -/
+def applicationDuties : Nat := 2
+
+/-- 20(4)(a)-(b): the values of an open society, and the Bill's purpose. -/
+def interpretationObjects : Nat := 2
+
+/-- 20(5)(a)-(c): the three principles for a claim of unavailable resources. -/
+def resourcePrinciples : Nat := 3
+
+theorem two_application_duties : applicationDuties = 2 := by decide
+
+theorem two_interpretation_objects : interpretationObjects = 2 := by decide
+
+theorem three_resource_principles : resourcePrinciples = 3 := by decide
+
+/-! ## Article 34: the media -/
+
+/-- 34(2)(a)-(b): no control or interference, and no penalty for content. -/
+def mediaStateProhibitions : Nat := 2
+
+/-- 34(3)(a)-(b): regulate the airwaves, and stay independent of control. -/
+def licensingConditions : Nat := 2
+
+/-- 34(4)(a)-(c): editorial freedom, impartiality, divergent views. -/
+def stateMediaDuties : Nat := 3
+
+/-- 34(5)(a)-(c): an independent body, reflecting society, setting standards. -/
+def mediaBodyDuties : Nat := 3
+
+theorem two_media_state_prohibitions : mediaStateProhibitions = 2 := by decide
+
+theorem two_licensing_conditions : licensingConditions = 2 := by decide
+
+theorem three_state_media_duties : stateMediaDuties = 3 := by decide
+
+theorem three_media_body_duties : mediaBodyDuties = 3 := by decide
+
+/-! ## Article 35: access to information -/
+
+/-- 35(1)(a)-(b): information held by the State, and information needed to
+exercise a right. -/
+def informationAccessObjects : Nat := 2
+
+theorem two_information_access_objects : informationAccessObjects = 2 := by
+  decide
+
+/-! ## Article 36: freedom of association -/
+
+/-- 36(3)(a)-(b): registration is not unreasonably withheld, and cancellation
+follows a hearing. -/
+def registrationSafeguards : Nat := 2
+
+theorem two_registration_safeguards : registrationSafeguards = 2 := by decide
+
+/-! ## Article 40: property -/
+
+/-- 40(1)(a)-(b): property of any description, in any part of Kenya. -/
+def propertyRightDimensions : Nat := 2
+
+/-- 40(3)(a)-(b): land acquisition, or a public purpose with compensation. -/
+def deprivationBases : Nat := 2
+
+/-- 40(3)(b)(i)-(ii): full compensation, and access to a court. -/
+def compensationRequirements : Nat := 2
+
+/-- 40(6): property found to have been unlawfully acquired is not protected. -/
+def unlawfulAcquisitionsProtected : Bool := false
+
+theorem two_property_right_dimensions : propertyRightDimensions = 2 := by
+  decide
+
+theorem two_deprivation_bases : deprivationBases = 2 := by decide
+
+theorem two_compensation_requirements : compensationRequirements = 2 := by
+  decide
+
+theorem unlawful_acquisitions_not_protected :
+    unlawfulAcquisitionsProtected = false := by decide
+
+/-! ## Article 41: labour relations -/
+
+/-- 41(2)(a)-(d): pay, conditions, union activity, strike. -/
+def workerRights : Nat := 4
+
+/-- 41(3)(e)-(f): the employer's list continues the worker's lettering. -/
+def employerRights : Nat := 2
+
+/-- 41(4)(a)-(c): self-administration, organising, federation. -/
+def unionRights : Nat := 3
+
+theorem four_worker_rights : workerRights = 4 := by decide
+
+theorem two_employer_rights : employerRights = 2 := by decide
+
+theorem three_union_rights : unionRights = 3 := by decide
+
+/-! ## Article 44: culture and language -/
+
+/-- 44(2)(a)-(b): enjoy the culture, and form cultural associations. -/
+def communityCulturalRights : Nat := 2
+
+theorem two_community_cultural_rights : communityCulturalRights = 2 := by
+  decide
+
+/-! ## Article 45: the family -/
+
+/-- 45(4)(a)-(b): traditional marriages, and systems of personal law. -/
+def marriageRecognitionItems : Nat := 2
+
+theorem two_marriage_recognition_items : marriageRecognitionItems = 2 := by
+  decide
+
+/-! ## Article 55: the youth -/
+
+/-- 55(a)-(d): education and training, participation, employment, protection. -/
+def youthMeasures : Nat := 4
+
+theorem four_youth_measures : youthMeasures = 4 := by decide
+
+/-! ## Article 56: minorities and marginalised groups -/
+
+/-- 56(a)-(e): representation, education and economy, employment, culture,
+services. -/
+def minorityMeasures : Nat := 5
+
+theorem five_minority_measures : minorityMeasures = 5 := by decide
+
+/-! ## Article 57: older members of society -/
+
+/-- 57(a)-(d): participation, development, dignity, care. -/
+def olderPersonRights : Nat := 4
+
+theorem four_older_person_rights : olderPersonRights = 4 := by decide
+
+/-! ## Article 59: the Kenya National Human Rights and Equality Commission -/
+
+/-- 59(2)(a)-(k): the eleven functions of the Commission, the last of them
+residual. -/
+def equalityCommissionFunctions : Nat := 11
+
+/-- 59(4): legislation may split the Commission into two or more successor
+commissions. -/
+def successorCommissionMinimum : Nat := 2
+
+/-- 59(5)(a)-(c): allocate the functions, keep equivalent powers, carry
+Chapter Fifteen status. -/
+def restructuringRules : Nat := 3
+
+theorem eleven_equality_commission_functions :
+    equalityCommissionFunctions = 11 := by decide
+
+theorem at_least_two_successor_commissions : successorCommissionMinimum = 2 := by
+  decide
+
+theorem three_restructuring_rules : restructuringRules = 3 := by decide
+
+
 #eval s!"Article 43: {economicSocialRights} economic and social rights"
 #eval s!"Article 24: {limitationFactors} factors, {limitationConditions} conditions; {limitableInService.length} rights limitable in the services"
 #eval s!"Article 22: {standingRoutes} routes to standing; {rulesCriteria} rules criteria, commencing fee {commencingFee}"
@@ -309,5 +499,13 @@ theorem loss_need_not_be_shown : lossNeedNotBeShown = false := by decide
 #eval s!"Article 38: {politicalChoiceRights} political-choice rights, {electionObjects} election objects, {adultPoliticalRights} adult-citizen rights"
 #eval s!"Article 46: {consumerRights} consumer rights; Article 47: {administrativeLegislationItems} legislative requirements"
 #eval s!"Article 42: {environmentRightLimbs} limbs of the environmental right; Article 70: {environmentalRemedies} remedies, no proof of loss"
+#eval s!"Article 19: {billOfRightsProperties} properties of Bill of Rights rights; Article 20: {applicationDuties} application duties, {interpretationObjects} interpretation objects, {resourcePrinciples} resource principles"
+#eval s!"Article 34: {mediaStateProhibitions} State prohibitions, {licensingConditions} licensing conditions, {stateMediaDuties} State-media duties, {mediaBodyDuties} media-body duties"
+#eval s!"Article 35: {informationAccessObjects} objects of access; Article 36: {registrationSafeguards} registration safeguards"
+#eval s!"Article 40: {propertyRightDimensions} dimensions, {deprivationBases} deprivation bases, {compensationRequirements} compensation requirements; unlawful property protected: {unlawfulAcquisitionsProtected}"
+#eval s!"Article 41: {workerRights} worker rights, {employerRights} employer rights, {unionRights} union rights"
+#eval s!"Article 44: {communityCulturalRights} community cultural rights; Article 45: {marriageRecognitionItems} marriage recognition items"
+#eval s!"Article 55: {youthMeasures} youth measures; Article 56: {minorityMeasures} minority measures; Article 57: {olderPersonRights} older-person rights"
+#eval s!"Article 59: {equalityCommissionFunctions} Commission functions, at least {successorCommissionMinimum} successor commissions, {restructuringRules} restructuring rules"
 
 end Kenya

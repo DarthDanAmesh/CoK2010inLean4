@@ -624,6 +624,272 @@ theorem art58_later_extension :
 theorem art58_two_months :
     art58.has 684 (law!"for not longer than two months at a time").fold = true := by decide
 
+/-- Article 19: 620 folded characters. -/
+def art19 : Text := law!"thebillofrightsisanintegralpartofkenyasdemocraticstateandistheframeworkforsocialeconomicandculturalpolicies(2)thepurposeofrecognisingandprotectinghumanrightsandfundamentalfreedomsistopreservethedignityofindividualsandcommunitiesandtopromotesocialjusticeandtherealisationofthepotentialofallhumanbeings(3)therightsandfundamentalfreedomsinthebillofrights(a)belongtoeachindividualandarenotgrantedbythestate(b)donotexcludeotherrightsandfundamentalfreedomsnotinthebillofrightsbutrecognisedorconferredbylawexcepttotheextentthattheyareinconsistentwiththischapterand(c)aresubjectonlytothelimitationscontemplatedinthisconstitution"
+
+theorem art19_not_granted :
+    art19.has 354 (law!"belong to each individual and are not granted by the State").fold = true := by decide
+theorem art19_other_rights :
+    art19.has 405 (law!"do not exclude other rights and fundamental freedoms not in the Bill of Rights").fold = true := by decide
+theorem art19_limited :
+    art19.has 563 (law!"subject only to the limitations contemplated in this Constitution").fold = true := by decide
+
+/-- Article 20: 1264 folded characters. -/
+def art20 : Text := law!"thebillofrightsappliestoalllawandbindsallstateorgansandallpersons(2)everypersonshallenjoytherightsandfundamentalfreedomsinthebillofrightstothegreatestextentconsistentwiththenatureoftherightorfundamentalfreedom(3)inapplyingaprovisionofthebillofrightsacourtshall(a)developthelawtotheextentthatitdoesnotgiveeffecttoarightorfundamentalfreedomand(b)adopttheinterpretationthatmostfavourstheenforcementofarightorfundamentalfreedom(4)ininterpretingthebillofrightsacourttribunalorotherauthorityshallpromote(a)thevaluesthatunderlieanopenanddemocraticsocietybasedonhumandignityequalityequityandfreedomand(b)thespiritpurportandobjectsofthebillofrights(5)inapplyinganyrightunderarticle43ifthestateclaimsthatitdoesnothavetheresourcestoimplementtherightacourttribunalorotherauthorityshallbeguidedbythefollowingprinciples(a)itistheresponsibilityofthestatetoshowthattheresourcesarenotavailable(b)inallocatingresourcesthestateshallgiveprioritytoensuringthewidestpossibleenjoymentoftherightorfundamentalfreedomhavingregardtoprevailingcircumstancesincludingthevulnerabilityofparticulargroupsorindividualsand(c)thecourttribunalorotherauthoritymaynotinterferewithadecisionbyastateorganconcerningtheallocationofavailableresourcessolelyonthebasisthatitwouldhavereachedadifferentconclusion"
+
+theorem art20_develop :
+    art20.has 263 (law!"develop the law to the extent that it does not give effect to a right").fold = true := by decide
+theorem art20_favours :
+    art20.has 344 (law!"adopt the interpretation that most favours the enforcement of a right").fold = true := by decide
+theorem art20_resources_claim :
+    art20.has 808 (law!"it is the responsibility of the State to show that the resources are not available").fold = true := by decide
+theorem art20_no_interference :
+    art20.has 1122 (law!"may not interfere with a decision by a State organ concerning the allocation of available resources").fold = true := by decide
+
+/-- Article 21: 677 folded characters. -/
+def art21 : Text := law!"itisafundamentaldutyofthestateandeverystateorgantoobserverespectprotectpromoteandfulfiltherightsandfundamentalfreedomsinthebillofrights(2)thestateshalltakelegislativepolicyandothermeasuresincludingthesettingofstandardstoachievetheprogressiverealisationoftherightsguaranteedunderarticle43(3)allstateorgansandallpublicofficershavethedutytoaddresstheneedsofvulnerablegroupswithinsocietyincludingwomenoldermembersofsocietypersonswithdisabilitieschildrenyouthmembersofminorityormarginalisedcommunitiesandmembersofparticularethnicreligiousorculturalcommunities(4)thestateshallenactandimplementlegislationtofulfilitsinternationalobligationsinrespectofhumanrightsandfundamentalfreedoms"
+
+theorem art21_five_duties :
+    art21.has 48 (law!"to observe, respect, protect, promote and fulfil the rights and fundamental freedoms").fold = true := by decide
+theorem art21_progressive :
+    art21.has 230 (law!"progressive realisation of the rights guaranteed under Article 43").fold = true := by decide
+theorem art21_vulnerable :
+    art21.has 328 (law!"the duty to address the needs of vulnerable groups within society").fold = true := by decide
+theorem art21_international :
+    art21.has 570 (law!"enact and implement legislation to fulfil its international obligations").fold = true := by decide
+
+/-- Article 23: 744 folded characters. -/
+def art23 : Text := law!"thehighcourthasjurisdictioninaccordancewitharticle165tohearanddetermineapplicationsforredressofadenialviolationorinfringementoforthreattoarightorfundamentalfreedominthebillofrights(2)parliamentshallenactlegislationtogiveoriginaljurisdictioninappropriatecasestosubordinatecourtstohearanddetermineapplicationsforredressofadenialviolationorinfringementoforthreattoarightorfundamentalfreedominthebillofrights(3)inanyproceedingsbroughtunderarticle22acourtmaygrantappropriatereliefincluding(a)adeclarationofrights(b)aninjunction(c)aconservatoryorder(d)adeclarationofinvalidityofanylawthatdeniesviolatesinfringesorthreatensarightorfundamentalfreedominthebillofrightsandisnotjustifiedunderarticle24(e)anorderforcompensationand(f)anorderofjudicialreview"
+
+theorem art23_jurisdiction :
+    art23.has 53 (law!"to hear and determine applications for redress of a denial, violation or infringement").fold = true := by decide
+theorem art23_invalidity :
+    art23.has 546 (law!"a declaration of invalidity of any law that denies, violates, infringes, or threatens a right").fold = true := by decide
+theorem art23_compensation :
+    art23.has 693 (law!"an order for compensation").fold = true := by decide
+theorem art23_review :
+    art23.has 721 (law!"an order of judicial review").fold = true := by decide
+
+/-- Article 26: 348 folded characters. -/
+def art26 : Text := law!"everypersonhastherighttolife(2)thelifeofapersonbeginsatconception(3)apersonshallnotbedeprivedoflifeintentionallyexcepttotheextentauthorisedbythisconstitutionorotherwrittenlaw(4)abortionisnotpermittedunlessintheopinionofatrainedhealthprofessionalthereisneedforemergencytreatmentorthelifeorhealthofthemotherisindangerorifpermittedbyanyotherwrittenlaw"
+
+theorem art26_life :
+    art26.has 0 (law!"Every person has the right to life").fold = true := by decide
+theorem art26_conception :
+    art26.has 31 (law!"The life of a person begins at conception").fold = true := by decide
+theorem art26_intentional :
+    art26.has 68 (law!"A person shall not be deprived of life intentionally").fold = true := by decide
+theorem art26_abortion :
+    art26.has 245 (law!"there is need for emergency treatment, or the life or health of the mother is in danger").fold = true := by decide
+
+/-- Article 28: 78 folded characters. -/
+def art28 : Text := law!"everypersonhasinherentdignityandtherighttohavethatdignityrespectedandprotected"
+
+theorem art28_inherent :
+    art28.has 0 (law!"Every person has inherent dignity").fold = true := by decide
+theorem art28_respected :
+    art28.has 32 (law!"the right to have that dignity respected and protected").fold = true := by decide
+
+/-- Article 30: 90 folded characters. -/
+def art30 : Text := law!"apersonshallnotbeheldinslaveryorservitude(2)apersonshallnotberequiredtoperformforcedlabour"
+
+theorem art30_slavery :
+    art30.has 0 (law!"A person shall not be held in slavery or servitude").fold = true := by decide
+theorem art30_forced_labour :
+    art30.has 44 (law!"A person shall not be required to perform forced labour").fold = true := by decide
+
+/-- Article 32: 481 folded characters. -/
+def art32 : Text := law!"everypersonhastherighttofreedomofconsciencereligionthoughtbeliefandopinion(2)everypersonhastherighteitherindividuallyorincommunitywithothersinpublicorinprivatetomanifestanyreligionorbeliefthroughworshippracticeteachingorobservanceincludingobservanceofadayofworship(3)apersonmaynotbedeniedaccesstoanyinstitutionemploymentorfacilityortheenjoymentofanyrightbecauseofthepersonsbelieforreligion(4)apersonshallnotbecompelledtoactorengageinanyactthatiscontrarytothepersonsbelieforreligion"
+
+theorem art32_conscience :
+    art32.has 24 (law!"freedom of conscience, religion, thought, belief and opinion").fold = true := by decide
+theorem art32_manifest :
+    art32.has 188 (law!"through worship, practice, teaching or observance").fold = true := by decide
+theorem art32_no_denial :
+    art32.has 267 (law!"A person may not be denied access to any institution, employment or facility").fold = true := by decide
+theorem art32_no_compulsion :
+    art32.has 399 (law!"shall not be compelled to act, or engage in any act, that is contrary to the person's belief or religion").fold = true := by decide
+
+/-- Article 34: 1129 folded characters. -/
+def art34 : Text := law!"freedomandindependenceofelectronicprintandallothertypesofmediaisguaranteedbutdoesnotextendtoanyexpressionspecifiedinarticle33(2)(2)thestateshallnot(a)exercisecontroloverorinterferewithanypersonengagedinbroadcastingtheproductionorcirculationofanypublicationorthedisseminationofinformationbyanymediumor(b)penaliseanypersonforanyopinionorvieworthecontentofanybroadcastpublicationordissemination(3)broadcastingandotherelectronicmediahavefreedomofestablishmentsubjectonlytolicensingproceduresthat(a)arenecessarytoregulatetheairwavesandotherformsofsignaldistributionand(b)areindependentofcontrolbygovernmentpoliticalinterestsorcommercialinterests(4)allstateownedmediashall(a)befreetodetermineindependentlytheeditorialcontentoftheirbroadcastsorothercommunications(b)beimpartialand(c)affordfairopportunityforthepresentationofdivergentviewsanddissentingopinions(5)parliamentshallenactlegislationthatprovidesfortheestablishmentofabodywhichshall(a)beindependentofcontrolbygovernmentpoliticalinterestsorcommercialinterests(b)reflecttheinterestsofallsectionsofthesocietyand(c)setmediastandardsandregulateandmonitorcompliancewiththosestandards"
+
+theorem art34_not_absolute :
+    art34.has 77 (law!"does not extend to any expression specified in Article 33 (2)").fold = true := by decide
+theorem art34_no_penalty :
+    art34.has 303 (law!"penalise any person for any opinion or view or the content of any broadcast").fold = true := by decide
+theorem art34_editorial :
+    art34.has 669 (law!"be free to determine independently the editorial content of their broadcasts").fold = true := by decide
+theorem art34_divergent :
+    art34.has 776 (law!"afford fair opportunity for the presentation of divergent views").fold = true := by decide
+
+/-- Article 35: 341 folded characters. -/
+def art35 : Text := law!"everycitizenhastherightofaccessto(a)informationheldbythestateand(b)informationheldbyanotherpersonandrequiredfortheexerciseorprotectionofanyrightorfundamentalfreedom(2)everypersonhastherighttothecorrectionordeletionofuntrueormisleadinginformationthataffectstheperson(3)thestateshallpublishandpubliciseanyimportantinformationaffectingthenation"
+
+theorem art35_state_information :
+    art35.has 36 (law!"information held by the State").fold = true := by decide
+theorem art35_other_information :
+    art35.has 67 (law!"information held by another person and required for the exercise or protection of any right").fold = true := by decide
+theorem art35_correction :
+    art35.has 181 (law!"the right to the correction or deletion of untrue or misleading information").fold = true := by decide
+theorem art35_publish :
+    art35.has 281 (law!"publish and publicise any important information affecting the nation").fold = true := by decide
+
+/-- Article 36: 391 folded characters. -/
+def art36 : Text := law!"everypersonhastherighttofreedomofassociationwhichincludestherighttoformjoinorparticipateintheactivitiesofanassociationofanykind(2)apersonshallnotbecompelledtojoinanassociationofanykind(3)anylegislationthatrequiresregistrationofanassociationofanykindshallprovidethat(a)registrationmaynotbewithheldorwithdrawnunreasonablyand(b)thereshallbearighttohaveafairhearingbeforearegistrationiscancelled"
+
+theorem art36_form_join :
+    art36.has 57 (law!"the right to form, join or participate in the activities of an association of any kind").fold = true := by decide
+theorem art36_not_compelled :
+    art36.has 130 (law!"A person shall not be compelled to join an association of any kind").fold = true := by decide
+theorem art36_withheld :
+    art36.has 268 (law!"registration may not be withheld or withdrawn unreasonably").fold = true := by decide
+theorem art36_fair_hearing :
+    art36.has 337 (law!"a right to have a fair hearing before a registration is cancelled").fold = true := by decide
+
+/-- Article 37: 112 folded characters. -/
+def art37 : Text := law!"everypersonhastherightpeaceablyandunarmedtoassembletodemonstratetopicketandtopresentpetitionstopublicauthorities"
+
+theorem art37_assemble :
+    art37.has 22 (law!"peaceably and unarmed, to assemble, to demonstrate, to picket").fold = true := by decide
+theorem art37_petitions :
+    art37.has 75 (law!"to present petitions to public authorities").fold = true := by decide
+
+/-- Article 39: 143 folded characters. -/
+def art39 : Text := law!"everypersonhastherighttofreedomofmovement(2)everypersonhastherighttoleavekenya(3)everycitizenhastherighttoenterremaininandresideanywhereinkenya"
+
+theorem art39_movement :
+    art39.has 14 (law!"the right to freedom of movement").fold = true := by decide
+theorem art39_leave :
+    art39.has 58 (law!"the right to leave Kenya").fold = true := by decide
+theorem art39_enter :
+    art39.has 96 (law!"the right to enter, remain in and reside anywhere in Kenya").fold = true := by decide
+
+/-- Article 40: 1273 folded characters. -/
+def art40 : Text := law!"subjecttoarticle65everypersonhastherighteitherindividuallyorinassociationwithotherstoacquireandownproperty(a)ofanydescriptionand(b)inanypartofkenya(2)parliamentshallnotenactalawthatpermitsthestateoranyperson(a)toarbitrarilydepriveapersonofpropertyofanydescriptionorofanyinterestinorrightoveranypropertyofanydescriptionor(b)tolimitorinanywayrestricttheenjoymentofanyrightunderthisarticleonthebasisofanyofthegroundsspecifiedorcontemplatedinarticle27(4)(3)thestateshallnotdepriveapersonofpropertyofanydescriptionorofanyinterestinorrightoverpropertyofanydescriptionunlessthedeprivation(a)resultsfromanacquisitionoflandoraninterestinlandoraconversionofaninterestinlandortitletolandinaccordancewithchapterfiveor(b)isforapublicpurposeorinthepublicinterestandiscarriedoutinaccordancewiththisconstitutionandanyactofparliamentthat(i)requirespromptpaymentinfullofjustcompensationtothepersonand(ii)allowsanypersonwhohasaninterestinorrightoverthatpropertyarightofaccesstoacourtoflaw(4)provisionmaybemadeforcompensationtobepaidtooccupantsingoodfaithoflandacquiredunderclause(3)whomaynotholdtitletotheland(5)thestateshallsupportpromoteandprotecttheintellectualpropertyrightsofthepeopleofkenya(6)therightsunderthisarticledonotextendtoanypropertythathasbeenfoundtohavebeenunlawfullyacquired"
+
+theorem art40_acquire :
+    art40.has 83 (law!"to acquire and own property").fold = true := by decide
+theorem art40_arbitrary_deprivation :
+    art40.has 210 (law!"to arbitrarily deprive a person of property of any description").fold = true := by decide
+theorem art40_just_compensation :
+    art40.has 823 (law!"requires prompt payment in full, of just compensation to the person").fold = true := by decide
+theorem art40_access_to_court :
+    art40.has 942 (law!"a right of access to a court of law").fold = true := by decide
+theorem art40_intellectual :
+    art40.has 1106 (law!"support, promote and protect the intellectual property rights of the people of Kenya").fold = true := by decide
+theorem art40_unlawful :
+    art40.has 1205 (law!"do not extend to any property that has been found to have been unlawfully acquired").fold = true := by decide
+
+/-- Article 41: 593 folded characters. -/
+def art41 : Text := law!"everypersonhastherighttofairlabourpractices(2)everyworkerhastheright(a)tofairremuneration(b)toreasonableworkingconditions(c)toformjoinorparticipateintheactivitiesandprogrammesofatradeunionand(d)togoonstrike(3)everyemployerhastheright(e)toformandjoinanemployersorganisationand(f)toparticipateintheactivitiesandprogrammesofanemployersorganisation(4)everytradeunionandeveryemployersorganisationhastheright(a)todetermineitsownadministrationprogrammesandactivities(b)toorganiseand(c)toformandjoinafederation(5)everytradeunionemployersorganisationandemployerhastherighttoengageincollectivebargaining"
+
+theorem art41_remuneration :
+    art41.has 71 (law!"to fair remuneration").fold = true := by decide
+theorem art41_working_conditions :
+    art41.has 94 (law!"reasonable working conditions").fold = true := by decide
+theorem art41_strike :
+    art41.has 194 (law!"to go on strike").fold = true := by decide
+theorem art41_employers_organisation :
+    art41.has 236 (law!"to form and join an employers organisation").fold = true := by decide
+theorem art41_administration :
+    art41.has 405 (law!"to determine its own administration, programmes and activities").fold = true := by decide
+theorem art41_collective_bargaining :
+    art41.has 555 (law!"the right to engage in collective bargaining").fold = true := by decide
+
+/-- Article 44: 407 folded characters. -/
+def art44 : Text := law!"everypersonhastherighttousethelanguageandtoparticipateintheculturallifeofthepersonschoice(2)apersonbelongingtoaculturalorlinguisticcommunityhastherightwithothermembersofthatcommunity(a)toenjoythepersonscultureandusethepersonslanguageor(b)toformjoinandmaintainculturalandlinguisticassociationsandotherorgansofcivilsociety(3)apersonshallnotcompelanotherpersontoperformobserveorundergoanyculturalpracticeorrite"
+
+theorem art44_cultural_life :
+    art44.has 22 (law!"to use the language, and to participate in the cultural life, of the person's choice").fold = true := by decide
+theorem art44_enjoy_culture :
+    art44.has 185 (law!"to enjoy the person's culture and use the person's language").fold = true := by decide
+theorem art44_associations :
+    art44.has 238 (law!"to form, join and maintain cultural and linguistic associations").fold = true := by decide
+theorem art44_no_compulsion :
+    art44.has 323 (law!"A person shall not compel another person to perform, observe or undergo any cultural practice or rite").fold = true := by decide
+
+/-- Article 45: 639 folded characters. -/
+def art45 : Text := law!"thefamilyisthenaturalandfundamentalunitofsocietyandthenecessarybasisofsocialorderandshallenjoytherecognitionandprotectionofthestate(2)everyadulthastherighttomarryapersonoftheoppositesexbasedonthefreeconsentoftheparties(3)partiestoamarriageareentitledtoequalrightsatthetimeofthemarriageduringthemarriageandatthedissolutionofthemarriage(4)parliamentshallenactlegislationthatrecognises(a)marriagesconcludedunderanytraditionorsystemofreligiouspersonalorfamilylawand(b)anysystemofpersonalandfamilylawunderanytraditionoradheredtobypersonsprofessingaparticularreligiontotheextentthatanysuchmarriagesorsystemsoflawareconsistentwiththisconstitution"
+
+theorem art45_recognition :
+    art45.has 84 (law!"shall enjoy the recognition and protection of the State").fold = true := by decide
+theorem art45_marry :
+    art45.has 147 (law!"the right to marry a person of the opposite sex, based on the free consent of the parties").fold = true := by decide
+theorem art45_equal_rights :
+    art45.has 242 (law!"entitled to equal rights at the time of the marriage, during the marriage and at the dissolution of the marriage").fold = true := by decide
+theorem art45_tradition :
+    art45.has 385 (law!"marriages concluded under any tradition, or system of religious, personal or family law").fold = true := by decide
+
+/-- Article 48: 119 folded characters. -/
+def art48 : Text := law!"thestateshallensureaccesstojusticeforallpersonsandifanyfeeisrequireditshallbereasonableandshallnotimpedeaccesstojustice"
+
+theorem art48_access :
+    art48.has 0 (law!"The State shall ensure access to justice for all persons").fold = true := by decide
+theorem art48_reasonable_fee :
+    art48.has 50 (law!"if any fee is required, it shall be reasonable and shall not impede access to justice").fold = true := by decide
+
+/-- Article 52: 192 folded characters. -/
+def art52 : Text := law!"thispartelaboratescertainrightstoensuregreatercertaintyastotheapplicationofthoserightsandfundamentalfreedomstocertaingroupsofpersons(2)thispartshallnotbeconstruedaslimitingorqualifyinganyright"
+
+theorem art52_elaborates :
+    art52.has 0 (law!"This Part elaborates certain rights to ensure greater certainty").fold = true := by decide
+theorem art52_not_limiting :
+    art52.has 143 (law!"shall not be construed as limiting or qualifying any right").fold = true := by decide
+
+/-- Article 55: 302 folded characters. -/
+def art55 : Text := law!"thestateshalltakemeasuresincludingaffirmativeactionprogrammestoensurethattheyouth(a)accessrelevanteducationandtraining(b)haveopportunitiestoassociateberepresentedandparticipateinpoliticalsocialeconomicandotherspheresoflife(c)accessemploymentand(d)areprotectedfromharmfulculturalpracticesandexploitation"
+
+theorem art55_affirmative_action :
+    art55.has 25 (law!"including affirmative action programmes").fold = true := by decide
+theorem art55_education :
+    art55.has 84 (law!"access relevant education and training").fold = true := by decide
+theorem art55_employment :
+    art55.has 225 (law!"access employment").fold = true := by decide
+theorem art55_protected :
+    art55.has 247 (law!"are protected from harmful cultural practices and exploitation").fold = true := by decide
+
+/-- Article 56: 398 folded characters. -/
+def art56 : Text := law!"thestateshallputinplaceaffirmativeactionprogrammesdesignedtoensurethatminoritiesandmarginalisedgroups(a)participateandarerepresentedingovernanceandotherspheresoflife(b)areprovidedspecialopportunitiesineducationalandeconomicfields(c)areprovidedspecialopportunitiesforaccesstoemployment(d)developtheirculturalvalueslanguagesandpracticesand(e)havereasonableaccesstowaterhealthservicesandinfrastructure"
+
+theorem art56_representation :
+    art56.has 104 (law!"participate and are represented in governance and other spheres of life").fold = true := by decide
+theorem art56_opportunities :
+    art56.has 171 (law!"provided special opportunities in educational and economic fields").fold = true := by decide
+theorem art56_culture :
+    art56.has 287 (law!"develop their cultural values, languages and practices").fold = true := by decide
+theorem art56_services :
+    art56.has 340 (law!"have reasonable access to water, health services and infrastructure").fold = true := by decide
+
+/-- Article 57: 247 folded characters. -/
+def art57 : Text := law!"thestateshalltakemeasurestoensuretherightsofolderpersons(a)tofullyparticipateintheaffairsofsociety(b)topursuetheirpersonaldevelopment(c)toliveindignityandrespectandbefreefromabuseand(d)toreceivereasonablecareandassistancefromtheirfamilyandthestate"
+
+theorem art57_participation :
+    art57.has 59 (law!"to fully participate in the affairs of society").fold = true := by decide
+theorem art57_development :
+    art57.has 101 (law!"to pursue their personal development").fold = true := by decide
+theorem art57_dignity :
+    art57.has 136 (law!"to live in dignity and respect and be free from abuse").fold = true := by decide
+theorem art57_care :
+    art57.has 185 (law!"to receive reasonable care and assistance from their family and the State").fold = true := by decide
+
+/-- Article 59: 2087 folded characters. -/
+def art59 : Text := law!"thereisestablishedthekenyanationalhumanrightsandequalitycommission(2)thefunctionsofthecommissionare(a)topromoterespectforhumanrightsanddevelopacultureofhumanrightsintherepublic(b)topromotegenderequalityandequitygenerallyandtocoordinateandfacilitategendermainstreaminginnationaldevelopment(c)topromotetheprotectionandobservanceofhumanrightsinpublicandprivateinstitutions(d)tomonitorinvestigateandreportontheobservanceofhumanrightsinallspheresoflifeintherepublicincludingobservancebythenationalsecurityorgans(e)toreceiveandinvestigatecomplaintsaboutallegedabusesofhumanrightsandtakestepstosecureappropriateredresswherehumanrightshavebeenviolated(f)onitsowninitiativeoronthebasisofcomplaintstoinvestigateorresearchamatterinrespectofhumanrightsandmakerecommendationstoimprovethefunctioningofstateorgans(g)toactastheprincipalorganofthestateinensuringcompliancewithobligationsundertreatiesandconventionsrelatingtohumanrights(h)toinvestigateanyconductinstateaffairsoranyactoromissioninpublicadministrationinanysphereofgovernmentthatisallegedorsuspectedtobeprejudicialorimproperortoresultinanyimproprietyorprejudice(i)toinvestigatecomplaintsofabuseofpowerunfairtreatmentmanifestinjusticeorunlawfuloppressiveunfairorunresponsiveofficialconduct(j)toreportoncomplaintsinvestigatedunderparagraphs(h)and(i)andtakeremedialactionand(k)toperformanyotherfunctionsprescribedbylegislation(3)everypersonhastherighttocomplaintothecommissionallegingthatarightorfundamentalfreedominthebillofrightshasbeendeniedviolatedorinfringedoristhreatened(4)parliamentshallenactlegislationtogivefulleffecttothispartandanysuchlegislationmayrestructurethecommissionintotwoormoreseparatecommissions(5)ifparliamentenactslegislationrestructuringthecommissionunderclause(4)(a)thatlegislationshallassigneachfunctionofthecommissionspecifiedinthisarticletooneortheotherofthesuccessorcommissions(b)eachofthesuccessorcommissionsshallhavepowersequivalenttothepowersofthecommissionunderthisarticleand(c)eachsuccessorcommissionshallbeacommissionwithinthemeaningofchapterfifteenandshallhavethestatusandpowersofacommissionunderthatchapter"
+
+theorem art59_promote :
+    art59.has 102 (law!"to promote respect for human rights and develop a culture of human rights").fold = true := by decide
+theorem art59_gender :
+    art59.has 179 (law!"to promote gender equality and equity generally").fold = true := by decide
+theorem art59_monitor :
+    art59.has 372 (law!"to monitor, investigate and report on the observance of human rights").fold = true := by decide
+theorem art59_complaints :
+    art59.has 509 (law!"to receive and investigate complaints about alleged abuses of human rights").fold = true := by decide
+theorem art59_complain :
+    art59.has 1372 (law!"Every person has the right to complain to the Commission").fold = true := by decide
+theorem art59_two_or_more :
+    art59.has 1601 (law!"may restructure the Commission into two or more separate commissions").fold = true := by decide
+theorem art59_assign :
+    art59.has 1755 (law!"assign each function of the Commission specified in this Article to one or the other").fold = true := by decide
+
 /-- Article 62: 1606 folded characters. -/
 def art62 : Text := law!"landwhichattheeffectivedatewasunalienatedgovernmentlandasdefinedbyanactofparliamentinforceattheeffectivedate(b)landlawfullyheldusedoroccupiedbyanystateorganexceptanysuchlandthatisoccupiedbythestateorganaslesseeunderaprivatelease(c)landtransferredtothestatebywayofsalereversionorsurrender(d)landinrespectofwhichnoindividualorcommunityownershipcanbeestablishedbyanylegalprocess(e)landinrespectofwhichnoheircanbeidentifiedbyanylegalprocess(f)allmineralsandmineraloilsasdefinedbylaw(g)governmentforestsotherthanforeststowhicharticle63(2)(d)(i)appliesgovernmentgamereserveswatercatchmentareasnationalparksgovernmentanimalsanctuariesandspeciallyprotectedareas(h)allroadsandthoroughfaresprovidedforbyanactofparliament(i)allriverslakesandotherwaterbodiesasdefinedbyanactofparliament(j)theterritorialseatheexclusiveeconomiczoneandtheseabed(k)thecontinentalshelf(l)alllandbetweenthehighandlowwatermarks(m)anylandnotclassifiedasprivateorcommunitylandunderthisconstitutionand(n)anyotherlanddeclaredtobepubliclandbyanactofparliament(i)inforceattheeffectivedateor(ii)enactedaftertheeffectivedate(2)publiclandshallvestinandbeheldbyacountygovernmentintrustforthepeopleresidentinthecountyandshallbeadministeredontheirbehalfbythenationallandcommissionifitisclassifiedunder(a)clause(1)(a)(c)(d)or(e)and(b)clause(1)(b)otherthanlandheldusedoroccupiedbyanationalstateorgan(3)publiclandclassifiedunderclause(1)(f)to(m)shallvestinandbeheldbythenationalgovernmentintrustforthepeopleofkenyaandshallbeadministeredontheirbehalfbythenationallandcommission(4)publiclandshallnotbedisposedoforotherwiseusedexceptintermsofanactofparliament"
 
