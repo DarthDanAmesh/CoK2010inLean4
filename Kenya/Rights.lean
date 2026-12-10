@@ -1,11 +1,13 @@
 import Kenya.Constitution
 
 /-!
-# Articles 22, 24, 33, 43, 49, 54 and 58: enforcement, limitation, expression, economic rights, arrest, disability and emergency
+# Articles 22, 24, 33, 42, 43, 49, 54, 58 and 70: enforcement, limitation, expression, the environment, economic rights, arrest, disability and emergency
 
 22 gives five routes to standing and five criteria the Chief Justice's rules
 must meet, one of which is that commencing proceedings costs nothing. 33 names
-three components of expression and four exclusions from its protection. 43(1)
+three components of expression and four exclusions from its protection. 42
+states the environmental right in two limbs, the second of which is enforced
+under 70. 70 offers three remedies and waives any need to prove loss. 43(1)
 enumerates six economic and social entitlements. 24 counts five
 limitation factors, three conditions a limiting provision must meet, and the
 six rights that may be limited for the Defence Forces and the police. 49(1)(f)
@@ -171,9 +173,29 @@ theorem three_expression_components : expressionComponents = 3 := by decide
 
 theorem four_expression_exclusions : expressionExclusions = 4 := by decide
 
+/-! ## Article 42: the two limbs of the environmental right -/
+
+/-- 42(a)-(b): protection for future generations, and enforcement under 70. -/
+def environmentRightLimbs : Nat := 2
+
+theorem two_environment_right_limbs : environmentRightLimbs = 2 := by decide
+
+/-! ## Article 70: remedies for the environmental right -/
+
+/-- 70(2)(a)-(c): stop the harm, compel an officer, compensate the victim. -/
+def environmentalRemedies : Nat := 3
+
+/-- 70(3): no proof of loss or injury is required. -/
+def lossNeedNotBeShown : Bool := false
+
+theorem three_environmental_remedies : environmentalRemedies = 3 := by decide
+
+theorem loss_need_not_be_shown : lossNeedNotBeShown = false := by decide
+
 #eval s!"Article 43: {economicSocialRights} economic and social rights"
 #eval s!"Article 24: {limitationFactors} factors, {limitationConditions} conditions; {limitableInService.length} rights limitable in the services"
 #eval s!"Article 22: {standingRoutes} routes to standing; {rulesCriteria} rules criteria, commencing fee {commencingFee}"
 #eval s!"Article 33: {expressionComponents} components of expression, {expressionExclusions} excluded from its protection"
+#eval s!"Article 42: {environmentRightLimbs} limbs of the environmental right; Article 70: {environmentalRemedies} remedies, no proof of loss"
 
 end Kenya

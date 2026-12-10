@@ -22,6 +22,30 @@ def art27 : Text := law!"inadditiontothemeasurescontemplatedinclause(6)thestates
 theorem art27_gender_elective_or_appointive :
     art27.has 117 (law!"not more than two-thirds of the members of elective or appointive bodies shall be of the same gender").fold = true := by decide
 
+/-- Article 42: 290 folded characters. -/
+def art42 : Text := law!"everypersonhastherighttoacleanandhealthyenvironmentwhichincludestheright(a)tohavetheenvironmentprotectedforthebenefitofpresentandfuturegenerationsthroughlegislativeandothermeasuresparticularlythosecontemplatedinarticle69and(b)tohaveobligationsrelatingtotheenvironmentfulfilledunderarticle70"
+
+theorem art42_clean_healthy :
+    art42.has 17 (law!"right to a clean and healthy environment").fold = true := by decide
+theorem art42_generations :
+    art42.has 95 (law!"protected for the benefit of present and future generations through legislative and other measures").fold = true := by decide
+theorem art42_obligations :
+    art42.has 232 (law!"obligations relating to the environment fulfilled under Article 70").fold = true := by decide
+
+/-- Article 70: 736 folded characters. -/
+def art70 : Text := law!"ifapersonallegesthatarighttoacleanandhealthyenvironmentrecognisedandprotectedunderarticle42hasbeenisbeingorislikelytobedeniedviolatedinfringedorthreatenedthepersonmayapplytoacourtforredressinadditiontoanyotherlegalremediesthatareavailableinrespecttothesamematter(2)onapplicationunderclause(1)thecourtmaymakeanyorderorgiveanydirectionsitconsidersappropriate(a)topreventstopordiscontinueanyactoromissionthatisharmfultotheenvironment(b)tocompelanypublicofficertotakemeasurestopreventordiscontinueanyactoromissionthatisharmfultotheenvironmentor(c)toprovidecompensationforanyvictimofaviolationoftherighttoacleanandhealthyenvironment(3)forthepurposesofthisarticleanapplicantdoesnothavetodemonstratethatanypersonhasincurredlossorsufferedinjury"
+
+theorem art70_apply_court :
+    art70.has 154 (law!"the person may apply to a court for redress in addition to any other legal remedies").fold = true := by decide
+theorem art70_prevent :
+    art70.has 359 (law!"to prevent, stop or discontinue any act or omission that is harmful to the environment").fold = true := by decide
+theorem art70_compel :
+    art70.has 433 (law!"to compel any public officer to take measures to prevent or discontinue any act or omission").fold = true := by decide
+theorem art70_compensation :
+    art70.has 543 (law!"to provide compensation for any victim of a violation of the right to a clean and healthy environment").fold = true := by decide
+theorem art70_no_loss :
+    art70.has 668 (law!"does not have to demonstrate that any person has incurred loss or suffered injury").fold = true := by decide
+
 /-- Article 43: 475 folded characters. -/
 def art43 : Text := law!"tothehighestattainablestandardofhealthwhichincludestherighttohealthcareservicesincludingreproductivehealthcare(b)toaccessibleandadequatehousingandtoreasonablestandardsofsanitation(c)tobefreefromhungerandtohaveadequatefoodofacceptablequality(d)tocleanandsafewaterinadequatequantities(e)tosocialsecurityand(f)toeducation(2)apersonshallnotbedeniedemergencymedicaltreatment(3)thestateshallprovideappropriatesocialsecuritytopersonswhoareunabletosupportthemselvesandtheirdependants"
 
@@ -127,6 +151,20 @@ def art81 : Text := law!"notmorethantwothirdsofthemembersofelectivepublicbodiess
 
 theorem art81_gender_public_bodies :
     art81.has 0 (law!"not more than two-thirds of the members of elective public bodies shall be of the same gender").fold = true := by decide
+
+/-- Article 96: 558 folded characters. -/
+def art96 : Text := law!"thesenaterepresentsthecountiesandservestoprotecttheinterestsofthecountiesandtheirgovernments(2)thesenateparticipatesinthelawmakingfunctionofparliamentbyconsideringdebatingandapprovingbillsconcerningcountiesasprovidedinarticles109to113(3)thesenatedeterminestheallocationofnationalrevenueamongcountiesasprovidedinarticle217andexercisesoversightovernationalrevenueallocatedtothecountygovernments(4)thesenateparticipatesintheoversightofstateofficersbyconsideringanddetermininganyresolutiontoremovethepresidentordeputypresidentfromofficeinaccordancewitharticle145"
+
+theorem art96_represents :
+    art96.has 0 (law!"The Senate represents the counties").fold = true := by decide
+theorem art96_law_making :
+    art96.has 95 (law!"The Senate participates in the law-making function of Parliament by considering, debating and approving Bills concerning counties").fold = true := by decide
+theorem art96_allocation :
+    art96.has 237 (law!"The Senate determines the allocation of national revenue among counties").fold = true := by decide
+theorem art96_oversight :
+    art96.has 324 (law!"exercises oversight over national revenue allocated to the county governments").fold = true := by decide
+theorem art96_removal :
+    art96.has 447 (law!"considering and determining any resolution to remove the President or Deputy President from office in accordance with Article 145").fold = true := by decide
 
 /-- Article 97(1): 480 folded characters. -/
 def art97 : Text := law!"thenationalassemblyconsistsof(a)twohundredandninetymemberseachelectedbytheregisteredvotersofsinglememberconstituencies(b)fortysevenwomeneachelectedbytheregisteredvotersofthecountieseachcountyconstitutingasinglememberconstituency(c)twelvemembersnominatedbyparliamentarypoliticalpartiesaccordingtotheirproportionofmembersofthenationalassemblyinaccordancewitharticle90torepresentspecialinterestsincludingtheyouthpersonswithdisabilitiesandworkersand(d)thespeakerwhoisanexofficiomember"
@@ -437,6 +475,48 @@ theorem art58_later_extension :
     art58.has 898 (law!"at least three-quarters of all the members of the National Assembly").fold = true := by decide
 theorem art58_two_months :
     art58.has 684 (law!"for not longer than two months at a time").fold = true := by decide
+
+/-- Article 62: 1606 folded characters. -/
+def art62 : Text := law!"landwhichattheeffectivedatewasunalienatedgovernmentlandasdefinedbyanactofparliamentinforceattheeffectivedate(b)landlawfullyheldusedoroccupiedbyanystateorganexceptanysuchlandthatisoccupiedbythestateorganaslesseeunderaprivatelease(c)landtransferredtothestatebywayofsalereversionorsurrender(d)landinrespectofwhichnoindividualorcommunityownershipcanbeestablishedbyanylegalprocess(e)landinrespectofwhichnoheircanbeidentifiedbyanylegalprocess(f)allmineralsandmineraloilsasdefinedbylaw(g)governmentforestsotherthanforeststowhicharticle63(2)(d)(i)appliesgovernmentgamereserveswatercatchmentareasnationalparksgovernmentanimalsanctuariesandspeciallyprotectedareas(h)allroadsandthoroughfaresprovidedforbyanactofparliament(i)allriverslakesandotherwaterbodiesasdefinedbyanactofparliament(j)theterritorialseatheexclusiveeconomiczoneandtheseabed(k)thecontinentalshelf(l)alllandbetweenthehighandlowwatermarks(m)anylandnotclassifiedasprivateorcommunitylandunderthisconstitutionand(n)anyotherlanddeclaredtobepubliclandbyanactofparliament(i)inforceattheeffectivedateor(ii)enactedaftertheeffectivedate(2)publiclandshallvestinandbeheldbyacountygovernmentintrustforthepeopleresidentinthecountyandshallbeadministeredontheirbehalfbythenationallandcommissionifitisclassifiedunder(a)clause(1)(a)(c)(d)or(e)and(b)clause(1)(b)otherthanlandheldusedoroccupiedbyanationalstateorgan(3)publiclandclassifiedunderclause(1)(f)to(m)shallvestinandbeheldbythenationalgovernmentintrustforthepeopleofkenyaandshallbeadministeredontheirbehalfbythenationallandcommission(4)publiclandshallnotbedisposedoforotherwiseusedexceptintermsofanactofparliament"
+
+theorem art62_unalienated :
+    art62.has 0 (law!"land which at the effective date was unalienated government land").fold = true := by decide
+theorem art62_state_organ :
+    art62.has 111 (law!"land lawfully held, used or occupied by any State organ").fold = true := by decide
+theorem art62_minerals :
+    art62.has 439 (law!"all minerals and mineral oils as defined by law").fold = true := by decide
+theorem art62_territorial :
+    art62.has 777 (law!"the territorial sea, the exclusive economic zone and the sea bed").fold = true := by decide
+theorem art62_not_classified :
+    art62.has 895 (law!"any land not classified as private or community land under this Constitution").fold = true := by decide
+theorem art62_county_classes :
+    art62.has 1257 (law!"clause (1) (a), (c), (d) or (e)").fold = true := by decide
+theorem art62_county_trust :
+    art62.has 1094 (law!"shall vest in and be held by a county government in trust for the people resident in the county").fold = true := by decide
+theorem art62_national_trust :
+    art62.has 1395 (law!"shall vest in and be held by the national government in trust for the people of Kenya").fold = true := by decide
+theorem art62_disposal :
+    art62.has 1529 (law!"Public land shall not be disposed of or otherwise used except in terms of an Act of Parliament").fold = true := by decide
+
+/-- Article 63: 983 folded characters. -/
+def art63 : Text := law!"communitylandshallvestinandbeheldbycommunitiesidentifiedonthebasisofethnicitycultureorsimilarcommunityofinterest(2)communitylandconsistsof(a)landlawfullyregisteredinthenameofgrouprepresentativesundertheprovisionsofanylaw(b)landlawfullytransferredtoaspecificcommunitybyanyprocessoflaw(c)anyotherlanddeclaredtobecommunitylandbyanactofparliamentand(d)landthatis(i)lawfullyheldmanagedorusedbyspecificcommunitiesascommunityforestsgrazingareasorshrines(ii)ancestrallandsandlandstraditionallyoccupiedbyhuntergatherercommunitiesor(iii)lawfullyheldastrustlandbythecountygovernmentsbutnotincludinganypubliclandheldintrustbythecountygovernmentunderarticle62(2)(3)anyunregisteredcommunitylandshallbeheldintrustbycountygovernmentsonbehalfofthecommunitiesforwhichitisheld(4)communitylandshallnotbedisposedoforotherwiseusedexceptintermsoflegislationspecifyingthenatureandextentoftherightsofmembersofeachcommunityindividuallyandcollectively(5)parliamentshallenactlegislationtogiveeffecttothisarticle"
+
+theorem art63_ethnicity :
+    art63.has 46 (law!"identified on the basis of ethnicity, culture or similar community of interest").fold = true := by decide
+theorem art63_group_representatives :
+    art63.has 141 (law!"land lawfully registered in the name of group representatives").fold = true := by decide
+theorem art63_transferred :
+    art63.has 223 (law!"land lawfully transferred to a specific community by any process of law").fold = true := by decide
+theorem art63_declared :
+    art63.has 286 (law!"any other land declared to be community land by an Act of Parliament").fold = true := by decide
+theorem art63_forests :
+    art63.has 361 (law!"lawfully held, managed or used by specific communities as community forests, grazing areas or shrines").fold = true := by decide
+theorem art63_ancestral :
+    art63.has 450 (law!"ancestral lands and lands traditionally occupied by hunter-gatherer communities").fold = true := by decide
+theorem art63_trust_land :
+    art63.has 527 (law!"lawfully held as trust land by the county governments").fold = true := by decide
+theorem art63_disposal :
+    art63.has 760 (law!"Community land shall not be disposed of or otherwise used except in terms of legislation").fold = true := by decide
 
 /-- Article 65(1)-(2): 708 folded characters. -/
 def art65 : Text := law!"apersonwhoisnotacitizenmayholdlandonthebasisofleaseholdtenureonlyandanysuchleasehowevergrantedshallnotexceedninetynineyears(2)ifaprovisionofanyagreementdeedconveyanceordocumentofwhatevernaturepurportstoconferonapersonwhoisnotacitizenaninterestinlandgreaterthananinetynineyearleasetheprovisionshallberegardedasconferringonthepersonaninetynineyearleaseholdinterestandnomore(3)forpurposesofthisarticle(a)abodycorporateshallberegardedasacitizenonlyifthebodycorporateiswhollyownedbyoneormorecitizensand(b)propertyheldintrustshallberegardedasbeingheldbyacitizenonlyifallofthebeneficialinterestofthetrustisheldbypersonswhoarecitizens(4)parliamentmayenactlegislationtomakefurtherprovisionfortheoperationofthisarticle"
@@ -1052,6 +1132,18 @@ def art69 : Text := law!"ensuresustainableexploitationutilisationmanagementandco
 theorem art69_ten_percent :
     art69.has 188 (law!"at least ten per cent of the land area of Kenya").fold = true := by decide
 
+/-- Article 75: 678 folded characters. -/
+def art75 : Text := law!"astateofficershallbehavewhetherinpublicandofficiallifeinprivatelifeorinassociationwithotherpersonsinamannerthatavoids(a)anyconflictbetweenpersonalinterestsandpublicorofficialduties(b)compromisinganypublicorofficialinterestinfavourofapersonalinterestor(c)demeaningtheofficetheofficerholds(2)apersonwhocontravenesclause(1)orarticle7677or78(2)(a)shallbesubjecttotheapplicabledisciplinaryprocedurefortherelevantofficeand(b)mayinaccordancewiththedisciplinaryprocedurereferredtoinparagraph(a)bedismissedorotherwiseremovedfromoffice(3)apersonwhohasbeendismissedorotherwiseremovedfromofficeforacontraventionoftheprovisionsspecifiedinclause(2)isdisqualifiedfromholdinganyotherstateoffice"
+
+theorem art75_conflict :
+    art75.has 120 (law!"any conflict between personal interests and public or official duties").fold = true := by decide
+theorem art75_compromising :
+    art75.has 183 (law!"compromising any public or official interest in favour of a personal interest").fold = true := by decide
+theorem art75_demeaning :
+    art75.has 254 (law!"demeaning the office the officer holds").fold = true := by decide
+theorem art75_disqualified :
+    art75.has 634 (law!"is disqualified from holding any other State office").fold = true := by decide
+
 /-- Article 77(3): 429 folded characters. -/
 def art77 : Text := law!"afulltimestateofficershallnotparticipateinanyothergainfulemployment(2)anyappointedstateofficershallnotholdofficeinapoliticalparty(3)aretiredstateofficerwhoisreceivingapensionfrompublicfundsshallnotholdmorethantwoconcurrentremunerativepositionsaschairpersondirectororemployeeof(a)acompanyownedorcontrolledbythestateor(b)astateorgan(4)aretiredstateofficershallnotreceiveremunerationfrompublicfundsotherthanascontemplatedinclause(3)"
 
@@ -1080,11 +1172,37 @@ theorem art78_judges :
 theorem art78_by_operation :
     art78.has 247 (law!"made a citizen of another country by operation of that country").fold = true := by decide
 
+/-- Article 80: 434 folded characters. -/
+def art80 : Text := law!"establishingproceduresandmechanismsfortheeffectiveadministrationofthischapter(b)prescribingthepenaltiesinadditiontothepenaltiesreferredtoinarticle75thatmaybeimposedforacontraventionofthischapter(c)providingfortheapplicationofthischapterwiththenecessarymodificationstopublicofficersand(d)makinganyotherprovisionnecessaryforensuringthepromotionoftheprinciplesofleadershipandintegrityreferredtointhischapterandtheenforcementofthischapter"
+
+theorem art80_procedures :
+    art80.has 0 (law!"establishing procedures and mechanisms for the effective administration of this Chapter").fold = true := by decide
+theorem art80_penalties :
+    art80.has 80 (law!"prescribing the penalties, in addition to the penalties referred to in Article 75").fold = true := by decide
+theorem art80_public_officers :
+    art80.has 197 (law!"providing for the application of this Chapter, with the necessary modifications, to public officers").fold = true := by decide
+theorem art80_other_provision :
+    art80.has 287 (law!"making any other provision necessary for ensuring the promotion of the principles of leadership and integrity").fold = true := by decide
+
 /-- Article 87(2): 354 folded characters. -/
 def art87 : Text := law!"parliamentshallenactlegislationtoestablishmechanismsfortimelysettlingofelectoraldisputes(2)petitionsconcerninganelectionotherthanapresidentialelectionshallbefiledwithintwentyeightdaysafterthedeclarationoftheelectionresultsbytheindependentelectoralandboundariescommission(3)serviceofapetitionmaybedirectorbyadvertisementinanewspaperwithnationalcirculation"
 
 theorem art87_petition_days :
     art87.has 162 (law!"within twenty-eight days after the declaration of the election results").fold = true := by decide
+
+/-- Article 109: 607 folded characters. -/
+def art109 : Text := law!"parliamentshallexerciseitslegislativepowerthroughbillspassedbyparliamentandassentedtobythepresident(2)anybillmayoriginateinthenationalassembly(3)abillnotconcerningcountygovernmentisconsideredonlyinthenationalassemblyandpassedinaccordancewitharticle122andthestandingordersoftheassembly(4)abillconcerningcountygovernmentmayoriginateinthenationalassemblyorthesenateandispassedinaccordancewitharticles110to113articles122and123andthestandingordersofthehouses(5)abillmaybeintroducedbyanymemberorcommitteeoftherelevanthouseofparliamentbutamoneybillmaybeintroducedonlyinthenationalassemblyinaccordancewitharticle114"
+
+theorem art109_through_bills :
+    art109.has 0 (law!"Parliament shall exercise its legislative power through Bills passed by Parliament").fold = true := by decide
+theorem art109_originate :
+    art109.has 102 (law!"Any Bill may originate in the National Assembly").fold = true := by decide
+theorem art109_not_county :
+    art109.has 145 (law!"A Bill not concerning county government is considered only in the National Assembly").fold = true := by decide
+theorem art109_county_both :
+    art109.has 287 (law!"A Bill concerning county government may originate in the National Assembly or the Senate").fold = true := by decide
+theorem art109_money_only :
+    art109.has 531 (law!"a money Bill may be introduced only in the National Assembly").fold = true := by decide
 
 /-- Article 110(5): 270 folded characters. -/
 def art110 : Text := law!"whenanybillconcerningcountygovernmenthasbeenpassedbyonehouseofparliamentthespeakerofthathouseshallreferittothespeakeroftheotherhouse(5)ifbothhousespassthebillinthesameformthespeakerofthehouseinwhichthebilloriginatedshallwithinsevendaysreferthebilltothepresidentforassent"

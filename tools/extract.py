@@ -39,6 +39,44 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art42",
+        "label": "Article 42",
+        "start": "Every person has the right to a clean and healthy environment",
+        "end": "to have obligations relating to the environment fulfilled under Article 70.",
+        "quotes": [
+            ("clean_healthy", "right to a clean and healthy environment"),
+            ("generations",
+             "protected for the benefit of present and future generations "
+             "through legislative and other measures"),
+            ("obligations",
+             "obligations relating to the environment fulfilled under Article 70"),
+        ],
+    },
+    {
+        "id": "art70",
+        "label": "Article 70",
+        "start": "If a person alleges that a right to a clean and healthy environment",
+        "end": "an applicant does not have to demonstrate that any person has "
+               "incurred loss or suffered injury.",
+        "quotes": [
+            ("apply_court",
+             "the person may apply to a court for redress in addition to any "
+             "other legal remedies"),
+            ("prevent",
+             "to prevent, stop or discontinue any act or omission that is harmful "
+             "to the environment"),
+            ("compel",
+             "to compel any public officer to take measures to prevent or "
+             "discontinue any act or omission"),
+            ("compensation",
+             "to provide compensation for any victim of a violation of the right "
+             "to a clean and healthy environment"),
+            ("no_loss",
+             "does not have to demonstrate that any person has incurred loss or "
+             "suffered injury"),
+        ],
+    },
+    {
         "id": "art43",
         "label": "Article 43",
         "start": "to the highest attainable standard of health",
@@ -156,6 +194,28 @@ ARTICLES = [
             ("gender_public_bodies",
              "not more than two-thirds of the members of elective public bodies "
              "shall be of the same gender"),
+        ],
+    },
+    {
+        "id": "art96",
+        "label": "Article 96",
+        "start": "The Senate represents the counties, and serves to protect the "
+                 "interests of the counties and their governments",
+        "end": "in accordance with Article 145.",
+        "quotes": [
+            ("represents", "The Senate represents the counties"),
+            ("law_making",
+             "The Senate participates in the law-making function of Parliament by "
+             "considering, debating and approving Bills concerning counties"),
+            ("allocation",
+             "The Senate determines the allocation of national revenue among "
+             "counties"),
+            ("oversight",
+             "exercises oversight over national revenue allocated to the county "
+             "governments"),
+            ("removal",
+             "considering and determining any resolution to remove the President "
+             "or Deputy President from office in accordance with Article 145"),
         ],
     },
     {
@@ -602,6 +662,65 @@ ARTICLES = [
             ("later_extension",
              "at least three-quarters of all the members of the National Assembly"),
             ("two_months", "for not longer than two months at a time"),
+        ],
+    },
+    {
+        "id": "art62",
+        "label": "Article 62",
+        "start": "land which at the effective date was unalienated government land",
+        "end": "Public land shall not be disposed of or otherwise used except in "
+               "terms of an Act of Parliament",
+        "quotes": [
+            ("unalienated",
+             "land which at the effective date was unalienated government land"),
+            ("state_organ",
+             "land lawfully held, used or occupied by any State organ"),
+            ("minerals", "all minerals and mineral oils as defined by law"),
+            ("territorial",
+             "the territorial sea, the exclusive economic zone and the sea bed"),
+            ("not_classified",
+             "any land not classified as private or community land under this "
+             "Constitution"),
+            ("county_classes", "clause (1) (a), (c), (d) or (e)"),
+            ("county_trust",
+             "shall vest in and be held by a county government in trust for the "
+             "people resident in the county"),
+            ("national_trust",
+             "shall vest in and be held by the national government in trust for "
+             "the people of Kenya"),
+            ("disposal",
+             "Public land shall not be disposed of or otherwise used except in "
+             "terms of an Act of Parliament"),
+        ],
+    },
+    {
+        "id": "art63",
+        "label": "Article 63",
+        "start": "Community land shall vest in and be held by communities identified "
+                 "on the basis of ethnicity, culture or similar community of interest",
+        "end": "Parliament shall enact legislation to give effect to this Article.",
+        "quotes": [
+            ("ethnicity",
+             "identified on the basis of ethnicity, culture or similar community "
+             "of interest"),
+            ("group_representatives",
+             "land lawfully registered in the name of group representatives"),
+            ("transferred",
+             "land lawfully transferred to a specific community by any process of "
+             "law"),
+            ("declared",
+             "any other land declared to be community land by an Act of Parliament"),
+            ("forests",
+             "lawfully held, managed or used by specific communities as community "
+             "forests, grazing areas or shrines"),
+            ("ancestral",
+             "ancestral lands and lands traditionally occupied by hunter-gatherer "
+             "communities"),
+            ("trust_land",
+             "lawfully held as trust land by the county governments"),
+            ("disposal",
+             "Community land shall not be disposed of or otherwise used except in "
+             "terms of legislation"),
         ],
     },
     {
@@ -1385,6 +1504,22 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art75",
+        "label": "Article 75",
+        "start": "A State officer shall behave, whether in public and official life",
+        "end": "is disqualified from holding any other State office.",
+        "quotes": [
+            ("conflict",
+             "any conflict between personal interests and public or official duties"),
+            ("compromising",
+             "compromising any public or official interest in favour of a personal "
+             "interest"),
+            ("demeaning", "demeaning the office the officer holds"),
+            ("disqualified",
+             "is disqualified from holding any other State office"),
+        ],
+    },
+    {
         "id": "art77",
         "label": "Article 77(3)",
         "start": "A full-time State officer shall not participate in any other gainful employment",
@@ -1426,6 +1561,27 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art80",
+        "label": "Article 80",
+        "start": "establishing procedures and mechanisms for the effective "
+                 "administration of this Chapter",
+        "end": "and the enforcement of this Chapter.",
+        "quotes": [
+            ("procedures",
+             "establishing procedures and mechanisms for the effective "
+             "administration of this Chapter"),
+            ("penalties",
+             "prescribing the penalties, in addition to the penalties referred to "
+             "in Article 75"),
+            ("public_officers",
+             "providing for the application of this Chapter, with the necessary "
+             "modifications, to public officers"),
+            ("other_provision",
+             "making any other provision necessary for ensuring the promotion of "
+             "the principles of leadership and integrity"),
+        ],
+    },
+    {
         "id": "art87",
         "label": "Article 87(2)",
         "start": "Parliament shall enact legislation to establish mechanisms for timely settling of electoral disputes",
@@ -1433,6 +1589,28 @@ ARTICLES = [
         "quotes": [
             ("petition_days",
              "within twenty-eight days after the declaration of the election results"),
+        ],
+    },
+    {
+        "id": "art109",
+        "label": "Article 109",
+        "start": "Parliament shall exercise its legislative power through Bills "
+                 "passed by Parliament and assented to by the President",
+        "end": "a money Bill may be introduced only in the National Assembly in "
+               "accordance with Article 114.",
+        "quotes": [
+            ("through_bills",
+             "Parliament shall exercise its legislative power through Bills passed "
+             "by Parliament"),
+            ("originate", "Any Bill may originate in the National Assembly"),
+            ("not_county",
+             "A Bill not concerning county government is considered only in the "
+             "National Assembly"),
+            ("county_both",
+             "A Bill concerning county government may originate in the National "
+             "Assembly or the Senate"),
+            ("money_only",
+             "a money Bill may be introduced only in the National Assembly"),
         ],
     },
     {
