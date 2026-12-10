@@ -398,7 +398,8 @@ verbatim.
   and prints 264 rows; Article 154 is cited by 132(1)(c). The misprint is
   recorded, not corrected in the PDF.
 - A header-doubling check over the 264 body slices finds no slice holding a
-  second article header. Seventeen slices run on to the next chapter heading
+  second article header (`tools/scans.py` re-runs it). Seventeen slices run on
+  to the next chapter heading
   (the chapters introduced by 3, 11, 18, 59, 72, 80, 92, 128, 158, 173, 200,
   231, 237, 247, 254, 257 and 260), because the heading sits between articles;
   that is why chapter names appear in the word scans.
@@ -407,8 +408,12 @@ verbatim.
   extractor's anchors. They were aimed at the articles still unmodelled; with
   all 264 modelled that set is empty, so the threshold vocabulary (per cent,
   half, quarter, two-thirds, majority), the supplemental vocabulary (quorum,
-  limit, minimum and maximum, quota, ratio, proportion, generations), the
-  numeral-and-period scan and a digit-plus-unit scan all now return nothing.
+  limit, minimum and maximum, quota, ratio, proportion, generations), a numeral
+  scan for a line that starts with a list marker, and a digit-plus-unit scan
+  all now return nothing.
+  They are kept in `tools/scans.py`: the default run scans the unmodelled
+  remainder, `--all` scans every article and `--article N` prints one slice's
+  hits with context.
   That is a consistency check, not a proof that no figure was missed. The
   earlier passes found the two date clauses now pinned (9(3), 101(1) restated
   by 136(2)(a)) and the one delegated threshold, 68(2)(c)(i)'s acreages,
@@ -680,6 +685,7 @@ constitution/
   tools/extract.py           PDF -> Source.lean, with the SHA-256 pin
   tools/articles.py          all 264 articles, the 154 TOC fix, coverage
   tools/citemap.py           the reference edges, cycles and a write order
+  tools/scans.py             the word-list audits and the header-doubling check
 ```
 
 ## How the chapters map to files
