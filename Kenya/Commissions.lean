@@ -1,7 +1,7 @@
 import Kenya.Finance
 
 /-!
-# Chapter Fifteen: commissions and independent offices
+# Chapters Fourteen and Fifteen: the Inspector-General and the commissions
 
 Article 245(6): the Inspector-General serves a single four-year term. Article
 250: each commission has at least three and at most nine members, and each member
