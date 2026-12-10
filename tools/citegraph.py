@@ -387,7 +387,7 @@ form button:hover{background:rgba(255,255,255,.14)}
 .hit{fill:transparent;pointer-events:all;cursor:pointer}
 svg.focus .edge{opacity:.06}
 svg.focus .edge.hot{opacity:.95;stroke-width:2.2;filter:url(#glow)}
-svg.focus .node{opacity:.22}
+svg.focus .node{opacity:.1}
 svg.focus .node.hot{opacity:1;filter:url(#glow)}
 svg.focus .rim{opacity:.35}
 svg.focus .rim.hot{opacity:1;filter:url(#glow)}
