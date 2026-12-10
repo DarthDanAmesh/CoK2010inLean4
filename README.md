@@ -295,6 +295,18 @@ verbatim.
   "153", a second row numbered 153. `tools/articles.py` renumbers the duplicate
   and prints 264 rows; Article 154 is cited by 132(1)(c). The misprint is
   recorded, not corrected in the PDF.
+- A header-doubling check over the 264 body slices finds no slice holding a
+  second article header. Seventeen slices run on to the next chapter heading
+  (the chapters introduced by 3, 11, 18, 59, 72, 80, 92, 128, 158, 173, 200,
+  231, 237, 247, 254, 257 and 260), because the heading sits between articles;
+  that is why chapter names appear in the word scans.
+- The word-list audits are curated lists, not proofs: they can miss a figure
+  phrased in words not listed, and they read body slices rather than the
+  extractor's anchors. A supplemental vocabulary (quorum, limit, minimum and
+  maximum, quota, ratio, proportion, generations) produced thirteen hits in
+  nine of the 167 articles; the only threshold is 68(2)'s delegation of
+  "minimum and maximum land holding acreages" to legislation, and 120's
+  "Quorum" is the swallowed heading of modelled 121.
 
 ## Build
 
