@@ -237,7 +237,7 @@ def render_svg(nodes, edges):
             f'stroke-width="1.6" opacity="0.38"/>'
         )
     for i, dpath in enumerate(chords):
-        out.append(f'<path class="ehit" data-i="{i}" d="{dpath}"/>')
+        out.append(f'<path class="ehit" data-i="{i}" d="{dpath}" fill="none"/>')
 
     # nodes, then larger invisible targets so a 3px dot is still clickable
     for nd in nodes:
@@ -252,7 +252,8 @@ def render_svg(nodes, edges):
     for nd in nodes:
         n = nd["id"]
         x, y = point(n, R, cx, cy)
-        out.append(f'<circle class="hit" data-n="{n}" cx="{x:.2f}" cy="{y:.2f}" r="8"/>')
+        out.append(f'<circle class="hit" data-n="{n}" cx="{x:.2f}" cy="{y:.2f}" '
+                   f'r="8" fill="none"/>')
 
     out.append(
         f'<text x="{cx}" y="1642" text-anchor="middle" font-size="20" '
