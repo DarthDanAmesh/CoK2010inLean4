@@ -9,10 +9,17 @@ Parliament, the rule of law, the diverse culture of the communities, and
 equitable recruitment by the security organs. 239 names the three organs, bars
 three kinds of partisan conduct, and subordinates them to civilian authority.
 240 seats nine office-holders on the National Security Council and gives it two
-powers of deployment. 241 establishes the Defence Forces and 243-245 the police.
+powers of deployment. 241 establishes the Defence Forces and 245-246 the police
+command and commission. 242 gives the National Intelligence Service two limbs —
+security and counter intelligence, and whatever legislation adds. 243 divides the
+National Police Service into the Kenya Police Service and the Administration
+Police Service, and 244 gives it five objects. 247 leaves other police services
+to an Act.
 
 What is not modelled: the definition's list of interests, the Council's
-procedure, the command structure, and when a deployment is approved.
+procedure, the command structure, and when a deployment is approved. Article
+247's supervision and command clauses state a rule with no list, so it is
+quotation coverage only.
 -/
 
 namespace Kenya
@@ -50,7 +57,30 @@ theorem the_council_is_nine : securityCouncilMembers = 9 := by decide
 
 theorem two_deployment_approvals : deploymentApprovals = 2 := by decide
 
+/-! ## Article 242: the National Intelligence Service -/
+
+/-- 242(2)(a)-(b): security and counter intelligence, and functions the
+legislation adds. -/
+def intelligenceFunctions : Nat := 2
+
+theorem two_intelligence_functions : intelligenceFunctions = 2 := by decide
+
+/-! ## Articles 243 and 244: the National Police Service -/
+
+/-- 243(2)(a)-(b): the Kenya Police Service and the Administration Police
+Service. -/
+def policeComponents : Nat := 2
+
+/-- 244(a)-(e): professionalism, integrity, rights, training, and public
+confidence. -/
+def policeObjects : Nat := 5
+
+theorem two_police_components : policeComponents = 2 := by decide
+
+theorem five_police_objects : policeObjects = 5 := by decide
+
 #eval s!"Article 238: national security is pursued under {securityPrinciples} principles"
+#eval s!"Article 242: {intelligenceFunctions} intelligence functions; 243: {policeComponents} police services, {policeObjects} objects"
 #eval s!"Article 239: {securityOrgans} organs, {partisanProhibitions} partisan prohibitions, subordinate to civilian authority"
 #eval s!"Article 240: National Security Council of {securityCouncilMembers}, {deploymentApprovals} deployment approvals"
 

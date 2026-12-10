@@ -2712,6 +2712,52 @@ def art241 : Text := law!"thereareestablishedthekenyadefenceforces(2)thedefencef
 theorem art241_three_commanders :
     art241.has 759 (law!"the three commanders of the defence forces").fold = true := by decide
 
+/-- Article 242: 261 folded characters. -/
+def art242 : Text := law!"thereisestablishedthenationalintelligenceservice(2)thenationalintelligenceservice(a)isresponsibleforsecurityintelligenceandcounterintelligencetoenhancenationalsecurityinaccordancewiththisconstitutionand(b)performsanyotherfunctionsprescribedbynationallegislation"
+
+theorem art242_established :
+    art242.has 0 (law!"There is established the National Intelligence Service").fold = true := by decide
+theorem art242_intelligence :
+    art242.has 100 (law!"security intelligence and counter intelligence to enhance national security").fold = true := by decide
+theorem art242_residual :
+    art242.has 205 (law!"performs any other functions prescribed by national legislation").fold = true := by decide
+
+/-- Article 243: 278 folded characters. -/
+def art243 : Text := law!"thereisestablishedthenationalpoliceservice(2)thenationalpoliceserviceconsistsof(a)thekenyapoliceserviceand(b)theadministrationpoliceservice(3)thenationalpoliceserviceisanationalserviceandshallfunctionthroughoutkenya(4)parliamentshallenactlegislationtogivefulleffecttothisarticle"
+
+theorem art243_police :
+    art243.has 0 (law!"There is established the National Police Service").fold = true := by decide
+theorem art243_kenya :
+    art243.has 82 (law!"the Kenya Police Service").fold = true := by decide
+theorem art243_administration :
+    art243.has 109 (law!"the Administration Police Service").fold = true := by decide
+theorem art243_national :
+    art243.has 166 (law!"is a national service and shall function throughout Kenya").fold = true := by decide
+theorem art243_legislation :
+    art243.has 218 (law!"Parliament shall enact legislation to give full effect to this Article").fold = true := by decide
+
+/-- Article 244: 423 folded characters. -/
+def art244 : Text := law!"thenationalpoliceserviceshall(a)striveforthehigheststandardsofprofessionalismanddisciplineamongitsmembers(b)preventcorruptionandpromoteandpracticetransparencyandaccountability(c)complywithconstitutionalstandardsofhumanrightsandfundamentalfreedoms(d)trainstafftothehighestpossiblestandardsofcompetenceandintegrityandtorespecthumanrightsandfundamentalfreedomsanddignityand(e)fosterandpromoterelationshipswiththebroadersociety"
+
+theorem art244_professionalism :
+    art244.has 32 (law!"strive for the highest standards of professionalism and discipline").fold = true := by decide
+theorem art244_corruption :
+    art244.has 108 (law!"prevent corruption and promote and practice transparency and accountability").fold = true := by decide
+theorem art244_rights :
+    art244.has 178 (law!"comply with constitutional standards of human rights and fundamental freedoms").fold = true := by decide
+theorem art244_train :
+    art244.has 249 (law!"train staff to the highest possible standards of competence and integrity").fold = true := by decide
+theorem art244_society :
+    art244.has 373 (law!"foster and promote relationships with the broader society").fold = true := by decide
+
+/-- Article 247: 151 folded characters. -/
+def art247 : Text := law!"parliamentmayenactlegislationestablishingotherpoliceservicesunderthesupervisionofthenationalpoliceserviceandthecommandoftheinspectorgeneraloftheservice"
+
+theorem art247_other :
+    art247.has 29 (law!"establishing other police services under the supervision of the National Police Service").fold = true := by decide
+theorem art247_command :
+    art247.has 108 (law!"the command of the Inspector-General of the Service").fold = true := by decide
+
 /-- Article 246(2): 825 folded characters. -/
 def art246 : Text := law!"thereisestablishedthenationalpoliceservicecommission(2)thecommissionconsistsof(a)thefollowingpersonseachappointedbythepresident(i)apersonwhoisqualifiedtobeappointedasahighcourtjudge(ii)tworetiredseniorpoliceofficersand(iii)threepersonsofintegritywhohaveservedthepublicwithdistinction(b)theinspectorgeneralofthenationalpoliceserviceand(c)bothdeputyinspectorsgeneralofthenationalpoliceservice(3)thecommissionshall(a)recruitandappointpersonstoholdoractinofficesintheserviceconfirmappointmentsanddeterminepromotionsandtransferswithinthenationalpoliceservice(b)observingdueprocessexercisedisciplinarycontroloverandremovepersonsholdingoractinginofficeswithintheserviceand(c)performanyotherfunctionsprescribedbynationallegislation(4)thecompositionofthenationalpoliceserviceshallreflecttheregionalandethnicdiversityofthepeopleofkenya"
 

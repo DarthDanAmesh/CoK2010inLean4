@@ -3731,6 +3731,69 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art242",
+        "label": "Article 242",
+        "start": "There is established the National Intelligence Service",
+        "end": "performs any other functions prescribed by national legislation.",
+        "quotes": [
+            ("established", "There is established the National Intelligence Service"),
+            ("intelligence",
+             "security intelligence and counter intelligence to enhance national "
+             "security"),
+            ("residual",
+             "performs any other functions prescribed by national legislation"),
+        ],
+    },
+    {
+        "id": "art243",
+        "label": "Article 243",
+        "start": "There is established the National Police Service. (2) The",
+        "end": "Parliament shall enact legislation to give full effect to this Article.",
+        "quotes": [
+            ("police", "There is established the National Police Service"),
+            ("kenya", "the Kenya Police Service"),
+            ("administration", "the Administration Police Service"),
+            ("national",
+             "is a national service and shall function throughout Kenya"),
+            ("legislation",
+             "Parliament shall enact legislation to give full effect to this "
+             "Article"),
+        ],
+    },
+    {
+        "id": "art244",
+        "label": "Article 244",
+        "start": "The National Police Service shall",
+        "end": "foster and promote relationships with the broader society.",
+        "quotes": [
+            ("professionalism",
+             "strive for the highest standards of professionalism and discipline"),
+            ("corruption",
+             "prevent corruption and promote and practice transparency and "
+             "accountability"),
+            ("rights",
+             "comply with constitutional standards of human rights and "
+             "fundamental freedoms"),
+            ("train",
+             "train staff to the highest possible standards of competence and "
+             "integrity"),
+            ("society",
+             "foster and promote relationships with the broader society"),
+        ],
+    },
+    {
+        "id": "art247",
+        "label": "Article 247",
+        "start": "Parliament may enact legislation establishing other police services",
+        "end": "and the command of the Inspector-General of the Service.",
+        "quotes": [
+            ("other",
+             "establishing other police services under the supervision of the "
+             "National Police Service"),
+            ("command", "the command of the Inspector-General of the Service"),
+        ],
+    },
+    {
         "id": "art246",
         "label": "Article 246(2)",
         "start": "There is established the National Police Service Commission",

@@ -9,7 +9,7 @@ The source is `../kenya_english_constitution_of_2010.pdf`, the Laws of Kenya
 text in force from 27 August 2010 (211 pages, 55,372 words), pinned by SHA-256.
 The Swahili PDF in the repository root is the 6 May 2010 draft for approval, so
 it is not used here. `tools/articles.py` lists all 264 articles and marks the
-229 the model covers and the 35 it does not; it fails unless the table of
+233 the model covers and the 31 it does not; it fails unless the table of
 contents and the body headers both yield Articles 1 to 264. `tools/citemap.py`
 prints the reference edges among the unmodelled articles, any cycles, and a
 write order that puts dependencies first.
@@ -76,6 +76,7 @@ write order that puts dependencies first.
 | 211, 213, 215, 217, 218, 221–223, 225, 228, 229, 230, 233 | allocation resolution, revenue bills, stopped transfers, finance officers | `resolutionAmendmentVotes` = 233, `craMembers` = 9, `srcMembers` = 14 |
 | 201, 202, 206, 207, 209, 210, 212, 216, 220, 226, 227 | five principles of public finance; two kinds of additional allocation; two exclusions and three exits at the Consolidated Fund, two county routes; four national and three county taxes, two waiver duties; two borrowing conditions; two recommendation fronts and three aims; three budget contents, two accounting duties, five procurement principles and four framework items | `publicFinancePrinciples` = 5, `additionalAllocationModes` = 2, `consolidatedFundExceptions` = 2, `consolidatedFundWithdrawalModes` = 3, `countyWithdrawalRoutes` = 2, `nationalTaxes` = 4, `countyTaxes` = 3, `taxWaiverDuties` = 2, `countyBorrowingConditions` = 2, `craRecommendationRecipients` = 2, `craRecommendationAims` = 3, `budgetContents` = 3, `accountingDuties` = 2, `procurementPrinciples` = 5, `procurementFrameworkItems` = 4 |
 | 234–237 | ten Commission functions out of four exempt commissions; three county staffing duties; two protected rights; six Teachers Service Commission functions and three duties | `publicServiceCommissionFunctions` = 10, `pscExemptCommissions` = 4, `countyStaffingDuties` = 3, `protectedOfficerRights` = 2, `teachersCommissionFunctions` = 6, `teachersCommissionDuties` = 3 |
+| 242–244 | two intelligence functions; two police services and five police objects | `intelligenceFunctions` = 2, `policeComponents` = 2, `policeObjects` = 5 |
 | 241, 245, 246, 250, 251 | the Defence Council, the Inspector-General, the police commission | `defenceCommanders` = 3, `igTermYears` = 4, `npscMembers` = 9 |
 | 255–257 | referendum, parliamentary and popular amendment | `countiesInHalf` = 24, `amendmentVotes` = 233, `initiativeVoters` = 1000000 |
 | 259, 260 | the last day counts, short periods skip Sundays; adult, child, youth, financial year | `countsSundays`, `adultAge` = 18, `youthCeiling` = 35 |
@@ -153,6 +154,7 @@ Article 237: Teachers Service Commission 6 functions, 3 duties
 Article 238: national security is pursued under 4 principles
 Article 239: 3 organs, 3 partisan prohibitions, subordinate to civilian authority
 Article 240: National Security Council of 9, 2 deployment approvals
+Article 242: 2 intelligence functions; 243: 2 police services, 5 objects
 Article 108: 2 party leaders, ranked after the Speaker in 3 places
 Article 134: 6 powers withheld across 2 temporary periods
 Article 147: 3 Deputy President functions, 0 other offices
@@ -232,7 +234,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-921 such theorems for the articles and 49 for the Fifth Schedule's rows: 970 in
+936 such theorems for the articles and 49 for the Fifth Schedule's rows: 985 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -389,16 +391,16 @@ verbatim.
   that is why chapter names appear in the word scans.
 - The word-list audits are curated lists, not proofs: they can miss a figure
   phrased in words not listed, and they read body slices rather than the
-  extractor's anchors. Over the 35 unmodelled articles the threshold vocabulary
+  extractor's anchors. Over the 31 unmodelled articles the threshold vocabulary
   (per cent, half, quarter, two-thirds, majority) returns no hit at all. The
   supplemental vocabulary (quorum, limit, minimum and maximum, quota, ratio,
   proportion, generations) returns one, a cross-reference rather than a
   figure: 12's "the limits provided or permitted by this Constitution". The
-  numeral-and-period scan returns 12 hits in 12 of the 35, and none is a
-  cardinal figure: chapter headings caught at slice ends (3, 11, 18, 72, 247,
-  254), Schedule references in the text (6's First, 74's Third, 262's
+  numeral-and-period scan returns 11 hits in 11 of the 31, and none is a
+  cardinal figure: chapter headings caught at slice ends (3, 11, 18, 72, 254),
+  Schedule references in the text (6's First, 74's Third, 262's
   and 264's Sixth), a chapter reference (79's "Chapter Fifteen"), and "any one
-  or more" (258). A digit-plus-unit scan of the same 35 returns nothing.
+  or more" (258). A digit-plus-unit scan of the same 31 returns nothing.
   The one threshold the wider pass found, 68(2)'s delegated acreages, is now
   modelled; 90's "in proportion" and 120's "Quorum" heading became modelled
   with their articles, as did 220 and 224's annual budgets.
@@ -521,6 +523,10 @@ verbatim.
   fourth exclusion as a second "(b)" where a fourth letter is meant, so the
   model counts the four commissions named inside (c) and quotes the
   mislettered clause rather than counting it.
+- Chapter Fourteen adds 242(2)(a)-(b), 243(2)(a)-(b) and 244(a)-(e). 242's
+  second limb is "any other functions prescribed by national legislation" but
+  it is lettered, so it is counted like 92(i). 247 hands other police services
+  to an Act and states no list.
 - A figure the Constitution hands to legislation is a `Figure`, not a `Nat`
   (`Kenya/Structure.lean`): 68(2)(c)(i)'s acreages are `delegated`, and the
   theorem `the_acreages_are_delegated` says the value is `none`. A duty with no
@@ -553,7 +559,7 @@ constitution/
   Kenya.lean                 root import
   Kenya/Text.lean            base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean          GENERATED from the PDF by tools/extract.py,
-                             970 quotation theorems
+                             985 quotation theorems
   Kenya/Structure.lean       stated versus delegated figures; a delegated
                              figure carries no value, 2 theorems
   Kenya/Constitution.lean    members, caps, quorum, clocks, revenue floors,
@@ -616,9 +622,10 @@ constitution/
                              emergency, 66 theorems
   Kenya/Schedule.lean        Fifth Schedule counts and the 261 clock,
                              21 theorems
-  Kenya/Security.lean        Articles 238-240: national security, its four
-                             principles, the three organs and the nine-member
-                             Council, 5 theorems
+  Kenya/Security.lean        Articles 238-244 and 247: national security, its
+                             four principles, the three organs, the nine-member
+                             Council, intelligence, the police service and its
+                             objects, 8 theorems
   Kenya/Transition.lean      Sixth Schedule: the transitional clocks and the
                              converted lease, 13 theorems
   tools/extract.py           PDF -> Source.lean, with the SHA-256 pin
@@ -626,7 +633,7 @@ constitution/
   tools/citemap.py           the reference edges, cycles and a write order
 ```
 
-## Where the remaining 35 live
+## Where the remaining 31 live
 
 The layout is thematic, not one file per chapter. A chapter is split only where
 its articles already belong to different themes (Chapter 4's rights sit in
@@ -640,7 +647,6 @@ articles it takes.
 | 1-3 | 1-8, 11-13, 16, 18 | `Constitution.lean` | Q |
 | 5 | 60, 61, 64, 66, 67, 71, 72 | `Land.lean` | E: 60, 61, 64, 67; Q: 66, 71, 72 |
 | 6 | 73, 74, 79 | `Ethics.lean` | Q |
-| 14 | 242-244, 247 | `Security.lean` | Q |
 | 15 | 248, 249, 252-254 | `Commissions.lean` | Q |
 | 17 | 258 | `Amendment.lean` | Q |
 | 18 | 262, 264 | `Transition.lean` | Q |
@@ -650,7 +656,7 @@ only. `D` — a figure handed to an Act — does not occur in the remainder: eve
 remaining "Parliament shall enact legislation" clause is a duty with no number,
 so `Figure.delegated` would misrepresent it. The kinds are a working
 classification from reading the clauses. Chapters Four, Seven, Eight, Nine, Ten,
-Eleven, Twelve and Thirteen are now fully covered: the readings found three "in particular"
+Eleven, Twelve, Thirteen and Fourteen are now fully covered: the readings found three "in particular"
 lists (184(1), 190(4), 200(2)) and one "including" list (189(4)) in Chapter
 Eleven, and "including" lists in 23(3), 32(2) and 21(3) of Chapter Four, all
 quoted without a count. Chapter Seven's 82-92 and Chapter Eight's 93-128 are
