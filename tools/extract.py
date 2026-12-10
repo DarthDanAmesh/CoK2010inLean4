@@ -28,6 +28,20 @@ HEADER = re.compile(r"Constitution\s+of\s+Kenya,\s*2010\s+\d+")
 
 ARTICLES = [
     {
+        "id": "art25",
+        "label": "Article 25",
+        "start": "Despite any other provision in this Constitution, the following rights and fundamental freedoms shall not be limited",
+        "end": "the right to an order of habeas corpus.",
+        "quotes": [
+            ("torture",
+             "freedom from torture and cruel, inhuman or degrading treatment or "
+             "punishment"),
+            ("slavery", "freedom from slavery or servitude"),
+            ("fair_trial", "the right to a fair trial"),
+            ("habeas", "the right to an order of habeas corpus"),
+        ],
+    },
+    {
         "id": "art27",
         "label": "Article 27(8)",
         "start": "In addition to the measures contemplated in clause (6)",
@@ -36,6 +50,26 @@ ARTICLES = [
             ("gender_elective_or_appointive",
              "not more than two-thirds of the members of elective or appointive "
              "bodies shall be of the same gender"),
+        ],
+    },
+    {
+        "id": "art38",
+        "label": "Article 38",
+        "start": "Every citizen is free to make political choices",
+        "end": "and, if elected, to hold office.",
+        "quotes": [
+            ("form",
+             "to form, or participate in forming, a political party"),
+            ("participate",
+             "to participate in the activities of, or recruit members for, a "
+             "political party"),
+            ("campaign", "to campaign for a political party or cause"),
+            ("elections",
+             "free, fair and regular elections based on universal suffrage"),
+            ("register", "to be registered as a voter"),
+            ("secret_ballot",
+             "to vote by secret ballot in any election or referendum"),
+            ("candidacy", "to be a candidate for public office"),
         ],
     },
     {
@@ -165,6 +199,40 @@ ARTICLES = [
             ("friend",
              "may, with the leave of the court, appear as a friend of the "
              "court"),
+        ],
+    },
+    {
+        "id": "art29",
+        "label": "Article 29",
+        "start": "Every person has the right to freedom and security of the person",
+        "end": "treated or punished in a cruel, inhuman or degrading manner.",
+        "quotes": [
+            ("arbitrary", "deprived of freedom arbitrarily or without just cause"),
+            ("detention",
+             "detained without trial, except during a state of emergency"),
+            ("violence",
+             "subjected to any form of violence from either public or private "
+             "sources"),
+            ("torture",
+             "subjected to torture in any manner, whether physical or "
+             "psychological"),
+            ("corporal", "subjected to corporal punishment"),
+            ("cruel",
+             "treated or punished in a cruel, inhuman or degrading manner"),
+        ],
+    },
+    {
+        "id": "art31",
+        "label": "Article 31",
+        "start": "Every person has the right to privacy",
+        "end": "the privacy of their communications infringed.",
+        "quotes": [
+            ("search", "their person, home or property searched"),
+            ("seize", "their possessions seized"),
+            ("information",
+             "information relating to their family or private affairs "
+             "unnecessarily required or revealed"),
+            ("communications", "the privacy of their communications infringed"),
         ],
     },
     {
@@ -548,6 +616,37 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art176",
+        "label": "Article 176",
+        "start": "There shall be a county government for each county",
+        "end": "to the extent that it is efficient and practicable to do so.",
+        "quotes": [
+            ("consists",
+             "consisting of a county assembly and a county executive"),
+            ("decentralise",
+             "decentralise its functions and the provision of its services"),
+        ],
+    },
+    {
+        "id": "art178",
+        "label": "Article 178",
+        "start": "Each county assembly shall have a speaker",
+        "end": "election and removal from office of speakers of the county assemblies.",
+        "quotes": [
+            ("speaker",
+             "a speaker elected by the county assembly from among persons who are "
+             "not members of the assembly"),
+            ("presiding",
+             "a sitting of the county assembly shall be presided over by"),
+            ("absence",
+             "in the absence of the speaker, another member of the assembly "
+             "elected by the assembly"),
+            ("legislation",
+             "Parliament shall enact legislation providing for the election and "
+             "removal from office of speakers"),
+        ],
+    },
+    {
         "id": "art177",
         "label": "Article 177",
         "start": "A county assembly consists of",
@@ -636,6 +735,37 @@ ARTICLES = [
             ("marriage", "married to a citizen for a period of at least seven years"),
             ("residence",
              "lawfully resident in Kenya for a continuous period of at least seven years"),
+        ],
+    },
+    {
+        "id": "art46",
+        "label": "Article 46",
+        "start": "Consumers have the right",
+        "end": "compensation for loss or injury arising from defects in goods or services.",
+        "quotes": [
+            ("quality", "goods and services of reasonable quality"),
+            ("information",
+             "information necessary for them to gain full benefit from goods and "
+             "services"),
+            ("protection",
+             "the protection of their health, safety, and economic interests"),
+            ("compensation",
+             "compensation for loss or injury arising from defects in goods or "
+             "services"),
+        ],
+    },
+    {
+        "id": "art47",
+        "label": "Article 47",
+        "start": "Every person has the right to administrative action",
+        "end": "promote efficient administration.",
+        "quotes": [
+            ("qualities",
+             "expeditious, efficient, lawful, reasonable and procedurally fair"),
+            ("reasons", "to be given written reasons for the action"),
+            ("review",
+             "provide for the review of administrative action by a court"),
+            ("efficient", "promote efficient administration"),
         ],
     },
     {
@@ -1281,6 +1411,48 @@ ARTICLES = [
             ("half_term", "more than two and a half years remain"),
             ("vacancy_election",
              "within sixty days after the speaker assumes the office"),
+        ],
+    },
+    {
+        "id": "art183",
+        "label": "Article 183",
+        "start": "A county executive committee shall",
+        "end": "full and regular reports on matters relating to the county.",
+        "quotes": [
+            ("county_legislation", "implement county legislation"),
+            ("national_legislation",
+             "implement, within the county, national legislation to the extent "
+             "that the legislation so requires"),
+            ("coordinate",
+             "manage and coordinate the functions of the county administration "
+             "and its departments"),
+            ("other",
+             "perform any other functions conferred on it by this Constitution "
+             "or national legislation"),
+            ("reports",
+             "provide the county assembly with full and regular reports on "
+             "matters relating to the county"),
+        ],
+    },
+    {
+        "id": "art187",
+        "label": "Article 187",
+        "start": "A function or power of government at one level may be transferred",
+        "end": "assigned by the Fourth Schedule.",
+        "quotes": [
+            ("effective",
+             "the function or power would be more effectively performed or "
+             "exercised by the receiving government"),
+            ("not_prohibited",
+             "is not prohibited by the legislation under which it is to be "
+             "performed or exercised"),
+            ("resources",
+             "arrangements shall be put in place to ensure that the resources "
+             "necessary for the performance of the function"),
+            ("responsibility",
+             "constitutional responsibility for the performance of the function "
+             "or exercise of the power shall remain with the government to which "
+             "it is assigned by the Fourth Schedule"),
         ],
     },
     {

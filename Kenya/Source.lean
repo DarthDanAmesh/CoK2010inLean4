@@ -16,11 +16,41 @@ namespace Kenya
 /-- SHA-256 of the PDF these passages were cut from. -/
 def sourceDigest : String := "b6ae15e0ee1f6f8b727df0aa28a4d128d2d305b5921bd6d9e42e07322c5c5c69"
 
+/-- Article 25: 259 folded characters. -/
+def art25 : Text := law!"despiteanyotherprovisioninthisconstitutionthefollowingrightsandfundamentalfreedomsshallnotbelimited(a)freedomfromtortureandcruelinhumanordegradingtreatmentorpunishment(b)freedomfromslaveryorservitude(c)therighttoafairtrialand(d)therighttoanorderofhabeascorpus"
+
+theorem art25_torture :
+    art25.has 102 (law!"freedom from torture and cruel, inhuman or degrading treatment or punishment").fold = true := by decide
+theorem art25_slavery :
+    art25.has 170 (law!"freedom from slavery or servitude").fold = true := by decide
+theorem art25_fair_trial :
+    art25.has 202 (law!"the right to a fair trial").fold = true := by decide
+theorem art25_habeas :
+    art25.has 228 (law!"the right to an order of habeas corpus").fold = true := by decide
+
 /-- Article 27(8): 199 folded characters. -/
 def art27 : Text := law!"inadditiontothemeasurescontemplatedinclause(6)thestateshalltakelegislativeandothermeasurestoimplementtheprinciplethatnotmorethantwothirdsofthemembersofelectiveorappointivebodiesshallbeofthesamegender"
 
 theorem art27_gender_elective_or_appointive :
     art27.has 117 (law!"not more than two-thirds of the members of elective or appointive bodies shall be of the same gender").fold = true := by decide
+
+/-- Article 38: 710 folded characters. -/
+def art38 : Text := law!"everycitizenisfreetomakepoliticalchoiceswhichincludestheright(a)toformorparticipateinformingapoliticalparty(b)toparticipateintheactivitiesoforrecruitmembersforapoliticalpartyor(c)tocampaignforapoliticalpartyorcause(2)everycitizenhastherighttofreefairandregularelectionsbasedonuniversalsuffrageandthefreeexpressionofthewilloftheelectorsfor(a)anyelectivepublicbodyorofficeestablishedunderthisconstitutionor(b)anyofficeofanypoliticalpartyofwhichthecitizenisamember(3)everyadultcitizenhastherightwithoutunreasonablerestrictions(a)toberegisteredasavoter(b)tovotebysecretballotinanyelectionorreferendumand(c)tobeacandidateforpublicofficeorofficewithinapoliticalpartyofwhichthecitizenisamemberandifelectedtoholdoffice"
+
+theorem art38_form :
+    art38.has 64 (law!"to form, or participate in forming, a political party").fold = true := by decide
+theorem art38_participate :
+    art38.has 110 (law!"to participate in the activities of, or recruit members for, a political party").fold = true := by decide
+theorem art38_campaign :
+    art38.has 179 (law!"to campaign for a political party or cause").fold = true := by decide
+theorem art38_elections :
+    art38.has 242 (law!"free, fair and regular elections based on universal suffrage").fold = true := by decide
+theorem art38_register :
+    art38.has 526 (law!"to be registered as a voter").fold = true := by decide
+theorem art38_secret_ballot :
+    art38.has 551 (law!"to vote by secret ballot in any election or referendum").fold = true := by decide
+theorem art38_candidacy :
+    art38.has 602 (law!"to be a candidate for public office").fold = true := by decide
 
 /-- Article 42: 290 folded characters. -/
 def art42 : Text := law!"everypersonhastherighttoacleanandhealthyenvironmentwhichincludestheright(a)tohavetheenvironmentprotectedforthebenefitofpresentandfuturegenerationsthroughlegislativeandothermeasuresparticularlythosecontemplatedinarticle69and(b)tohaveobligationsrelatingtotheenvironmentfulfilledunderarticle70"
@@ -125,6 +155,34 @@ theorem art22_not_restricted :
     art22.has 936 (law!"shall not be unreasonably restricted by procedural technicalities").fold = true := by decide
 theorem art22_friend :
     art22.has 1049 (law!"may, with the leave of the court, appear as a friend of the court").fold = true := by decide
+
+/-- Article 29: 436 folded characters. -/
+def art29 : Text := law!"everypersonhastherighttofreedomandsecurityofthepersonwhichincludestherightnottobe(a)deprivedoffreedomarbitrarilyorwithoutjustcause(b)detainedwithouttrialexceptduringastateofemergencyinwhichcasethedetentionissubjecttoarticle58(c)subjectedtoanyformofviolencefromeitherpublicorprivatesources(d)subjectedtotortureinanymannerwhetherphysicalorpsychological(e)subjectedtocorporalpunishmentor(f)treatedorpunishedinacruelinhumanordegradingmanner"
+
+theorem art29_arbitrary :
+    art29.has 84 (law!"deprived of freedom arbitrarily or without just cause").fold = true := by decide
+theorem art29_detention :
+    art29.has 133 (law!"detained without trial, except during a state of emergency").fold = true := by decide
+theorem art29_violence :
+    art29.has 228 (law!"subjected to any form of violence from either public or private sources").fold = true := by decide
+theorem art29_torture :
+    art29.has 291 (law!"subjected to torture in any manner, whether physical or psychological").fold = true := by decide
+theorem art29_corporal :
+    art29.has 353 (law!"subjected to corporal punishment").fold = true := by decide
+theorem art29_cruel :
+    art29.has 387 (law!"treated or punished in a cruel, inhuman or degrading manner").fold = true := by decide
+
+/-- Article 31: 249 folded characters. -/
+def art31 : Text := law!"everypersonhastherighttoprivacywhichincludestherightnottohave(a)theirpersonhomeorpropertysearched(b)theirpossessionsseized(c)informationrelatingtotheirfamilyorprivateaffairsunnecessarilyrequiredorrevealedor(d)theprivacyoftheircommunicationsinfringed"
+
+theorem art31_search :
+    art31.has 64 (law!"their person, home or property searched").fold = true := by decide
+theorem art31_seize :
+    art31.has 100 (law!"their possessions seized").fold = true := by decide
+theorem art31_information :
+    art31.has 125 (law!"information relating to their family or private affairs unnecessarily required or revealed").fold = true := by decide
+theorem art31_communications :
+    art31.has 209 (law!"the privacy of their communications infringed").fold = true := by decide
 
 /-- Article 33: 563 folded characters. -/
 def art33 : Text := law!"everypersonhastherighttofreedomofexpressionwhichincludes(a)freedomtoseekreceiveorimpartinformationorideas(b)freedomofartisticcreativityand(c)academicfreedomandfreedomofscientificresearch(2)therighttofreedomofexpressiondoesnotextendto(a)propagandaforwar(b)incitementtoviolence(c)hatespeechor(d)advocacyofhatredthat(i)constitutesethnicincitementvilificationofothersorincitementtocauseharmor(ii)isbasedonanygroundofdiscriminationspecifiedorcontemplatedinarticle27(4)(3)intheexerciseoftherighttofreedomofexpressioneverypersonshallrespecttherightsandreputationofothers"
@@ -396,6 +454,26 @@ theorem art168_appeal_expiry :
 theorem art168_appeal_completion :
     art168.has 2294 (law!"the completion of all rights of appeal in any proceedings allowed for under clause (8)").fold = true := by decide
 
+/-- Article 176: 217 folded characters. -/
+def art176 : Text := law!"thereshallbeacountygovernmentforeachcountyconsistingofacountyassemblyandacountyexecutive(2)everycountygovernmentshalldecentraliseitsfunctionsandtheprovisionofitsservicestotheextentthatitisefficientandpracticabletodoso"
+
+theorem art176_consists :
+    art176.has 42 (law!"consisting of a county assembly and a county executive").fold = true := by decide
+theorem art176_decentralise :
+    art176.has 117 (law!"decentralise its functions and the provision of its services").fold = true := by decide
+
+/-- Article 178: 366 folded characters. -/
+def art178 : Text := law!"eachcountyassemblyshallhaveaspeakerelectedbythecountyassemblyfromamongpersonswhoarenotmembersoftheassembly(2)asittingofthecountyassemblyshallbepresidedoverby(a)thespeakeroftheassemblyor(b)intheabsenceofthespeakeranothermemberoftheassemblyelectedbytheassembly(3)parliamentshallenactlegislationprovidingfortheelectionandremovalfromofficeofspeakersofthecountyassemblies"
+
+theorem art178_speaker :
+    art178.has 27 (law!"a speaker elected by the county assembly from among persons who are not members of the assembly").fold = true := by decide
+theorem art178_presiding :
+    art178.has 109 (law!"a sitting of the county assembly shall be presided over by").fold = true := by decide
+theorem art178_absence :
+    art178.has 188 (law!"in the absence of the speaker, another member of the assembly elected by the assembly").fold = true := by decide
+theorem art178_legislation :
+    art178.has 261 (law!"Parliament shall enact legislation providing for the election and removal from office of speakers").fold = true := by decide
+
 /-- Article 177: 841 folded characters. -/
 def art177 : Text := law!"acountyassemblyconsistsof(a)memberselectedbytheregisteredvotersofthewardseachwardconstitutingasinglememberconstituencyonthesamedayasageneralelectionofmembersofparliamentbeingthesecondtuesdayinaugustineveryfifthyear(b)thenumberofspecialseatmembersnecessarytoensurethatnomorethantwothirdsofthemembershipoftheassemblyareofthesamegender(c)thenumberofmembersofmarginalisedgroupsincludingpersonswithdisabilitiesandtheyouthprescribedbyanactofparliamentand(d)thespeakerwhoisanexofficiomember(2)thememberscontemplatedinclause(1)(b)and(c)shallineachcasebenominatedbypoliticalpartiesinproportiontotheseatsreceivedinthatelectioninthatcountybyeachpoliticalpartyunderparagraph(a)inaccordancewitharticle90(3)thefillingofspecialseatsunderclause(1)(b)shallbedeterminedafterdeclarationofelectedmembersfromeachward(4)acountyassemblyiselectedforatermoffiveyears"
 
@@ -453,6 +531,30 @@ theorem art15_marriage :
     art15.has 17 (law!"married to a citizen for a period of at least seven years").fold = true := by decide
 theorem art15_residence :
     art15.has 130 (law!"lawfully resident in Kenya for a continuous period of at least seven years").fold = true := by decide
+
+/-- Article 46: 260 folded characters. -/
+def art46 : Text := law!"consumershavetheright(a)togoodsandservicesofreasonablequality(b)totheinformationnecessaryforthemtogainfullbenefitfromgoodsandservices(c)totheprotectionoftheirhealthsafetyandeconomicinterestsand(d)tocompensationforlossorinjuryarisingfromdefectsingoodsorservices"
+
+theorem art46_quality :
+    art46.has 26 (law!"goods and services of reasonable quality").fold = true := by decide
+theorem art46_information :
+    art46.has 69 (law!"information necessary for them to gain full benefit from goods and services").fold = true := by decide
+theorem art46_protection :
+    art46.has 138 (law!"the protection of their health, safety, and economic interests").fold = true := by decide
+theorem art46_compensation :
+    art46.has 198 (law!"compensation for loss or injury arising from defects in goods or services").fold = true := by decide
+
+/-- Article 47: 487 folded characters. -/
+def art47 : Text := law!"everypersonhastherighttoadministrativeactionthatisexpeditiousefficientlawfulreasonableandprocedurallyfair(2)ifarightorfundamentalfreedomofapersonhasbeenorislikelytobeadverselyaffectedbyadministrativeactionthepersonhastherighttobegivenwrittenreasonsfortheaction(3)parliamentshallenactlegislationtogiveeffecttotherightsinclause(1)andthatlegislationshall(a)provideforthereviewofadministrativeactionbyacourtorifappropriateanindependentandimpartialtribunaland(b)promoteefficientadministration"
+
+theorem art47_qualities :
+    art47.has 50 (law!"expeditious, efficient, lawful, reasonable and procedurally fair").fold = true := by decide
+theorem art47_reasons :
+    art47.has 225 (law!"to be given written reasons for the action").fold = true := by decide
+theorem art47_review :
+    art47.has 354 (law!"provide for the review of administrative action by a court").fold = true := by decide
+theorem art47_efficient :
+    art47.has 457 (law!"promote efficient administration").fold = true := by decide
 
 /-- Article 49(1)-(2): 968 folded characters. -/
 def art49 : Text := law!"anarrestedpersonhastheright(a)tobeinformedpromptlyinlanguagethatthepersonunderstandsof(i)thereasonforthearrest(ii)therighttoremainsilentand(iii)theconsequencesofnotremainingsilent(b)toremainsilent(c)tocommunicatewithanadvocateandotherpersonswhoseassistanceisnecessary(d)nottobecompelledtomakeanyconfessionoradmissionthatcouldbeusedinevidenceagainsttheperson(e)tobeheldseparatelyfrompersonswhoareservingasentence(f)tobebroughtbeforeacourtassoonasreasonablypossiblebutnotlaterthan(i)twentyfourhoursafterbeingarrestedor(ii)ifthetwentyfourhoursendsoutsideordinarycourthoursoronadaythatisnotanordinarycourtdaytheendofthenextcourtday(g)atthefirstcourtappearancetobechargedorinformedofthereasonforthedetentioncontinuingortobereleasedand(h)tobereleasedonbondorbailonreasonableconditionspendingachargeortrialunlesstherearecompellingreasonsnottobereleased(2)apersonshallnotberemandedincustodyforanoffenceiftheoffenceispunishablebyafineonlyorbyimprisonmentfornotmorethansixmonths"
@@ -937,6 +1039,32 @@ theorem art182_half_term :
     art182.has 644 (law!"more than two and a half years remain").fold = true := by decide
 theorem art182_vacancy_election :
     art182.has 1079 (law!"within sixty days after the speaker assumes the office").fold = true := by decide
+
+/-- Article 183: 506 folded characters. -/
+def art183 : Text := law!"acountyexecutivecommitteeshall(a)implementcountylegislation(b)implementwithinthecountynationallegislationtotheextentthatthelegislationsorequires(c)manageandcoordinatethefunctionsofthecountyadministrationanditsdepartmentsand(d)performanyotherfunctionsconferredonitbythisconstitutionornationallegislation(2)acountyexecutivecommitteemayprepareproposedlegislationforconsiderationbythecountyassembly(3)thecountyexecutivecommitteeshallprovidethecountyassemblywithfullandregularreportsonmattersrelatingtothecounty"
+
+theorem art183_county_legislation :
+    art183.has 33 (law!"implement county legislation").fold = true := by decide
+theorem art183_national_legislation :
+    art183.has 62 (law!"implement, within the county, national legislation to the extent that the legislation so requires").fold = true := by decide
+theorem art183_coordinate :
+    art183.has 147 (law!"manage and coordinate the functions of the county administration and its departments").fold = true := by decide
+theorem art183_other :
+    art183.has 226 (law!"perform any other functions conferred on it by this Constitution or national legislation").fold = true := by decide
+theorem art183_reports :
+    art183.has 429 (law!"provide the county assembly with full and regular reports on matters relating to the county").fold = true := by decide
+
+/-- Article 187: 675 folded characters. -/
+def art187 : Text := law!"afunctionorpowerofgovernmentatonelevelmaybetransferredtoagovernmentattheotherlevelbyagreementbetweenthegovernmentsif(a)thefunctionorpowerwouldbemoreeffectivelyperformedorexercisedbythereceivinggovernmentand(b)thetransferofthefunctionorpowerisnotprohibitedbythelegislationunderwhichitistobeperformedorexercised(2)ifafunctionorpoweristransferredfromagovernmentatoneleveltoagovernmentattheotherlevel(a)arrangementsshallbeputinplacetoensurethattheresourcesnecessaryfortheperformanceofthefunctionorexerciseofthepoweraretransferredand(b)constitutionalresponsibilityfortheperformanceofthefunctionorexerciseofthepowershallremainwiththegovernmenttowhichitisassignedbythefourthschedule"
+
+theorem art187_effective :
+    art187.has 119 (law!"the function or power would be more effectively performed or exercised by the receiving government").fold = true := by decide
+theorem art187_not_prohibited :
+    art187.has 240 (law!"is not prohibited by the legislation under which it is to be performed or exercised").fold = true := by decide
+theorem art187_resources :
+    art187.has 399 (law!"arrangements shall be put in place to ensure that the resources necessary for the performance of the function").fold = true := by decide
+theorem art187_responsibility :
+    art187.has 531 (law!"constitutional responsibility for the performance of the function or exercise of the power shall remain with the government to which it is assigned by the Fourth Schedule").fold = true := by decide
 
 /-- Article 188(1)(b): 573 folded characters. -/
 def art188 : Text := law!"theboundariesofacountymaybealteredonlybyaresolution(a)recommendedbyanindependentcommissionsetupforthatpurposebyparliamentand(b)passedby(i)thenationalassemblywiththesupportofatleasttwothirdsofallofthemembersoftheassemblyand(ii)thesenatewiththesupportofatleasttwothirdsofallofthecountydelegations(2)theboundariesofacountymaybealteredtotakeintoaccount(a)populationdensityanddemographictrends(b)physicalandhumaninfrastructure(c)historicalandculturalties(d)thecostofadministration(e)theviewsofthecommunitiesaffected(f)theobjectsofdevolutionofgovernmentand(g)geographicalfeatures"

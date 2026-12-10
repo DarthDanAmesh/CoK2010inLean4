@@ -1,14 +1,20 @@
 import Kenya.Constitution
 
 /-!
-# Articles 22, 24, 33, 42, 43, 49, 54, 58 and 70: enforcement, limitation, expression, the environment, economic rights, arrest, disability and emergency
+# Articles 22, 24, 25, 29, 31, 33, 38, 42, 43, 46, 47, 49, 54, 58 and 70: enforcement, limitation, the protected core, privacy, expression, political and consumer rights, the environment, economic rights, arrest, disability and emergency
 
 22 gives five routes to standing and five criteria the Chief Justice's rules
-must meet, one of which is that commencing proceedings costs nothing. 33 names
-three components of expression and four exclusions from its protection. 42
+must meet, one of which is that commencing proceedings costs nothing. 25 lists
+the four rights that may never be limited. 29 enumerates six protections inside
+freedom and security of the person, and 31 four inside privacy. 33 names
+three components of expression and four exclusions from its protection. 38
+states three political-choice rights, two objects of an election and three
+adult-citizen rights. 42
 states the environmental right in two limbs, the second of which is enforced
 under 70. 70 offers three remedies and waives any need to prove loss. 43(1)
-enumerates six economic and social entitlements. 24 counts five
+enumerates six economic and social entitlements. 46 gives consumers four rights,
+47(3) two requirements for the legislation that gives effect to fair
+administrative action. 24 counts five
 limitation factors, three conditions a limiting provision must meet, and the
 six rights that may be limited for the Defence Forces and the police. 49(1)(f)
 brings an arrested person before a court within twenty-four hours, or the end
@@ -18,7 +24,9 @@ and the two votes that extend one.
 
 What is not modelled: what an "ordinary court day" is (49(1)(f)(ii)), the
 speedy-trial guarantees in 50, whether a limitation is reasonable, the content
-of the economic rights, and the rights that survive an emergency.
+of the economic rights, and the rights that survive an emergency. Articles 25,
+29, 31, 38, 46 and 47 are counted for their enumerations only; their legal
+content is not interpreted.
 -/
 
 namespace Kenya
@@ -161,6 +169,28 @@ theorem five_rules_criteria : rulesCriteria = 5 := by decide
 
 theorem no_fee_to_commence : commencingFee = 0 := by decide
 
+/-! ## Article 25: the rights that may not be limited -/
+
+/-- 25(a)-(d): torture, slavery, a fair trial, habeas corpus. -/
+def unlimitableRights : Nat := 4
+
+theorem four_unlimitable_rights : unlimitableRights = 4 := by decide
+
+/-! ## Article 29: freedom and security of the person -/
+
+/-- 29(a)-(f): the six things the right protects against. -/
+def securityOfPersonGuarantees : Nat := 6
+
+theorem six_security_of_person_guarantees : securityOfPersonGuarantees = 6 := by
+  decide
+
+/-! ## Article 31: privacy -/
+
+/-- 31(a)-(d): searches, seizures, private information, communications. -/
+def privacyItems : Nat := 4
+
+theorem four_privacy_items : privacyItems = 4 := by decide
+
 /-! ## Article 33: expression and its exclusions -/
 
 /-- 33(1)(a)-(c): information and ideas, art, and research. -/
@@ -172,6 +202,40 @@ def expressionExclusions : Nat := 4
 theorem three_expression_components : expressionComponents = 3 := by decide
 
 theorem four_expression_exclusions : expressionExclusions = 4 := by decide
+
+/-! ## Article 38: political rights -/
+
+/-- 38(1)(a)-(c): form a party, take part in one, campaign. -/
+def politicalChoiceRights : Nat := 3
+
+/-- 38(2)(a)-(b): elections to public bodies and to party office. -/
+def electionObjects : Nat := 2
+
+/-- 38(3)(a)-(c): register, vote by secret ballot, stand for office. -/
+def adultPoliticalRights : Nat := 3
+
+theorem three_political_choice_rights : politicalChoiceRights = 3 := by decide
+
+theorem two_election_objects : electionObjects = 2 := by decide
+
+theorem three_adult_political_rights : adultPoliticalRights = 3 := by decide
+
+/-! ## Article 46: consumer rights -/
+
+/-- 46(1)(a)-(d): quality, information, protection, compensation. -/
+def consumerRights : Nat := 4
+
+theorem four_consumer_rights : consumerRights = 4 := by decide
+
+/-! ## Article 47: fair administrative action -/
+
+/-- 47(3)(a)-(b): review by a court or tribunal, and efficient administration.
+The five qualities in 47(1) are adjectives, not a list of rights, so they are
+quoted but not counted. -/
+def administrativeLegislationItems : Nat := 2
+
+theorem two_administrative_legislation_items :
+    administrativeLegislationItems = 2 := by decide
 
 /-! ## Article 42: the two limbs of the environmental right -/
 
@@ -196,6 +260,9 @@ theorem loss_need_not_be_shown : lossNeedNotBeShown = false := by decide
 #eval s!"Article 24: {limitationFactors} factors, {limitationConditions} conditions; {limitableInService.length} rights limitable in the services"
 #eval s!"Article 22: {standingRoutes} routes to standing; {rulesCriteria} rules criteria, commencing fee {commencingFee}"
 #eval s!"Article 33: {expressionComponents} components of expression, {expressionExclusions} excluded from its protection"
+#eval s!"Article 25: {unlimitableRights} rights may not be limited; Article 29: {securityOfPersonGuarantees} guarantees; Article 31: {privacyItems} privacy items"
+#eval s!"Article 38: {politicalChoiceRights} political-choice rights, {electionObjects} election objects, {adultPoliticalRights} adult-citizen rights"
+#eval s!"Article 46: {consumerRights} consumer rights; Article 47: {administrativeLegislationItems} legislative requirements"
 #eval s!"Article 42: {environmentRightLimbs} limbs of the environmental right; Article 70: {environmentalRemedies} remedies, no proof of loss"
 
 end Kenya

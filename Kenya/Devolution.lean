@@ -4,8 +4,13 @@ import Kenya.Constitution
 # Chapter Eleven: devolved government
 
 Article 175(c): representative bodies keep either gender at or below two-thirds.
-Article 179(3): a county executive committee is capped at a third of a small
-assembly or ten members of a large one. Article 182: a twelve-month sentence
+Article 176(1): a county government is an assembly and an executive. Article
+178(2): the assembly is presided over by the speaker, or another member in the
+speaker's absence. Article 179(3): a county executive committee is capped at a
+third of a small assembly or ten members of a large one. Article 183(1): four
+functions of the county executive committee. Article 187: two conditions for
+transferring a function and two arrangements once it moves. Article 182: a
+twelve-month sentence
 vacates the governor's office, a half-term vacancy is not filled, and a
 succession election follows within sixty days. Article 188: boundary changes need
 two-thirds of the Assembly and two-thirds of the Senate's county delegations.
@@ -16,8 +21,10 @@ no six-month sentence. `Kenya.Source` proves each figure stands in the text;
 this file checks the arithmetic.
 
 What is not modelled: the grounds and procedure for suspending a county
-government (192(1)-(4)), the criteria for altering boundaries (188(2)), and the
-disqualifications in 193(2).
+government (192(1)-(4)), the criteria for altering boundaries (188(2)), the
+disqualifications in 193(2), how a county decentralises under 176(2), the
+election and removal legislation in 178(3), 183(2)-(3), and which level the
+Fourth Schedule assigns a function to under 187(2)(b).
 -/
 
 namespace Kenya
@@ -157,10 +164,48 @@ def countyAbsenceSittings : Nat := 8
 theorem the_county_line_matches_the_assembly : countyAbsenceSittings = 8 := by
   decide
 
+/-! ## Article 176: the two parts of a county government -/
+
+/-- 176(1): a county assembly and a county executive. -/
+def countyGovernmentComponents : Nat := 2
+
+theorem two_county_government_components : countyGovernmentComponents = 2 := by
+  decide
+
+/-! ## Article 178: presiding over the county assembly -/
+
+/-- 178(2)(a)-(b): the speaker, or another member in the speaker's absence. -/
+def presidingOptions : Nat := 2
+
+theorem two_presiding_options : presidingOptions = 2 := by decide
+
+/-! ## Article 183: the county executive committee's functions -/
+
+/-- 183(1)(a)-(d): county legislation, national legislation, coordination, and
+any other function conferred. -/
+def executiveCommitteeFunctions : Nat := 4
+
+theorem four_executive_committee_functions : executiveCommitteeFunctions = 4 := by
+  decide
+
+/-! ## Article 187: transferring a function between levels -/
+
+/-- 187(1)(a)-(b): it would be more effective, and no law prohibits it. -/
+def transferConditions : Nat := 2
+
+/-- 187(2)(a)-(b): the resources move, the constitutional responsibility stays. -/
+def transferArrangements : Nat := 2
+
+theorem two_transfer_conditions : transferConditions = 2 := by decide
+
+theorem two_transfer_arrangements : transferArrangements = 2 := by decide
+
 #eval s!"Article 175: a representative body keeps either gender at or below two-thirds"
 #eval s!"Article 179: executive committee capped at {executiveCeiling 29} of 29, {executiveCeiling 47} of 47"
 #eval s!"Article 188: boundaries need {boundaryAssemblyVotes} in the Assembly, {boundarySenateDelegations} delegations in the Senate"
 #eval s!"Article 180: governors and deputies serve {governorTermLimit} terms; elections every {countyElectionCycleYears} years"
 #eval s!"Article 194: {countyAbsenceSittings} unexplained sittings vacate a county seat"
+#eval s!"Article 176: {countyGovernmentComponents} parts of a county government; Article 178: {presidingOptions} presiding options"
+#eval s!"Article 183: {executiveCommitteeFunctions} executive-committee functions; Article 187: {transferConditions} transfer conditions, {transferArrangements} arrangements"
 
 end Kenya

@@ -13,6 +13,8 @@ import Kenya.Finance
 import Kenya.Interpretation
 import Kenya.Judiciary
 import Kenya.Land
+import Kenya.Parliament
+import Kenya.PublicService
 import Kenya.Representation
 import Kenya.Rights
 import Kenya.Schedule
