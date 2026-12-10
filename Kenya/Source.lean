@@ -140,6 +140,68 @@ theorem art138_new_election_window :
 theorem art138_declaration_window :
     art138.has 1736 (law!"Within seven days after the presidential election").fold = true := by decide
 
+/-- Articles 144-145: 3534 folded characters. -/
+def removal : Text := law!"amemberofthenationalassemblysupportedbyatleastaquarterofallthemembersmaymoveamotionfortheinvestigationofthepresidentsphysicalormentalcapacitytoperformthefunctionsofoffice(2)ifamotionunderclause(1)issupportedbyamajorityofallthemembersofthenationalassembly(a)thespeakershallinformthechiefjusticeofthatresolutionwithintwodaysand(b)thepresidentshallcontinuetoperformthefunctionsoftheofficependingtheoutcomeoftheproceedingsrequiredbythisarticle(3)withinsevendaysafterreceivingnoticeoftheresolutionfromthespeakerthechiefjusticeshallappointatribunalconsistingof(a)threepersonswhoarequalifiedtopractisemedicineunderthelawsofkenyanominatedbythebodywhichbylawisresponsibleforregulatingtheprofessionalpracticeofmedicine(b)oneadvocateofthehighcourtnominatedbythebodywhichbylawisresponsibleforregulatingtheprofessionalpracticeofadvocatesand(c)onepersonnominatedbythepresident(4)ifthechiefjusticeisunabletoappointatribunalunderclause(3)thedeputychiefjusticeshallappointsuchatribunal(5)ifthepresidentisunabletonominatethepersonrequiredtobenominatedunderclause(3)(c)thepersonshallbenominatedby(a)amemberofthefamilyofthepresidentor(b)ifnosuchmemberiswillingorabletomakethenominationbyacloserelativeofthepresident(6)thetribunalshallinquireintothematterandwithinfourteendaysaftertheappointmentreporttothechiefjusticeandtothespeakerofthenationalassembly(7)thespeakershallcausethereportofthetribunaltobetabledbeforethenationalassemblywithinsevendaysafterreceivingit(8)thereportofthetribunalshallbefinalandnotsubjecttoappealandifthetribunalreportsthatthepresidentiscapableofperformingthefunctionsoftheofficethespeakerofthenationalassemblyshallsoannounceinthenationalassembly(9)ifthetribunalreportsthatthepresidentisincapableofperformingthefunctionsoftheofficethenationalassemblyshallvoteonwhethertoratifythereport(10)ifamajorityofallthemembersofthenationalassemblyvoteinfavourofratifyingthereportthepresidentshallceasetoholdofficeremovalofpresidentbyimpeachment145(1)amemberofthenationalassemblysupportedbyatleastathirdofallthemembersmaymoveamotionfortheimpeachmentofthepresident(a)onthegroundofagrossviolationofaprovisionofthisconstitutionorofanyotherlaw(b)wherethereareseriousreasonsforbelievingthatthepresidenthascommittedacrimeundernationalorinternationallawor(c)forgrossmisconduct(2)ifamotionunderclause(1)issupportedbyatleasttwothirdsofallthemembersofthenationalassembly(a)thespeakershallinformthespeakerofthesenateofthatresolutionwithintwodaysand(b)thepresidentshallcontinuetoperformthefunctionsoftheofficependingtheoutcomeoftheproceedingsrequiredbythisarticle(3)withinsevendaysafterreceivingnoticeofaresolutionfromthespeakerofthenationalassembly(a)thespeakerofthesenateshallconveneameetingofthesenatetohearchargesagainstthepresidentand(b)thesenatebyresolutionmayappointaspecialcommitteecomprisingelevenofitsmemberstoinvestigatethematter(4)aspecialcommitteeappointedunderclause(3)(b)shall(a)investigatethematterand(b)reporttothesenatewithintendayswhetheritfindstheparticularsoftheallegationsagainstthepresidenttohavebeensubstantiated(5)thepresidentshallhavetherighttoappearandberepresentedbeforethespecialcommitteeduringitsinvestigations(6)ifthespecialcommitteereportsthattheparticularsofanyallegationagainstthepresident(a)havenotbeensubstantiatedfurtherproceedingsshallnotbetakenunderthisarticleinrespectofthatallegationor(b)havebeensubstantiatedthesenateshallafteraccordingthepresidentanopportunitytobeheardvoteontheimpeachmentcharges(7)ifatleasttwothirdsofallthemembersofthesenatevotetoupholdanyimpeachmentchargethepresidentshallceasetoholdoffice"
+
+theorem removal_incapacity_mover :
+    removal.has 28 (law!"supported by at least a quarter of all the members").fold = true := by decide
+theorem removal_incapacity_support :
+    removal.has 198 (law!"supported by a majority of all the members of the National Assembly").fold = true := by decide
+theorem removal_incapacity_notice :
+    removal.has 257 (law!"the Speaker shall inform the Chief Justice of that resolution within two days").fold = true := by decide
+theorem removal_tribunal :
+    removal.has 442 (law!"Within seven days after receiving notice of the resolution from the Speaker, the Chief Justice shall appoint a tribunal").fold = true := by decide
+theorem removal_tribunal_medics :
+    removal.has 557 (law!"three persons who are qualified to practise medicine").fold = true := by decide
+theorem removal_tribunal_advocate :
+    removal.has 711 (law!"one advocate of the High Court").fold = true := by decide
+theorem removal_tribunal_presidents :
+    removal.has 830 (law!"one person nominated by the President").fold = true := by decide
+theorem removal_tribunal_report :
+    removal.has 1237 (law!"within fourteen days after the appointment, report to the Chief Justice").fold = true := by decide
+theorem removal_ratify :
+    removal.has 1795 (law!"If a majority of all the members of the National Assembly vote in favour of ratifying the report").fold = true := by decide
+theorem removal_table :
+    removal.has 1382 (law!"tabled before the National Assembly within seven days after receiving it").fold = true := by decide
+theorem removal_impeachment_mover :
+    removal.has 1973 (law!"supported by at least a third of all the members").fold = true := by decide
+theorem removal_impeachment_assembly :
+    removal.has 2291 (law!"supported by at least two-thirds of all the members of the National Assembly").fold = true := by decide
+theorem removal_impeachment_notice :
+    removal.has 2357 (law!"the Speaker shall inform the Speaker of the Senate of that resolution within two days").fold = true := by decide
+theorem removal_convene :
+    removal.has 2548 (law!"Within seven days after receiving notice of a resolution from the Speaker of the National Assembly").fold = true := by decide
+theorem removal_committee :
+    removal.has 2724 (law!"the Senate, by resolution, may appoint a special committee comprising eleven of its members").fold = true := by decide
+theorem removal_committee_report :
+    removal.has 2902 (law!"report to the Senate within ten days").fold = true := by decide
+theorem removal_senate_uphold :
+    removal.has 3424 (law!"If at least two-thirds of all the members of the Senate vote to uphold any impeachment charge, the President shall cease to hold office").fold = true := by decide
+
+/-- Article 89(1)-(12): 2215 folded characters. -/
+def art89 : Text := law!"thereshallbetwohundredandninetyconstituenciesforthepurposesoftheelectionofthemembersofthenationalassemblyprovidedforinarticle97(1)(a)(2)theindependentelectoralandboundariescommissionshallreviewthenamesandboundariesofconstituenciesatintervalsofnotlessthaneightyearsandnotmorethantwelveyearsbutanyreviewshallbecompletedatleasttwelvemonthsbeforeageneralelectionofmembersofparliament(3)thecommissionshallreviewthenumbernamesandboundariesofwardsperiodically(4)ifageneralelectionistobeheldwithintwelvemonthsafterthecompletionofareviewbythecommissionthenewboundariesshallnottakeeffectforpurposesofthatelection(5)theboundariesofeachconstituencyshallbesuchthatthenumberofinhabitantsintheconstituencyisasnearlyaspossibleequaltothepopulationquotabutthenumberofinhabitantsofaconstituencymaybegreaterorlesserthanthepopulationquotainthemannerspecifiedinclause(6)totakeaccountof(a)geographicalfeaturesandurbancentres(b)communityofinteresthistoricaleconomicandculturaltiesand(c)meansofcommunication(6)thenumberofinhabitantsofaconstituencyorwardmaybegreaterorlesserthanthepopulationquotabyamarginofnotmorethan(a)fortypercentforcitiesandsparselypopulatedareasand(b)thirtypercentfortheotherareas(7)inreviewingconstituencyandwardboundariesthecommissionshall(a)consultallinterestedpartiesand(b)progressivelyworktowardsensuringthatthenumberofinhabitantsineachconstituencyandwardisasnearlyaspossibleequaltothepopulationquota(8)ifnecessarythecommissionshallalterthenamesandboundariesofconstituenciesandthenumbernamesandboundariesofwards(9)subjecttoclauses(1)(2)(3)and(4)thenamesanddetailsoftheboundariesofconstituenciesandwardsdeterminedbythecommissionshallbepublishedinthegazetteandshallcomeintoeffectonthedissolutionofparliamentfirstfollowingtheirpublication(10)apersonmayapplytothehighcourtforreviewofadecisionofthecommissionmadeunderthisarticle(11)anapplicationforthereviewofadecisionmadeunderthisarticleshallbefiledwithinthirtydaysofthepublicationofthedecisioninthegazetteandshallbeheardanddeterminedwithinthreemonthsofthedateonwhichitisfiled(12)forthepurposesofthisarticlepopulationquotameansthenumberobtainedbydividingthenumberofinhabitantsofkenyabythenumberofconstituenciesorwardsasapplicableintowhichkenyaisdividedunderthisarticle"
+
+theorem art89_constituencies :
+    art89.has 12 (law!"two hundred and ninety constituencies").fold = true := by decide
+theorem art89_review_interval :
+    art89.has 230 (law!"at intervals of not less than eight years, and not more than twelve years").fold = true := by decide
+theorem art89_completion_lead :
+    art89.has 292 (law!"any review shall be completed at least twelve months before a general election of members of Parliament").fold = true := by decide
+theorem art89_late_review :
+    art89.has 455 (law!"If a general election is to be held within twelve months after the completion of a review by the Commission, the new boundaries shall not take effect for purposes of that election").fold = true := by decide
+theorem art89_margin :
+    art89.has 1028 (law!"may be greater or lesser than the population quota by a margin of not more than").fold = true := by decide
+theorem art89_cities_margin :
+    art89.has 1095 (law!"forty per cent for cities and sparsely populated areas").fold = true := by decide
+theorem art89_other_margin :
+    art89.has 1147 (law!"thirty per cent for the other areas").fold = true := by decide
+theorem art89_quota :
+    art89.has 2069 (law!"means the number obtained by dividing the number of inhabitants of Kenya by the number of constituencies or wards").fold = true := by decide
+theorem art89_filing_window :
+    art89.has 1891 (law!"filed within thirty days of the publication of the decision in the Gazette").fold = true := by decide
+theorem art89_hearing_window :
+    art89.has 1963 (law!"heard and determined within three months of the date on which it is filed").fold = true := by decide
+
 /-- Article 261(1)-(9): 1723 folded characters. -/
 def art261 : Text := law!"parliamentshallenactanylegislationrequiredbythisconstitutiontobeenactedtogovernaparticularmatterwithintheperiodspecifiedinthefifthschedulecommencingontheeffectivedate(2)despiteclause(1)thenationalassemblymaybyresolutionsupportedbythevotesofatleasttwothirdsofallthemembersofthenationalassemblyextendtheperiodprescribedinrespectofanyparticularmatterunderclause(1)byaperiodnotexceedingoneyear(3)thepowerofthenationalassemblycontemplatedunderclause(2)maybeexercised(a)onlyonceinrespectofanyparticularmatterand(b)onlyinexceptionalcircumstancestobecertifiedbythespeakerofthenationalassembly(4)forthepurposesofclause(1)theattorneygeneralinconsultationwiththecommissionfortheimplementationoftheconstitutionshallpreparetherelevantbillsfortablingbeforeparliamentassoonasreasonablypracticabletoenableparliamenttoenactthelegislationwithintheperiodspecified(5)ifparliamentfailstoenactanyparticularlegislationwithinthespecifiedtimeanypersonmaypetitionthehighcourtonthematter(6)thehighcourtindeterminingapetitionunderclause(5)may(a)makeadeclaratoryorderonthematterand(b)transmitanorderdirectingparliamentandtheattorneygeneraltotakestepstoensurethattherequiredlegislationisenactedwithintheperiodspecifiedintheorderandtoreporttheprogresstothechiefjustice(7)ifparliamentfailstoenactlegislationinaccordancewithanorderunderclause(6)(b)thechiefjusticeshalladvisethepresidenttodissolveparliamentandthepresidentshalldissolveparliament(8)ifparliamenthasbeendissolvedunderclause(7)thenewparliamentshallenacttherequiredlegislationwithintheperiodsspecifiedinthefifthschedulebeginningwiththedateofcommencementofthetermofthenewparliament(9)ifthenewparliamentfailstoenactlegislationinaccordancewithclause(8)theprovisionsofclauses(1)to(8)shallapplyafresh"
 

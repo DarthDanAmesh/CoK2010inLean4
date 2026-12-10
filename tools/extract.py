@@ -218,6 +218,97 @@ ARTICLES = [
         ],
     },
     {
+        "id": "removal",
+        "label": "Articles 144-145",
+        "start": "A member of the National Assembly, supported by at least a quarter",
+        "end": "If at least two-thirds of all the members of the Senate vote to "
+               "uphold any impeachment charge, the President shall cease to hold "
+               "office.",
+        "quotes": [
+            ("incapacity_mover",
+             "supported by at least a quarter of all the members"),
+            ("incapacity_support",
+             "supported by a majority of all the members of the National Assembly"),
+            ("incapacity_notice",
+             "the Speaker shall inform the Chief Justice of that resolution "
+             "within two days"),
+            ("tribunal",
+             "Within seven days after receiving notice of the resolution from "
+             "the Speaker, the Chief Justice shall appoint a tribunal"),
+            ("tribunal_medics",
+             "three persons who are qualified to practise medicine"),
+            ("tribunal_advocate",
+             "one advocate of the High Court"),
+            ("tribunal_presidents",
+             "one person nominated by the President"),
+            ("tribunal_report",
+             "within fourteen days after the appointment, report to the Chief "
+             "Justice"),
+            ("ratify",
+             "If a majority of all the members of the National Assembly vote in "
+             "favour of ratifying the report"),
+            ("table",
+             "tabled before the National Assembly within seven days after "
+             "receiving it"),
+            ("impeachment_mover",
+             "supported by at least a third of all the members"),
+            ("impeachment_assembly",
+             "supported by at least two-thirds of all the members of the "
+             "National Assembly"),
+            ("impeachment_notice",
+             "the Speaker shall inform the Speaker of the Senate of that "
+             "resolution within two days"),
+            ("convene",
+             "Within seven days after receiving notice of a resolution from the "
+             "Speaker of the National Assembly"),
+            ("committee",
+             "the Senate, by resolution, may appoint a special committee "
+             "comprising eleven of its members"),
+            ("committee_report",
+             "report to the Senate within ten days"),
+            ("senate_uphold",
+             "If at least two-thirds of all the members of the Senate vote to "
+             "uphold any impeachment charge, the President shall cease to hold "
+             "office"),
+        ],
+    },
+    {
+        "id": "art89",
+        "label": "Article 89(1)-(12)",
+        "start": "There shall be two hundred and ninety constituencies for the purposes",
+        "end": "into which Kenya is divided under this Article.",
+        "quotes": [
+            ("constituencies",
+             "two hundred and ninety constituencies"),
+            ("review_interval",
+             "at intervals of not less than eight years, and not more than "
+             "twelve years"),
+            ("completion_lead",
+             "any review shall be completed at least twelve months before a "
+             "general election of members of Parliament"),
+            ("late_review",
+             "If a general election is to be held within twelve months after "
+             "the completion of a review by the Commission, the new boundaries "
+             "shall not take effect for purposes of that election"),
+            ("margin",
+             "may be greater or lesser than the population quota by a margin of "
+             "not more than"),
+            ("cities_margin",
+             "forty per cent for cities and sparsely populated areas"),
+            ("other_margin",
+             "thirty per cent for the other areas"),
+            ("quota",
+             "means the number obtained by dividing the number of inhabitants "
+             "of Kenya by the number of constituencies or wards"),
+            ("filing_window",
+             "filed within thirty days of the publication of the decision in "
+             "the Gazette"),
+            ("hearing_window",
+             "heard and determined within three months of the date on which it "
+             "is filed"),
+        ],
+    },
+    {
         "id": "art261",
         "label": "Article 261(1)-(9)",
         "start": "Parliament shall enact any legislation required by this Constitution",

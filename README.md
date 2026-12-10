@@ -14,6 +14,7 @@ it is not used here.
 
 | Article | Rule | Lean |
 |---|---|---|
+| 89(1)-(12) | 290 constituencies, 8–12-year review, 12-month lead, 30/40% margins | `constituency_count`, `gap_in_months`, `WithinMargin` |
 | 97(1) | 290 constituency + 47 county women + 12 nominees | `NationalAssembly`, `na_members` = 349 |
 | 98(1) | 47 elected + 16 women + 2 youth + 2 disability | `Senate`, `senate_members` = 67 |
 | 27(8), 81(b) | not more than two-thirds of one gender | `cap`, `Balanced`, `na_cap` = 232, `senate_cap` = 44 |
@@ -24,6 +25,8 @@ it is not used here.
 | 101(4), (5) | 21-day notice, 90-day by-election, 3-month blackout | `noticeWindow`, `byElectionWindow` |
 | 138(1)-(4) | one nominee is elected; otherwise a poll, won on a majority and a spread | `HasMajority`, `majorityThreshold`, `HasSpread`, `spread_iff_24` |
 | 138(5)-(10) | runoff in 30 days, top two unless tied; new election in 60; result in 7 | `Contests`, `RunoffWinner`, `RunoffDeadline`, `CancellationDeadline` |
+| 144(1)-(10) | quarter moves, majority supports, five-member tribunal, 14+7 days | `incapacity_mover` = 88, `incapacitySupport` = 175, `tribunalSize` = 5 |
+| 145(1)-(7) | third moves, two-thirds support, eleven-member committee, 10 days | `impeachment_mover` = 117, `committeeSize` = 11, `senate_uphold` = 45 |
 | 203(2) | counties receive not less than 15% | `countyShareFloor` |
 | 204(1) | one half per cent to the Equalisation Fund | `equalisationFloor` |
 | 261(1) | required laws within the Fifth Schedule's periods | `schedule`, `count` = 49 |
@@ -41,11 +44,15 @@ Quorum: 50 of 349 (14%), 15 of 67 (22%)
 Receipt to law: assent 35 days, override 49 days
 Two-thirds: 233 in the Assembly, 32 Senate delegations
 Counties at 1,000,000,000,000: 150000000000, Equalisation Fund: 5000000000
+Article 89: 290 constituencies; review gap 96-144 months
+Article 89: margins 40% cities, 30% elsewhere; file within 30 days, decide within 3 months
+Article 138: a majority of 1000 votes is 501; a spread is 24 of 47 counties
+Windows: runoff 30 days, cancelled election 60 days, result declared 7 days
+Removal: incapacity mover 88 of 349, support 175; impeachment mover 117, Assembly 233, Senate 45
+Removal clocks: incapacity 30 days, impeachment 19 days; tribunal 5, committee 11
 Fifth Schedule: 49 items, longest 60 months; 12m x16, 18m x5, 24m x9,
   36m x4, 48m x8, 60m x7
 Latest deadline after the once-only year: 72 months
-Article 138: a majority of 1000 votes is 501; a spread is 24 of 47 counties
-Windows: runoff 30 days, cancelled election 60 days, result declared 7 days
 ```
 
 ## How the source is pinned
@@ -62,7 +69,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-47 such theorems for the articles and 49 for the Fifth Schedule's rows: 96 in
+74 such theorems for the articles and 49 for the Fifth Schedule's rows: 123 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -95,7 +102,9 @@ verbatim.
   figures are stated as separate theorems.
 - Every quotation and counting theorem depends on no axioms at all
   (`#print axioms` confirms). The `omega` proofs use Lean's `propext` and
-  `Quot.sound`, and `cap_iff` also `Classical.choice`. No Mathlib, no `sorry`.
+  `Quot.sound`, and a few also `Classical.choice` (`cap_iff`,
+  `incapacity_mover_is_least`, `impeachment_mover_is_least`,
+  `thirty_per_cent_is_within_forty`). No Mathlib, no `sorry`.
 - The schedule's months are the extractor's reading of the printed period
   ("Five years" becomes 60). The kernel checks the words, not the multiplication.
 - Article 261's later stages are conditions on courts and the President. The
@@ -114,6 +123,19 @@ verbatim.
   `4 * got ≥ cast`: `short_by_one_at_463`, `exact_half_plus_one_at_463`, and the
   five-vote quarter. `HasSpread` requires a complete 47-county list, so a
   partial list cannot pass it.
+- The removal thresholds are the least whole numbers that satisfy the text:
+  `ceilDiv_is_least` turns "at least a quarter" into 88 and "at least a third"
+  into 117, with 87 and 116 proved too few. The two clocks are sums of
+  successive deadlines (2 + 7 + 14 + 7 and 2 + 7 + 10), not dates, and a route
+  may be interrupted at any step.
+- Removal's later steps are conditions on the Chief Justice, the Deputy Chief
+  Justice, the President's family and the Senate. The model leaves out 144(4)'s
+  fallback, 144(5)'s substitute nominator, 145(6)'s hearing, and the grounds in
+  145(1)(a)-(c).
+- Article 89's margins are the outer bounds of clause (6), not a test that any
+  actual map complies with clause (5). The model leaves out "as nearly as
+  possible", the progressive duty in 89(7), the dissolution rule in 89(9), and
+  any rounding rule for the quota (it is plain integer division).
 
 ## Build
 
@@ -141,11 +163,15 @@ constitution/
   Kenya.lean                root import
   Kenya/Text.lean           base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean         GENERATED from the PDF by tools/extract.py,
-                            96 quotation theorems
+                            123 quotation theorems
   Kenya/Constitution.lean   members, caps, quorum, clocks, revenue floors,
                             28 theorems
+  Kenya/Boundaries.lean     Article 89: 290 seats, review gaps, margins, quota,
+                            16 theorems
   Kenya/Election.lean       the presidential vote, spread, runoff and clocks,
                             18 theorems
+  Kenya/Removal.lean        Articles 144-145: thresholds, tribunal, clocks,
+                            26 theorems
   Kenya/Schedule.lean       Fifth Schedule counts and the 261 clock,
                             21 theorems
   tools/extract.py          PDF -> Source.lean, with the SHA-256 pin
