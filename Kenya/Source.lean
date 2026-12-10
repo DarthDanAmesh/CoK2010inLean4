@@ -202,6 +202,60 @@ theorem art89_filing_window :
 theorem art89_hearing_window :
     art89.has 1963 (law!"heard and determined within three months of the date on which it is filed").fold = true := by decide
 
+/-- Article 168: 2543 folded characters. -/
+def art168 : Text := law!"ajudgeofasuperiorcourtmayberemovedfromofficeonlyonthegroundsof(a)inabilitytoperformthefunctionsofofficearisingfrommentalorphysicalincapacity(b)abreachofacodeofconductprescribedforjudgesofthesuperiorcourtsbyanactofparliament(c)bankruptcy(d)incompetenceor(e)grossmisconductormisbehaviour(2)theremovalofajudgemaybeinitiatedonlybythejudicialservicecommissionactingonitsownmotionoronthepetitionofanypersontothejudicialservicecommission(3)apetitionbyapersontothejudicialservicecommissionunderclause(2)shallbeinwritingsettingouttheallegedfactsconstitutingthegroundsforthejudgesremoval(4)thejudicialservicecommissionshallconsiderthepetitionandifitissatisfiedthatthepetitiondisclosesagroundforremovalunderclause(1)sendthepetitiontothepresident(5)thepresidentshallwithinfourteendaysafterreceivingthepetitionsuspendthejudgefromofficeandactinginaccordancewiththerecommendationofthejudicialservicecommission(a)inthecaseofthechiefjusticeappointatribunalconsistingof(i)thespeakerofthenationalassemblyaschairperson(ii)threesuperiorcourtjudgesfromcommonlawjurisdictions(iii)oneadvocateoffifteenyearsstandingand(iv)twootherpersonswithexperienceinpublicaffairsor(b)inthecaseofajudgeotherthanthechiefjusticeappointatribunalconsistingof(i)achairpersonandthreeothermembersfromamongpersonswhoholdorhaveheldofficeasajudgeofasuperiorcourtorwhoarequalifiedtobeappointedassuchbutwhoineithercasehavenotbeenmembersofthejudicialservicecommissionatanytimewithintheimmediatelyprecedingthreeyears(ii)oneadvocateoffifteenyearsstandingand(iii)twootherpersonswithexperienceinpublicaffairs(6)despitearticle160(4)theremunerationandbenefitspayabletoajudgewhoissuspendedfromofficeunderclause(5)shallbeadjustedtoonehalfuntilsuchtimeasthejudgeisremovedfromorreinstatedinoffice(7)atribunalappointedunderclause(5)shall(a)beresponsiblefortheregulationofitsproceedingssubjecttoanylegislationcontemplatedinclause(10)and(b)inquireintothematterexpeditiouslyandreportonthefactsandmakebindingrecommendationstothepresident(8)ajudgewhoisaggrievedbyadecisionofthetribunalunderthisarticlemayappealagainstthedecisiontothesupremecourtwithintendaysafterthetribunalmakesitsrecommendations(9)thepresidentshallactinaccordancewiththerecommendationsmadebythetribunalonthelaterof(a)theexpiryofthetimeallowedforanappealunderclause(8)ifnosuchappealistakenor(b)thecompletionofallrightsofappealinanyproceedingsallowedforunderclause(8)ifsuchanappealistakenandthefinalorderinthematteraffirmsthetribunalsrecommendations(10)parliamentshallenactlegislationprovidingfortheprocedureofatribunalappointedunderthisarticle"
+
+theorem art168_suspension :
+    art168.has 754 (law!"within fourteen days after receiving the petition, suspend the judge from office").fold = true := by decide
+theorem art168_speaker_chairs :
+    art168.has 954 (law!"the Speaker of the National Assembly, as chairperson").fold = true := by decide
+theorem art168_three_judges :
+    art168.has 1002 (law!"three superior court judges from common-law jurisdictions").fold = true := by decide
+theorem art168_advocate :
+    art168.has 1057 (law!"one advocate of fifteen years standing").fold = true := by decide
+theorem art168_others :
+    art168.has 1097 (law!"two other persons with experience in public affairs").fold = true := by decide
+theorem art168_other_tribunal :
+    art168.has 1218 (law!"a chairperson and three other members").fold = true := by decide
+theorem art168_half_pay :
+    art168.has 1654 (law!"shall be adjusted to one half").fold = true := by decide
+theorem art168_appeal :
+    art168.has 2077 (law!"within ten days after the tribunal makes its recommendations").fold = true := by decide
+theorem art168_later_of :
+    art168.has 2132 (law!"the President shall act in accordance with the recommendations made by the tribunal on the later of").fold = true := by decide
+theorem art168_appeal_expiry :
+    art168.has 2218 (law!"the expiry of the time allowed for an appeal under clause (8), if no such appeal is taken").fold = true := by decide
+theorem art168_appeal_completion :
+    art168.has 2294 (law!"the completion of all rights of appeal in any proceedings allowed for under clause (8)").fold = true := by decide
+
+/-- Article 177: 841 folded characters. -/
+def art177 : Text := law!"acountyassemblyconsistsof(a)memberselectedbytheregisteredvotersofthewardseachwardconstitutingasinglememberconstituencyonthesamedayasageneralelectionofmembersofparliamentbeingthesecondtuesdayinaugustineveryfifthyear(b)thenumberofspecialseatmembersnecessarytoensurethatnomorethantwothirdsofthemembershipoftheassemblyareofthesamegender(c)thenumberofmembersofmarginalisedgroupsincludingpersonswithdisabilitiesandtheyouthprescribedbyanactofparliamentand(d)thespeakerwhoisanexofficiomember(2)thememberscontemplatedinclause(1)(b)and(c)shallineachcasebenominatedbypoliticalpartiesinproportiontotheseatsreceivedinthatelectioninthatcountybyeachpoliticalpartyunderparagraph(a)inaccordancewitharticle90(3)thefillingofspecialseatsunderclause(1)(b)shallbedeterminedafterdeclarationofelectedmembersfromeachward(4)acountyassemblyiselectedforatermoffiveyears"
+
+theorem art177_wards :
+    art177.has 28 (law!"members elected by the registered voters of the wards, each ward constituting a single member constituency").fold = true := by decide
+theorem art177_special_seats :
+    art177.has 217 (law!"the number of special seat members necessary to ensure that no more than two-thirds of the membership of the assembly are of the same gender").fold = true := by decide
+theorem art177_marginalised :
+    art177.has 335 (law!"the number of members of marginalised groups, including persons with disabilities and the youth, prescribed by an Act of Parliament").fold = true := by decide
+theorem art177_speaker :
+    art177.has 451 (law!"the Speaker, who is an ex officio member").fold = true := by decide
+theorem art177_proportional :
+    art177.has 545 (law!"nominated by political parties in proportion to the seats received in that election in that county by each political party").fold = true := by decide
+theorem art177_after_declaration :
+    art177.has 693 (law!"The filling of special seats under clause (1) (b) shall be determined after declaration of elected members from each ward").fold = true := by decide
+theorem art177_term :
+    art177.has 798 (law!"A county assembly is elected for a term of five years").fold = true := by decide
+
+/-- Article 197: 304 folded characters. -/
+def art197 : Text := law!"notmorethantwothirdsofthemembersofanycountyassemblyorcountyexecutivecommitteeshallbeofthesamegender(2)parliamentshallenactlegislationto(a)ensurethatthecommunityandculturaldiversityofacountyisreflectedinitscountyassemblyandcountyexecutivecommitteeand(b)prescribemechanismstoprotectminoritieswithincounties"
+
+theorem art197_same_gender :
+    art197.has 0 (law!"Not more than two-thirds of the members of any county assembly or county executive committee shall be of the same gender").fold = true := by decide
+theorem art197_diversity :
+    art197.has 138 (law!"ensure that the community and cultural diversity of a county is reflected in its county assembly and county executive committee").fold = true := by decide
+theorem art197_minorities :
+    art197.has 252 (law!"prescribe mechanisms to protect minorities within counties").fold = true := by decide
+
 /-- Article 261(1)-(9): 1723 folded characters. -/
 def art261 : Text := law!"parliamentshallenactanylegislationrequiredbythisconstitutiontobeenactedtogovernaparticularmatterwithintheperiodspecifiedinthefifthschedulecommencingontheeffectivedate(2)despiteclause(1)thenationalassemblymaybyresolutionsupportedbythevotesofatleasttwothirdsofallthemembersofthenationalassemblyextendtheperiodprescribedinrespectofanyparticularmatterunderclause(1)byaperiodnotexceedingoneyear(3)thepowerofthenationalassemblycontemplatedunderclause(2)maybeexercised(a)onlyonceinrespectofanyparticularmatterand(b)onlyinexceptionalcircumstancestobecertifiedbythespeakerofthenationalassembly(4)forthepurposesofclause(1)theattorneygeneralinconsultationwiththecommissionfortheimplementationoftheconstitutionshallpreparetherelevantbillsfortablingbeforeparliamentassoonasreasonablypracticabletoenableparliamenttoenactthelegislationwithintheperiodspecified(5)ifparliamentfailstoenactanyparticularlegislationwithinthespecifiedtimeanypersonmaypetitionthehighcourtonthematter(6)thehighcourtindeterminingapetitionunderclause(5)may(a)makeadeclaratoryorderonthematterand(b)transmitanorderdirectingparliamentandtheattorneygeneraltotakestepstoensurethattherequiredlegislationisenactedwithintheperiodspecifiedintheorderandtoreporttheprogresstothechiefjustice(7)ifparliamentfailstoenactlegislationinaccordancewithanorderunderclause(6)(b)thechiefjusticeshalladvisethepresidenttodissolveparliamentandthepresidentshalldissolveparliament(8)ifparliamenthasbeendissolvedunderclause(7)thenewparliamentshallenacttherequiredlegislationwithintheperiodsspecifiedinthefifthschedulebeginningwiththedateofcommencementofthetermofthenewparliament(9)ifthenewparliamentfailstoenactlegislationinaccordancewithclause(8)theprovisionsofclauses(1)to(8)shallapplyafresh"
 

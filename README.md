@@ -27,6 +27,9 @@ it is not used here.
 | 138(5)-(10) | runoff in 30 days, top two unless tied; new election in 60; result in 7 | `Contests`, `RunoffWinner`, `RunoffDeadline`, `CancellationDeadline` |
 | 144(1)-(10) | quarter moves, majority supports, five-member tribunal, 14+7 days | `incapacity_mover` = 88, `incapacitySupport` = 175, `tribunalSize` = 5 |
 | 145(1)-(7) | third moves, two-thirds support, eleven-member committee, 10 days | `impeachment_mover` = 117, `committeeSize` = 11, `senate_uphold` = 45 |
+| 168(5)-(9) | 14-day suspension, a seven-member tribunal either way, 10-day appeal, later-of | `chiefJusticeTribunal` = 7, `actDay`, `suspendedPay` |
+| 177(1)(b), (4) | special seats to reach two-thirds; five-year term | `specialSeats`, `special_seats_are_least`, `special_seats_restore_balance` |
+| 197(1) | the same two-thirds rule for county assemblies and committees | `Balanced 30 20`, `¬ Balanced 30 21` |
 | 203(2) | counties receive not less than 15% | `countyShareFloor` |
 | 204(1) | one half per cent to the Equalisation Fund | `equalisationFloor` |
 | 261(1) | required laws within the Fifth Schedule's periods | `schedule`, `count` = 49 |
@@ -46,8 +49,12 @@ Two-thirds: 233 in the Assembly, 32 Senate delegations
 Counties at 1,000,000,000,000: 150000000000, Equalisation Fund: 5000000000
 Article 89: 290 constituencies; review gap 96-144 months
 Article 89: margins 40% cities, 30% elsewhere; file within 30 days, decide within 3 months
+Article 177: 23 ward members with no women need 12 special seats; 15 men and 8 women need 0
+Article 197: a 30-member committee caps each gender at 20; a 7-member one at 4
 Article 138: a majority of 1000 votes is 501; a spread is 24 of 47 counties
 Windows: runoff 30 days, cancelled election 60 days, result declared 7 days
+Article 168: tribunal 7 members either way; suspend within 14 days, appeal within 10
+Article 168: act on the later of the deadline and any appeal, never before day 10; suspended pay is one half
 Removal: incapacity mover 88 of 349, support 175; impeachment mover 117, Assembly 233, Senate 45
 Removal clocks: incapacity 30 days, impeachment 19 days; tribunal 5, committee 11
 Fifth Schedule: 49 items, longest 60 months; 12m x16, 18m x5, 24m x9,
@@ -69,7 +76,7 @@ theorem art97_constituencies :
       registered voters of single member constituencies").fold = true := by decide
 ```
 
-74 such theorems for the articles and 49 for the Fifth Schedule's rows: 123 in
+95 such theorems for the articles and 49 for the Fifth Schedule's rows: 144 in
 all. The `Text` type stores the passage as one base-256 natural number, so the
 check is one division and one comparison in the kernel — no Mathlib, no axioms,
 no `sorry`.
@@ -102,9 +109,10 @@ verbatim.
   figures are stated as separate theorems.
 - Every quotation and counting theorem depends on no axioms at all
   (`#print axioms` confirms). The `omega` proofs use Lean's `propext` and
-  `Quot.sound`, and a few also `Classical.choice` (`cap_iff`,
-  `incapacity_mover_is_least`, `impeachment_mover_is_least`,
-  `thirty_per_cent_is_within_forty`). No Mathlib, no `sorry`.
+  `Quot.sound`, and some also `Classical.choice` (`cap_iff`,
+  `ceilDiv_is_least`, the two mover lemmas, `special_seats_are_least`,
+  `special_seats_restore_balance`, `thirty_per_cent_is_within_forty`).
+  No Mathlib, no `sorry`.
 - The schedule's months are the extractor's reading of the printed period
   ("Five years" becomes 60). The kernel checks the words, not the multiplication.
 - Article 261's later stages are conditions on courts and the President. The
@@ -136,6 +144,15 @@ verbatim.
   actual map complies with clause (5). The model leaves out "as nearly as
   possible", the progressive duty in 89(7), the dissolution rule in 89(9), and
   any rounding rule for the quota (it is plain integer division).
+- Article 168's `actDay` places the President's decision at the later of the
+  appeal deadline and the end of an appeal, as 168(9) says. It does not model
+  the courts' handling of an appeal, the cooling-off period for tribunal
+  members, or whether a suspended judge's pay is a whole number of shillings.
+- Article 177's `specialSeats` gives every seat to the smaller gender, which is
+  the least number that satisfies the rule; a county could in principle reach
+  the same total by mixing, and the text does not say it must not. The ward
+  count, the marginalised-group seats of 177(1)(c) and the party
+  proportionality of 177(2) are outside the model.
 
 ## Build
 
@@ -163,15 +180,19 @@ constitution/
   Kenya.lean                root import
   Kenya/Text.lean           base-256 Text, `law!`, `fold`, `has`
   Kenya/Source.lean         GENERATED from the PDF by tools/extract.py,
-                            123 quotation theorems
+                            144 quotation theorems
   Kenya/Constitution.lean   members, caps, quorum, clocks, revenue floors,
-                            28 theorems
+                            29 theorems
   Kenya/Boundaries.lean     Article 89: 290 seats, review gaps, margins, quota,
                             16 theorems
+  Kenya/County.lean         Articles 177 and 197: special seats and the county
+                            two-thirds rule, 18 theorems
   Kenya/Election.lean       the presidential vote, spread, runoff and clocks,
                             18 theorems
+  Kenya/Judiciary.lean      Article 168: the tribunal, suspension, appeal clock,
+                            14 theorems
   Kenya/Removal.lean        Articles 144-145: thresholds, tribunal, clocks,
-                            26 theorems
+                            25 theorems
   Kenya/Schedule.lean       Fifth Schedule counts and the 261 clock,
                             21 theorems
   tools/extract.py          PDF -> Source.lean, with the SHA-256 pin

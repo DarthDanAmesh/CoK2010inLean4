@@ -309,6 +309,86 @@ ARTICLES = [
         ],
     },
     {
+        "id": "art168",
+        "label": "Article 168",
+        "start": "A judge of a superior court may be removed from office only on the grounds",
+        "end": "Parliament shall enact legislation providing for the procedure of a "
+               "tribunal appointed under this Article.",
+        "quotes": [
+            ("suspension",
+             "within fourteen days after receiving the petition, suspend the judge "
+             "from office"),
+            ("speaker_chairs",
+             "the Speaker of the National Assembly, as chairperson"),
+            ("three_judges",
+             "three superior court judges from common-law jurisdictions"),
+            ("advocate",
+             "one advocate of fifteen years standing"),
+            ("others",
+             "two other persons with experience in public affairs"),
+            ("other_tribunal",
+             "a chairperson and three other members"),
+            ("half_pay",
+             "shall be adjusted to one half"),
+            ("appeal",
+             "within ten days after the tribunal makes its recommendations"),
+            ("later_of",
+             "the President shall act in accordance with the recommendations made "
+             "by the tribunal on the later of"),
+            ("appeal_expiry",
+             "the expiry of the time allowed for an appeal under clause (8), if no "
+             "such appeal is taken"),
+            ("appeal_completion",
+             "the completion of all rights of appeal in any proceedings allowed for "
+             "under clause (8)"),
+        ],
+    },
+    {
+        "id": "art177",
+        "label": "Article 177",
+        "start": "A county assembly consists of",
+        "end": "A county assembly is elected for a term of five years.",
+        "quotes": [
+            ("wards",
+             "members elected by the registered voters of the wards, each ward "
+             "constituting a single member constituency"),
+            ("special_seats",
+             "the number of special seat members necessary to ensure that no more "
+             "than two-thirds of the membership of the assembly are of the same "
+             "gender"),
+            ("marginalised",
+             "the number of members of marginalised groups, including persons with "
+             "disabilities and the youth, prescribed by an Act of Parliament"),
+            ("speaker",
+             "the Speaker, who is an ex officio member"),
+            ("proportional",
+             "nominated by political parties in proportion to the seats received in "
+             "that election in that county by each political party"),
+            ("after_declaration",
+             "The filling of special seats under clause (1) (b) shall be determined "
+             "after declaration of elected members from each ward"),
+            ("term",
+             "A county assembly is elected for a term of five years"),
+        ],
+    },
+    {
+        "id": "art197",
+        "label": "Article 197",
+        "start": "Not more than two-thirds of the members of any county assembly or "
+                 "county executive committee",
+        "end": "prescribe mechanisms to protect minorities within counties.",
+        "quotes": [
+            ("same_gender",
+             "Not more than two-thirds of the members of any county assembly or "
+             "county executive committee shall be of the same gender"),
+            ("diversity",
+             "ensure that the community and cultural diversity of a county is "
+             "reflected in its county assembly and county executive committee"),
+            ("minorities",
+             "prescribe mechanisms to protect minorities within counties"),
+        ],
+    },
+    {
         "id": "art261",
         "label": "Article 261(1)-(9)",
         "start": "Parliament shall enact any legislation required by this Constitution",

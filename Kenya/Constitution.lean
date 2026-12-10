@@ -195,6 +195,26 @@ theorem ceilDiv_spec (a b : Nat) (hb : 0 < b) : a ≤ b * ceilDiv a b := by
   · rw [Nat.mul_add, Nat.mul_one]
     omega
 
+/-- `ceilDiv a b` is the least `k` with `a ≤ b * k`. -/
+theorem ceilDiv_is_least {a b k : Nat} (hb : 0 < b) (h : a ≤ b * k) :
+    ceilDiv a b ≤ k := by
+  unfold ceilDiv
+  split
+  · rename_i hmod
+    have hm : b * (a / b) = a := by
+      have := Nat.div_add_mod a b
+      omega
+    have hle : b * (a / b) ≤ b * k := by omega
+    simpa using Nat.le_of_mul_le_mul_left hle hb
+  · rename_i hmod
+    have hbk : a < b * k := by
+      rcases Nat.lt_or_ge a (b * k) with hlt | hge
+      · exact hlt
+      · have heq : a = b * k := by omega
+        exact absurd (Nat.mod_eq_zero_of_dvd ⟨k, by omega⟩) hmod
+    have := Nat.div_lt_of_lt_mul hbk
+    omega
+
 /-- 203(2): the counties' share is not less than fifteen per cent. -/
 def countyShareFloor (revenue : Nat) : Nat := ceilDiv (15 * revenue) 100
 
